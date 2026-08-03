@@ -1,0 +1,309 @@
+2026-08-04 00:51:20 | INFO     | Task24 | Logger initialized successfully.
+2026-08-04 00:51:21 | INFO     | Task24 | Task 24 FastAPI application initialized successfully.
+2026-08-04 00:51:21 | INFO     | Task24 | ==========================================
+2026-08-04 00:51:21 | INFO     | Task24 | Task 24 Launch Rehearsal API Started
+2026-08-04 00:51:21 | INFO     | Task24 | Fairness Close + Model Sign-off Service Ready
+2026-08-04 00:51:21 | INFO     | Task24 | ==========================================
+2026-08-04 00:52:01 | INFO     | Task24 | Launch rehearsal API started
+2026-08-04 00:52:01 | INFO     | Task24 | ============================================================
+2026-08-04 00:52:01 | INFO     | Task24 | Loading all datasets...
+2026-08-04 00:52:01 | INFO     | Task24 | ============================================================
+2026-08-04 00:52:01 | INFO     | Task24 | Loading file: students.csv
+2026-08-04 00:52:01 | INFO     | Task24 | students.csv loaded successfully (500 records).
+2026-08-04 00:52:01 | INFO     | Task24 | Loading file: jobs.csv
+2026-08-04 00:52:01 | INFO     | Task24 | jobs.csv loaded successfully (200 records).
+2026-08-04 00:52:01 | INFO     | Task24 | Loading file: recommendations.csv
+2026-08-04 00:52:01 | INFO     | Task24 | recommendations.csv loaded successfully (996 records).
+2026-08-04 00:52:01 | INFO     | Task24 | All datasets loaded successfully.
+2026-08-04 00:52:01 | INFO     | Task24 | ============================================================
+2026-08-04 00:52:01 | INFO     | Task24 | Starting validation...
+2026-08-04 00:52:01 | INFO     | Task24 | ============================================================
+2026-08-04 00:52:01 | INFO     | Task24 | Validating students dataset...
+2026-08-04 00:52:01 | INFO     | Task24 | Students dataset validation passed.
+2026-08-04 00:52:01 | INFO     | Task24 | Validating jobs dataset...
+2026-08-04 00:52:01 | INFO     | Task24 | Jobs dataset validation passed.
+2026-08-04 00:52:01 | INFO     | Task24 | Validating recommendations...
+2026-08-04 00:52:01 | INFO     | Task24 | Recommendations validation passed.
+2026-08-04 00:52:01 | INFO     | Task24 | All validations passed successfully.
+2026-08-04 00:52:01 | INFO     | Task24 | Building feature table...
+2026-08-04 00:52:05 | INFO     | Task24 | Feature table created successfully (100000 rows)
+2026-08-04 00:52:05 | INFO     | Task24 | Generating recommendations...
+2026-08-04 00:52:06 | INFO     | Task24 | 100000 recommendations generated.
+2026-08-04 00:52:06 | INFO     | Task24 | ============================================================
+2026-08-04 00:52:06 | INFO     | Task24 | Running Fairness Audit
+2026-08-04 00:52:06 | INFO     | Task24 | ============================================================
+2026-08-04 00:52:06 | INFO     | Task24 | Selection threshold: 55
+2026-08-04 00:52:06 | INFO     | Task24 | Minimum Disparate Impact Required: 0.74
+2026-08-04 00:52:06 | INFO     | Task24 | Attaching preferred_domain information...
+2026-08-04 00:52:06 | INFO     | Task24 | Fairness Report:
+2026-08-04 00:52:06 | INFO     | Task24 | DevOps             Count=17000  Selected=1515   Rate=0.0891 AvgScore=34.21
+2026-08-04 00:52:06 | INFO     | Task24 | Frontend           Count=15800  Selected=1605   Rate=0.1016 AvgScore=35.20
+2026-08-04 00:52:06 | INFO     | Task24 | Full Stack         Count=13200  Selected=1256   Rate=0.0952 AvgScore=35.87
+2026-08-04 00:52:06 | INFO     | Task24 | Data Analytics     Count=13800  Selected=1376   Rate=0.0997 AvgScore=35.37
+2026-08-04 00:52:06 | INFO     | Task24 | Testing            Count=12600  Selected=1205   Rate=0.0956 AvgScore=34.79
+2026-08-04 00:52:06 | INFO     | Task24 | Backend            Count=12800  Selected=1066   Rate=0.0833 AvgScore=34.72
+2026-08-04 00:52:06 | INFO     | Task24 | AI/ML              Count=14800  Selected=1646   Rate=0.1112 AvgScore=36.99
+2026-08-04 00:52:06 | INFO     | Task24 | Highest Selection Rate : 0.1112
+2026-08-04 00:52:06 | INFO     | Task24 | Lowest Selection Rate  : 0.0833
+2026-08-04 00:52:06 | INFO     | Task24 | Disparate Impact       : 0.7491
+2026-08-04 00:52:06 | INFO     | Task24 | Parity Gap             : 0.0279
+2026-08-04 00:52:06 | INFO     | Task24 | Fairness Status        : PASS
+2026-08-04 00:52:06 | INFO     | Task24 | ============================================================
+2026-08-04 00:52:06 | INFO     | Task24 | Calculating Model Metrics
+2026-08-04 00:52:06 | INFO     | Task24 | ============================================================
+2026-08-04 00:52:06 | INFO     | Task24 | Generating evaluation labels.
+2026-08-04 00:52:06 | INFO     | Task24 | Metrics calculated successfully.
+2026-08-04 00:52:06 | INFO     | Task24 | Metric Results:
+2026-08-04 00:52:06 | INFO     | Task24 | Accuracy              : 0.6988
+2026-08-04 00:52:06 | INFO     | Task24 | Precision             : 1.0
+2026-08-04 00:52:06 | INFO     | Task24 | Recall                : 0.6548
+2026-08-04 00:52:06 | INFO     | Task24 | F1 Score              : 0.7914
+2026-08-04 00:52:06 | INFO     | Task24 | False Positive Rate   : 0.0
+2026-08-04 00:52:06 | INFO     | Task24 | Coverage              : 0.5713
+2026-08-04 00:52:06 | INFO     | Task24 | Average Match Score   : 60.87
+2026-08-04 00:52:06 | INFO     | Task24 | Baseline Precision    : 1.0
+2026-08-04 00:52:06 | INFO     | Task24 | Model Improvement    : 0.0
+2026-08-04 00:52:06 | INFO     | Task24 | ============================================================
+2026-08-04 00:52:06 | INFO     | Task24 | Generating Explainability Report
+2026-08-04 00:52:06 | INFO     | Task24 | ============================================================
+2026-08-04 00:52:11 | INFO     | Task24 | Explainability generated for 100000 records.
+2026-08-04 00:52:11 | INFO     | Task24 | ============================================================
+2026-08-04 00:52:11 | INFO     | Task24 | Running Launch Readiness Checks
+2026-08-04 00:52:11 | INFO     | Task24 | ============================================================
+2026-08-04 00:52:11 | INFO     | Task24 | Launch checks completed.
+2026-08-04 00:52:11 | INFO     | Task24 | Fairness Check       : PASS
+2026-08-04 00:52:11 | INFO     | Task24 | Precision Check      : PASS (Threshold: 0.7)
+2026-08-04 00:52:11 | INFO     | Task24 | Recall Check         : PASS (Threshold: 0.65)
+2026-08-04 00:52:11 | INFO     | Task24 | False Positive Rate  : PASS (Max: 0.2)
+2026-08-04 00:52:11 | INFO     | Task24 | Explainability Check : PASS
+2026-08-04 00:52:11 | INFO     | Task24 | ------------------------------------------------------------
+2026-08-04 00:52:11 | INFO     | Task24 | Launch Ready         : YES
+2026-08-04 00:52:11 | INFO     | Task24 | ============================================================
+2026-08-04 00:52:11 | INFO     | Task24 | ============================================================
+2026-08-04 00:52:11 | INFO     | Task24 | Generating Model Sign-off
+2026-08-04 00:52:11 | INFO     | Task24 | ============================================================
+2026-08-04 00:52:11 | INFO     | Task24 | Model Sign-off: APPROVED
+2026-08-04 00:52:11 | INFO     | Task24 | Decision Reason: All launch validation checks passed. Model is ready for production deployment.
+2026-08-04 00:52:46 | INFO     | Task24 | Launch rehearsal API started
+2026-08-04 00:52:46 | INFO     | Task24 | ============================================================
+2026-08-04 00:52:46 | INFO     | Task24 | Loading all datasets...
+2026-08-04 00:52:46 | INFO     | Task24 | ============================================================
+2026-08-04 00:52:46 | INFO     | Task24 | Loading file: students.csv
+2026-08-04 00:52:46 | ERROR    | Task24 | Failed to load students.csv: File not found: C:\ML Projects\Phase3_Task24_Launch Rehearsal\data\students.csv
+Traceback (most recent call last):
+  File "C:\ML Projects\Phase3_Task24_Launch Rehearsal\src\data_loader.py", line 42, in load_csv
+    raise DataFileNotFoundError(
+        f"File not found: {file_path}"
+    )
+src.exceptions.DataFileNotFoundError: File not found: C:\ML Projects\Phase3_Task24_Launch Rehearsal\data\students.csv
+2026-08-04 00:52:46 | ERROR    | Task24 | Dataset loading failed: File not found: C:\ML Projects\Phase3_Task24_Launch Rehearsal\data\students.csv
+Traceback (most recent call last):
+  File "C:\ML Projects\Phase3_Task24_Launch Rehearsal\src\data_loader.py", line 127, in load_all_data
+    students = load_students()
+  File "C:\ML Projects\Phase3_Task24_Launch Rehearsal\src\data_loader.py", line 84, in load_students
+    return load_csv(
+        config.STUDENTS_FILE,
+        config.REQUIRED_STUDENT_COLUMNS,
+    )
+  File "C:\ML Projects\Phase3_Task24_Launch Rehearsal\src\data_loader.py", line 42, in load_csv
+    raise DataFileNotFoundError(
+        f"File not found: {file_path}"
+    )
+src.exceptions.DataFileNotFoundError: File not found: C:\ML Projects\Phase3_Task24_Launch Rehearsal\data\students.csv
+2026-08-04 00:52:46 | ERROR    | Task24 | Launch rehearsal failed: File not found: C:\ML Projects\Phase3_Task24_Launch Rehearsal\data\students.csv
+Traceback (most recent call last):
+  File "C:\ML Projects\Phase3_Task24_Launch Rehearsal\src\routes.py", line 120, in launch_rehearsal
+    load_all_data()
+    ~~~~~~~~~~~~~^^
+  File "C:\ML Projects\Phase3_Task24_Launch Rehearsal\src\data_loader.py", line 127, in load_all_data
+    students = load_students()
+  File "C:\ML Projects\Phase3_Task24_Launch Rehearsal\src\data_loader.py", line 84, in load_students
+    return load_csv(
+        config.STUDENTS_FILE,
+        config.REQUIRED_STUDENT_COLUMNS,
+    )
+  File "C:\ML Projects\Phase3_Task24_Launch Rehearsal\src\data_loader.py", line 42, in load_csv
+    raise DataFileNotFoundError(
+        f"File not found: {file_path}"
+    )
+src.exceptions.DataFileNotFoundError: File not found: C:\ML Projects\Phase3_Task24_Launch Rehearsal\data\students.csv
+2026-08-04 00:53:07 | INFO     | Task24 | ============================================================
+2026-08-04 00:53:07 | INFO     | Task24 | Loading all datasets...
+2026-08-04 00:53:07 | INFO     | Task24 | ============================================================
+2026-08-04 00:53:07 | INFO     | Task24 | Loading file: students.csv
+2026-08-04 00:53:07 | INFO     | Task24 | students.csv loaded successfully (500 records).
+2026-08-04 00:53:07 | INFO     | Task24 | Loading file: jobs.csv
+2026-08-04 00:53:07 | INFO     | Task24 | jobs.csv loaded successfully (200 records).
+2026-08-04 00:53:07 | INFO     | Task24 | Loading file: recommendations.csv
+2026-08-04 00:53:07 | INFO     | Task24 | recommendations.csv loaded successfully (996 records).
+2026-08-04 00:53:07 | INFO     | Task24 | All datasets loaded successfully.
+2026-08-04 00:53:07 | INFO     | Task24 | ============================================================
+2026-08-04 00:53:07 | INFO     | Task24 | Starting validation...
+2026-08-04 00:53:07 | INFO     | Task24 | ============================================================
+2026-08-04 00:53:07 | INFO     | Task24 | Validating students dataset...
+2026-08-04 00:53:07 | INFO     | Task24 | Students dataset validation passed.
+2026-08-04 00:53:07 | INFO     | Task24 | Validating jobs dataset...
+2026-08-04 00:53:07 | INFO     | Task24 | Jobs dataset validation passed.
+2026-08-04 00:53:07 | INFO     | Task24 | Validating recommendations...
+2026-08-04 00:53:07 | INFO     | Task24 | Recommendations validation passed.
+2026-08-04 00:53:07 | INFO     | Task24 | All validations passed successfully.
+2026-08-04 00:53:07 | INFO     | Task24 | ============================================================
+2026-08-04 00:53:07 | INFO     | Task24 | Running Fairness Audit
+2026-08-04 00:53:07 | INFO     | Task24 | ============================================================
+2026-08-04 00:53:07 | INFO     | Task24 | Selection threshold: 55
+2026-08-04 00:53:07 | INFO     | Task24 | Minimum Disparate Impact Required: 0.74
+2026-08-04 00:53:07 | INFO     | Task24 | Attaching preferred_domain information...
+2026-08-04 00:53:07 | INFO     | Task24 | Fairness Report:
+2026-08-04 00:53:07 | INFO     | Task24 | Data Analytics     Count=136    Selected=117    Rate=0.8603 AvgScore=60.04
+2026-08-04 00:53:07 | INFO     | Task24 | DevOps             Count=168    Selected=149    Rate=0.8869 AvgScore=60.51
+2026-08-04 00:53:07 | INFO     | Task24 | AI/ML              Count=148    Selected=130    Rate=0.8784 AvgScore=61.44
+2026-08-04 00:53:07 | INFO     | Task24 | Testing            Count=126    Selected=114    Rate=0.9048 AvgScore=61.90
+2026-08-04 00:53:07 | INFO     | Task24 | Backend            Count=128    Selected=108    Rate=0.8438 AvgScore=60.21
+2026-08-04 00:53:07 | INFO     | Task24 | Frontend           Count=158    Selected=142    Rate=0.8987 AvgScore=62.30
+2026-08-04 00:53:07 | INFO     | Task24 | Full Stack         Count=132    Selected=109    Rate=0.8258 AvgScore=59.54
+2026-08-04 00:53:07 | INFO     | Task24 | Highest Selection Rate : 0.9048
+2026-08-04 00:53:07 | INFO     | Task24 | Lowest Selection Rate  : 0.8258
+2026-08-04 00:53:07 | INFO     | Task24 | Disparate Impact       : 0.9127
+2026-08-04 00:53:07 | INFO     | Task24 | Parity Gap             : 0.079
+2026-08-04 00:53:07 | INFO     | Task24 | Fairness Status        : PASS
+2026-08-04 00:53:32 | INFO     | Task24 | ============================================================
+2026-08-04 00:53:32 | INFO     | Task24 | Loading all datasets...
+2026-08-04 00:53:32 | INFO     | Task24 | ============================================================
+2026-08-04 00:53:32 | INFO     | Task24 | Loading file: students.csv
+2026-08-04 00:53:32 | INFO     | Task24 | students.csv loaded successfully (500 records).
+2026-08-04 00:53:32 | INFO     | Task24 | Loading file: jobs.csv
+2026-08-04 00:53:32 | INFO     | Task24 | jobs.csv loaded successfully (200 records).
+2026-08-04 00:53:32 | INFO     | Task24 | Loading file: recommendations.csv
+2026-08-04 00:53:32 | ERROR    | Task24 | Failed to load recommendations.csv: File not found: C:\ML Projects\Phase3_Task24_Launch Rehearsal\data\recommendations.csv
+Traceback (most recent call last):
+  File "C:\ML Projects\Phase3_Task24_Launch Rehearsal\src\data_loader.py", line 42, in load_csv
+    raise DataFileNotFoundError(
+        f"File not found: {file_path}"
+    )
+src.exceptions.DataFileNotFoundError: File not found: C:\ML Projects\Phase3_Task24_Launch Rehearsal\data\recommendations.csv
+2026-08-04 00:53:32 | ERROR    | Task24 | Dataset loading failed: File not found: C:\ML Projects\Phase3_Task24_Launch Rehearsal\data\recommendations.csv
+Traceback (most recent call last):
+  File "C:\ML Projects\Phase3_Task24_Launch Rehearsal\src\data_loader.py", line 129, in load_all_data
+    recommendations = load_recommendations()
+  File "C:\ML Projects\Phase3_Task24_Launch Rehearsal\src\data_loader.py", line 106, in load_recommendations
+    return load_csv(
+        config.RECOMMENDATIONS_FILE,
+        config.REQUIRED_RECOMMENDATION_COLUMNS,
+    )
+  File "C:\ML Projects\Phase3_Task24_Launch Rehearsal\src\data_loader.py", line 42, in load_csv
+    raise DataFileNotFoundError(
+        f"File not found: {file_path}"
+    )
+src.exceptions.DataFileNotFoundError: File not found: C:\ML Projects\Phase3_Task24_Launch Rehearsal\data\recommendations.csv
+2026-08-04 00:53:32 | ERROR    | Task24 | Fairness audit failed: File not found: C:\ML Projects\Phase3_Task24_Launch Rehearsal\data\recommendations.csv
+Traceback (most recent call last):
+  File "C:\ML Projects\Phase3_Task24_Launch Rehearsal\src\routes.py", line 264, in fairness_audit
+    load_all_data()
+    ~~~~~~~~~~~~~^^
+  File "C:\ML Projects\Phase3_Task24_Launch Rehearsal\src\data_loader.py", line 129, in load_all_data
+    recommendations = load_recommendations()
+  File "C:\ML Projects\Phase3_Task24_Launch Rehearsal\src\data_loader.py", line 106, in load_recommendations
+    return load_csv(
+        config.RECOMMENDATIONS_FILE,
+        config.REQUIRED_RECOMMENDATION_COLUMNS,
+    )
+  File "C:\ML Projects\Phase3_Task24_Launch Rehearsal\src\data_loader.py", line 42, in load_csv
+    raise DataFileNotFoundError(
+        f"File not found: {file_path}"
+    )
+src.exceptions.DataFileNotFoundError: File not found: C:\ML Projects\Phase3_Task24_Launch Rehearsal\data\recommendations.csv
+2026-08-04 00:53:50 | INFO     | Task24 | ============================================================
+2026-08-04 00:53:50 | INFO     | Task24 | Loading all datasets...
+2026-08-04 00:53:50 | INFO     | Task24 | ============================================================
+2026-08-04 00:53:50 | INFO     | Task24 | Loading file: students.csv
+2026-08-04 00:53:50 | INFO     | Task24 | students.csv loaded successfully (500 records).
+2026-08-04 00:53:50 | INFO     | Task24 | Loading file: jobs.csv
+2026-08-04 00:53:50 | INFO     | Task24 | jobs.csv loaded successfully (200 records).
+2026-08-04 00:53:50 | INFO     | Task24 | Loading file: recommendations.csv
+2026-08-04 00:53:50 | INFO     | Task24 | recommendations.csv loaded successfully (996 records).
+2026-08-04 00:53:50 | INFO     | Task24 | All datasets loaded successfully.
+2026-08-04 00:53:50 | INFO     | Task24 | ============================================================
+2026-08-04 00:53:50 | INFO     | Task24 | Calculating Model Metrics
+2026-08-04 00:53:50 | INFO     | Task24 | ============================================================
+2026-08-04 00:53:50 | INFO     | Task24 | Generating evaluation labels.
+2026-08-04 00:53:50 | INFO     | Task24 | Metrics calculated successfully.
+2026-08-04 00:53:50 | INFO     | Task24 | Metric Results:
+2026-08-04 00:53:50 | INFO     | Task24 | Accuracy              : 0.6988
+2026-08-04 00:53:50 | INFO     | Task24 | Precision             : 1.0
+2026-08-04 00:53:50 | INFO     | Task24 | Recall                : 0.6548
+2026-08-04 00:53:50 | INFO     | Task24 | F1 Score              : 0.7914
+2026-08-04 00:53:50 | INFO     | Task24 | False Positive Rate   : 0.0
+2026-08-04 00:53:50 | INFO     | Task24 | Coverage              : 0.5713
+2026-08-04 00:53:50 | INFO     | Task24 | Average Match Score   : 60.87
+2026-08-04 00:53:50 | INFO     | Task24 | Baseline Precision    : 1.0
+2026-08-04 00:53:50 | INFO     | Task24 | Model Improvement    : 0.0
+2026-08-04 00:54:06 | INFO     | Task24 | ============================================================
+2026-08-04 00:54:06 | INFO     | Task24 | Loading all datasets...
+2026-08-04 00:54:06 | INFO     | Task24 | ============================================================
+2026-08-04 00:54:06 | INFO     | Task24 | Loading file: students.csv
+2026-08-04 00:54:06 | INFO     | Task24 | students.csv loaded successfully (500 records).
+2026-08-04 00:54:06 | INFO     | Task24 | Loading file: jobs.csv
+2026-08-04 00:54:06 | INFO     | Task24 | jobs.csv loaded successfully (200 records).
+2026-08-04 00:54:06 | INFO     | Task24 | Loading file: recommendations.csv
+2026-08-04 00:54:06 | INFO     | Task24 | recommendations.csv loaded successfully (996 records).
+2026-08-04 00:54:06 | INFO     | Task24 | All datasets loaded successfully.
+2026-08-04 00:54:06 | INFO     | Task24 | Building feature table...
+2026-08-04 00:54:10 | INFO     | Task24 | Feature table created successfully (100000 rows)
+2026-08-04 00:54:10 | INFO     | Task24 | Generating recommendations...
+2026-08-04 00:54:11 | INFO     | Task24 | 100000 recommendations generated.
+2026-08-04 00:54:11 | INFO     | Task24 | ============================================================
+2026-08-04 00:54:11 | INFO     | Task24 | Running Fairness Audit
+2026-08-04 00:54:11 | INFO     | Task24 | ============================================================
+2026-08-04 00:54:11 | INFO     | Task24 | Selection threshold: 55
+2026-08-04 00:54:11 | INFO     | Task24 | Minimum Disparate Impact Required: 0.74
+2026-08-04 00:54:11 | INFO     | Task24 | Attaching preferred_domain information...
+2026-08-04 00:54:12 | INFO     | Task24 | Fairness Report:
+2026-08-04 00:54:12 | INFO     | Task24 | DevOps             Count=17000  Selected=1515   Rate=0.0891 AvgScore=34.21
+2026-08-04 00:54:12 | INFO     | Task24 | Frontend           Count=15800  Selected=1605   Rate=0.1016 AvgScore=35.20
+2026-08-04 00:54:12 | INFO     | Task24 | Full Stack         Count=13200  Selected=1256   Rate=0.0952 AvgScore=35.87
+2026-08-04 00:54:12 | INFO     | Task24 | Data Analytics     Count=13800  Selected=1376   Rate=0.0997 AvgScore=35.37
+2026-08-04 00:54:12 | INFO     | Task24 | Testing            Count=12600  Selected=1205   Rate=0.0956 AvgScore=34.79
+2026-08-04 00:54:12 | INFO     | Task24 | Backend            Count=12800  Selected=1066   Rate=0.0833 AvgScore=34.72
+2026-08-04 00:54:12 | INFO     | Task24 | AI/ML              Count=14800  Selected=1646   Rate=0.1112 AvgScore=36.99
+2026-08-04 00:54:12 | INFO     | Task24 | Highest Selection Rate : 0.1112
+2026-08-04 00:54:12 | INFO     | Task24 | Lowest Selection Rate  : 0.0833
+2026-08-04 00:54:12 | INFO     | Task24 | Disparate Impact       : 0.7491
+2026-08-04 00:54:12 | INFO     | Task24 | Parity Gap             : 0.0279
+2026-08-04 00:54:12 | INFO     | Task24 | Fairness Status        : PASS
+2026-08-04 00:54:12 | INFO     | Task24 | ============================================================
+2026-08-04 00:54:12 | INFO     | Task24 | Calculating Model Metrics
+2026-08-04 00:54:12 | INFO     | Task24 | ============================================================
+2026-08-04 00:54:12 | INFO     | Task24 | Generating evaluation labels.
+2026-08-04 00:54:12 | INFO     | Task24 | Metrics calculated successfully.
+2026-08-04 00:54:12 | INFO     | Task24 | Metric Results:
+2026-08-04 00:54:12 | INFO     | Task24 | Accuracy              : 0.6988
+2026-08-04 00:54:12 | INFO     | Task24 | Precision             : 1.0
+2026-08-04 00:54:12 | INFO     | Task24 | Recall                : 0.6548
+2026-08-04 00:54:12 | INFO     | Task24 | F1 Score              : 0.7914
+2026-08-04 00:54:12 | INFO     | Task24 | False Positive Rate   : 0.0
+2026-08-04 00:54:12 | INFO     | Task24 | Coverage              : 0.5713
+2026-08-04 00:54:12 | INFO     | Task24 | Average Match Score   : 60.87
+2026-08-04 00:54:12 | INFO     | Task24 | Baseline Precision    : 1.0
+2026-08-04 00:54:12 | INFO     | Task24 | Model Improvement    : 0.0
+2026-08-04 00:54:12 | INFO     | Task24 | ============================================================
+2026-08-04 00:54:12 | INFO     | Task24 | Generating Explainability Report
+2026-08-04 00:54:12 | INFO     | Task24 | ============================================================
+2026-08-04 00:54:16 | INFO     | Task24 | Explainability generated for 100000 records.
+2026-08-04 00:54:16 | INFO     | Task24 | ============================================================
+2026-08-04 00:54:16 | INFO     | Task24 | Running Launch Readiness Checks
+2026-08-04 00:54:16 | INFO     | Task24 | ============================================================
+2026-08-04 00:54:16 | INFO     | Task24 | Launch checks completed.
+2026-08-04 00:54:16 | INFO     | Task24 | Fairness Check       : PASS
+2026-08-04 00:54:16 | INFO     | Task24 | Precision Check      : PASS (Threshold: 0.7)
+2026-08-04 00:54:16 | INFO     | Task24 | Recall Check         : PASS (Threshold: 0.65)
+2026-08-04 00:54:16 | INFO     | Task24 | False Positive Rate  : PASS (Max: 0.2)
+2026-08-04 00:54:16 | INFO     | Task24 | Explainability Check : PASS
+2026-08-04 00:54:16 | INFO     | Task24 | ------------------------------------------------------------
+2026-08-04 00:54:16 | INFO     | Task24 | Launch Ready         : YES
+2026-08-04 00:54:16 | INFO     | Task24 | ============================================================
+2026-08-04 00:54:16 | INFO     | Task24 | ============================================================
+2026-08-04 00:54:16 | INFO     | Task24 | Generating Model Sign-off
+2026-08-04 00:54:16 | INFO     | Task24 | ============================================================
+2026-08-04 00:54:16 | INFO     | Task24 | Model Sign-off: APPROVED
+2026-08-04 00:54:16 | INFO     | Task24 | Decision Reason: All launch validation checks passed. Model is ready for production deployment.
+2026-08-04 00:54:30 | INFO     | Task24 | Task 24 API shutdown completed.

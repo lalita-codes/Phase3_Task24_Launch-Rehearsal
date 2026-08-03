@@ -1,0 +1,31 @@
+{
+    "model_name": "PlaceMux Recommendation Model",
+    "version": "1.0",
+    "task": "Task 24 - Launch Rehearsal",
+    "purpose": "Fairness Close + Model Sign-off",
+    "metrics": {
+        "total_recommendations": 996,
+        "accuracy": 0.6988,
+        "precision": 1.0,
+        "recall": 0.6548,
+        "f1_score": 0.7914,
+        "false_positive_rate": 0.0,
+        "recommendation_coverage": 0.5713,
+        "average_match_score": 60.87,
+        "true_positive": 569,
+        "true_negative": 127,
+        "false_positive": 0,
+        "false_negative": 300,
+        "baseline": {
+            "method": "match_score_threshold",
+            "precision": 1.0
+        },
+        "model_improvement_over_baseline": 0.0,
+        "class_distribution": {
+            "positive_matches": 869,
+            "negative_matches": 127
+        }
+    },
+    "approval_status": "APPROVED",
+    "production_ready": true
+}

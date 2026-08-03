@@ -1,0 +1,75 @@
+{
+    "fairness_attribute": "preferred_domain",
+    "evaluation_method": "Match score threshold based selection",
+    "match_score_threshold": 55,
+    "group_statistics": {
+        "DevOps": {
+            "total_records": 17000,
+            "selected_records": 1515,
+            "selection_rate": 0.0891,
+            "average_match_score": 34.21,
+            "minimum_match_score": 5.0,
+            "maximum_match_score": 70.0
+        },
+        "Frontend": {
+            "total_records": 15800,
+            "selected_records": 1605,
+            "selection_rate": 0.1016,
+            "average_match_score": 35.2,
+            "minimum_match_score": 5.0,
+            "maximum_match_score": 70.0
+        },
+        "Full Stack": {
+            "total_records": 13200,
+            "selected_records": 1256,
+            "selection_rate": 0.0952,
+            "average_match_score": 35.87,
+            "minimum_match_score": 5.0,
+            "maximum_match_score": 70.0
+        },
+        "Data Analytics": {
+            "total_records": 13800,
+            "selected_records": 1376,
+            "selection_rate": 0.0997,
+            "average_match_score": 35.37,
+            "minimum_match_score": 5.0,
+            "maximum_match_score": 70.0
+        },
+        "Testing": {
+            "total_records": 12600,
+            "selected_records": 1205,
+            "selection_rate": 0.0956,
+            "average_match_score": 34.79,
+            "minimum_match_score": 5.0,
+            "maximum_match_score": 65.0
+        },
+        "Backend": {
+            "total_records": 12800,
+            "selected_records": 1066,
+            "selection_rate": 0.0833,
+            "average_match_score": 34.72,
+            "minimum_match_score": 5.0,
+            "maximum_match_score": 65.0
+        },
+        "AI/ML": {
+            "total_records": 14800,
+            "selected_records": 1646,
+            "selection_rate": 0.1112,
+            "average_match_score": 36.99,
+            "minimum_match_score": 5.0,
+            "maximum_match_score": 65.0
+        }
+    },
+    "fairness_metrics": {
+        "highest_selection_rate": 0.1112,
+        "lowest_selection_rate": 0.0833,
+        "highest_group": "AI/ML",
+        "lowest_group": "Backend",
+        "average_selection_rate": 0.0965,
+        "disparate_impact": 0.7491,
+        "parity_gap": 0.0279
+    },
+    "minimum_required": 0.74,
+    "fairness_status": "PASS",
+    "mitigation_action": "Fairness requirements satisfied."
+}

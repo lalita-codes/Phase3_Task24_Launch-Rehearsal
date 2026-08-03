@@ -1,0 +1,8 @@
+{
+    "runtime_seconds": 9.3852,
+    "throughput": 10655.07,
+    "memory_usage_mb": 262.97,
+    "students_processed": 500,
+    "jobs_processed": 200,
+    "recommendations_processed": 100000
+}

@@ -1,0 +1,997 @@
+student_id,job_id,match_score,matched_skills,missing_skills,coverage,confidence,reason,status
+S0003,J0191,59,"Machine Learning,TensorFlow","Azure,JavaScript,React",40,MEDIUM,"Matched Machine Learning, TensorFlow. Azure, JavaScript, React missing.",NOT RECOMMENDED
+S0003,J0135,55,"Excel,TensorFlow","Node.js,Scikit-learn",50,MEDIUM,"Matched Excel, TensorFlow. Node.js, Scikit-learn missing. Preferred domain differs from job domain (AI/ML).",NOT RECOMMENDED
+S0004,J0009,55,"Azure,Docker","Node.js,Tableau",50,MEDIUM,"Matched Azure, Docker. Node.js, Tableau missing. Preferred domain differs from job domain (Frontend).",NOT RECOMMENDED
+S0004,J0044,55,"Machine Learning,Spring Boot","AWS,Python",50,MEDIUM,"Matched Machine Learning, Spring Boot. AWS, Python missing. Preferred domain differs from job domain (Data Analytics).",NOT RECOMMENDED
+S0005,J0047,55,"Node.js,Spring Boot","Flask,Linux",50,MEDIUM,"Matched Node.js, Spring Boot. Flask, Linux missing. Preferred domain differs from job domain (Backend).",NOT RECOMMENDED
+S0005,J0052,50,"Node.js,REST API,Spring Boot","JavaScript,Machine Learning,TensorFlow",50,LOW,"Matched Node.js, REST API, Spring Boot. JavaScript, Machine Learning, TensorFlow missing. Preferred domain differs from job domain (Testing). Needs 1 more year(s) experience.",NOT RECOMMENDED
+S0006,J0025,70,"Django,Machine Learning,Tableau",Testing,75,MEDIUM,"Matched Django, Machine Learning, Tableau. Testing missing. Preferred domain differs from job domain (Backend).",RECOMMENDED
+S0006,J0021,59,"Django,Tableau","C++,Flask,Python",40,MEDIUM,"Matched Django, Tableau. C++, Flask, Python missing.",NOT RECOMMENDED
+S0007,J0151,83,"Pandas,React,Selenium,Spring Boot",Git,80,HIGH,"Matched Pandas, React, Selenium and 1 more. Git missing.",RECOMMENDED
+S0007,J0107,75,"Django,Selenium,Spring Boot",SQL,75,MEDIUM,"Matched Django, Selenium, Spring Boot. SQL missing. Needs 1 more year(s) experience.",RECOMMENDED
+S0008,J0047,55,"Flask,Linux","Node.js,Spring Boot",50,MEDIUM,"Matched Flask, Linux. Node.js, Spring Boot missing. Preferred domain differs from job domain (Backend).",NOT RECOMMENDED
+S0008,J0049,55,"AWS,TensorFlow","Deep Learning,Power BI",50,MEDIUM,"Matched AWS, TensorFlow. Deep Learning, Power BI missing. Preferred domain differs from job domain (Testing).",NOT RECOMMENDED
+S0009,J0200,61,"CSS,Django,NumPy","Azure,REST API",60,MEDIUM,"Matched CSS, Django, NumPy. Azure, REST API missing. Preferred domain differs from job domain (DevOps).",RECOMMENDED
+S0009,J0033,59,"CSS,NumPy","MySQL,Pandas,Scikit-learn",40,MEDIUM,"Matched CSS, NumPy. MySQL, Pandas, Scikit-learn missing.",NOT RECOMMENDED
+S0010,J0004,71,"Docker,Machine Learning,React","AWS,Selenium",60,MEDIUM,"Matched Docker, Machine Learning, React. AWS, Selenium missing.",RECOMMENDED
+S0010,J0013,65,"Docker,Machine Learning,React","C++,Java,Tableau",50,MEDIUM,"Matched Docker, Machine Learning, React. C++, Java, Tableau missing.",RECOMMENDED
+S0011,J0117,65,"Django,MySQL,Pandas","Java,Python,Selenium",50,MEDIUM,"Matched Django, MySQL, Pandas. Java, Python, Selenium missing.",RECOMMENDED
+S0011,J0053,59,"Azure,Pandas","Scikit-learn,Spring Boot,Testing",40,MEDIUM,"Matched Azure, Pandas. Scikit-learn, Spring Boot, Testing missing.",NOT RECOMMENDED
+S0012,J0101,65,"Flask,Python,React","Git,Pandas,TensorFlow",50,MEDIUM,"Matched Flask, Python, React. Git, Pandas, TensorFlow missing.",RECOMMENDED
+S0012,J0167,65,"Flask,Machine Learning,REST API","CSS,Django,Excel",50,MEDIUM,"Matched Flask, Machine Learning, REST API. CSS, Django, Excel missing.",RECOMMENDED
+S0013,J0113,70,"Docker,HTML,Testing",Django,75,MEDIUM,"Matched Docker, HTML, Testing. Django missing. Preferred domain differs from job domain (Testing).",RECOMMENDED
+S0013,J0108,55,"Docker,HTML,Python","AWS,CSS,Machine Learning",50,MEDIUM,"Matched Docker, HTML, Python. AWS, CSS, Machine Learning missing. Preferred domain differs from job domain (AI/ML).",NOT RECOMMENDED
+S0014,J0062,65,"AWS,Power BI","Azure,Java",50,MEDIUM,"Matched AWS, Power BI. Azure, Java missing.",RECOMMENDED
+S0014,J0125,65,"AWS,JavaScript,Power BI,Spring Boot","React,SQL",67,MEDIUM,"Matched AWS, JavaScript, Power BI and 1 more. React, SQL missing. Preferred domain differs from job domain (Data Analytics).",RECOMMENDED
+S0015,J0179,40,Linux,"AWS,C++,Node.js,SQL,Selenium",17,LOW,"Matched Linux. AWS, C++, Node.js missing. Needs 1 more year(s) experience.",NOT RECOMMENDED
+S0015,J0033,37,Scikit-learn,"CSS,MySQL,NumPy,Pandas",20,LOW,"Matched Scikit-learn. CSS, MySQL, NumPy missing. Preferred domain differs from job domain (Testing).",NOT RECOMMENDED
+S0016,J0156,70,"Flask,MySQL,React",SQL,75,MEDIUM,"Matched Flask, MySQL, React. SQL missing. Preferred domain differs from job domain (Testing).",RECOMMENDED
+S0016,J0120,65,"AWS,MySQL","Machine Learning,SQL",50,MEDIUM,"Matched AWS, MySQL. Machine Learning, SQL missing.",RECOMMENDED
+S0017,J0048,70,"Deep Learning,Flask,Git",Spring Boot,75,MEDIUM,"Matched Deep Learning, Flask, Git. Spring Boot missing. Preferred domain differs from job domain (AI/ML).",RECOMMENDED
+S0017,J0055,70,"Deep Learning,Git,NumPy",Django,75,MEDIUM,"Matched Deep Learning, Git, NumPy. Django missing. Preferred domain differs from job domain (Backend).",RECOMMENDED
+S0018,J0179,50,"C++,Node.js","AWS,Linux,SQL,Selenium",33,LOW,"Matched C++, Node.js. AWS, Linux, SQL missing. Needs 1 more year(s) experience.",NOT RECOMMENDED
+S0018,J0076,49,"Node.js,React","Azure,Git,TensorFlow",40,LOW,"Matched Node.js, React. Azure, Git, TensorFlow missing. Preferred domain differs from job domain (Backend).",NOT RECOMMENDED
+S0019,J0045,70,"CSS,Flask,NumPy",Node.js,75,MEDIUM,"Matched CSS, Flask, NumPy. Node.js missing. Preferred domain differs from job domain (DevOps).",RECOMMENDED
+S0019,J0156,70,"Flask,MySQL,React",SQL,75,MEDIUM,"Matched Flask, MySQL, React. SQL missing. Preferred domain differs from job domain (Testing).",RECOMMENDED
+S0020,J0148,68,"Docker,Excel,HTML,Power BI",Django,80,MEDIUM,"Matched Docker, Excel, HTML and 1 more. Django missing. Preferred domain differs from job domain (Frontend). Needs 1 more year(s) experience.",RECOMMENDED
+S0020,J0108,45,"Docker,HTML","AWS,CSS,Machine Learning,Python",33,LOW,"Matched Docker, HTML. AWS, CSS, Machine Learning missing. Preferred domain differs from job domain (AI/ML).",NOT RECOMMENDED
+S0021,J0200,71,"Azure,NumPy,REST API","CSS,Django",60,MEDIUM,"Matched Azure, NumPy, REST API. CSS, Django missing.",RECOMMENDED
+S0021,J0176,70,"Azure,NumPy,SQL",Java,75,MEDIUM,"Matched Azure, NumPy, SQL. Java missing. Preferred domain differs from job domain (AI/ML).",RECOMMENDED
+S0022,J0147,50,REST API,"CSS,Git,MySQL",25,LOW,"Matched REST API. CSS, Git, MySQL missing.",NOT RECOMMENDED
+S0022,J0108,45,HTML,"AWS,CSS,Docker,Machine Learning,Python",17,LOW,"Matched HTML. AWS, CSS, Docker missing.",NOT RECOMMENDED
+S0023,J0033,61,"CSS,NumPy,Pandas","MySQL,Scikit-learn",60,MEDIUM,"Matched CSS, NumPy, Pandas. MySQL, Scikit-learn missing. Preferred domain differs from job domain (Testing).",RECOMMENDED
+S0023,J0127,59,"Excel,NumPy","Machine Learning,Spring Boot,TensorFlow",40,MEDIUM,"Matched Excel, NumPy. Machine Learning, Spring Boot, TensorFlow missing.",NOT RECOMMENDED
+S0024,J0009,55,"Azure,Docker","Node.js,Tableau",50,MEDIUM,"Matched Azure, Docker. Node.js, Tableau missing. Preferred domain differs from job domain (Frontend).",NOT RECOMMENDED
+S0024,J0055,55,"Deep Learning,Git","Django,NumPy",50,MEDIUM,"Matched Deep Learning, Git. Django, NumPy missing. Preferred domain differs from job domain (Backend).",NOT RECOMMENDED
+S0025,J0168,80,"Java,Node.js,TensorFlow",MySQL,75,HIGH,"Matched Java, Node.js, TensorFlow. MySQL missing.",RECOMMENDED
+S0025,J0152,70,"Java,Node.js,TensorFlow",SQL,75,MEDIUM,"Matched Java, Node.js, TensorFlow. SQL missing. Preferred domain differs from job domain (Testing).",RECOMMENDED
+S0026,J0069,50,Flask,"CSS,Java,Testing",25,LOW,"Matched Flask. CSS, Java, Testing missing.",NOT RECOMMENDED
+S0026,J0103,45,"C++,Spring Boot","Django,Git,SQL,Testing",33,LOW,"Matched C++, Spring Boot. Django, Git, SQL missing. Preferred domain differs from job domain (AI/ML).",NOT RECOMMENDED
+S0027,J0047,80,"Flask,Linux,Node.js",Spring Boot,75,HIGH,"Matched Flask, Linux, Node.js. Spring Boot missing.",RECOMMENDED
+S0027,J0071,66,"C++,Linux,Node.js","Azure,MySQL",60,MEDIUM,"Matched C++, Linux, Node.js. Azure, MySQL missing. Needs 1 more year(s) experience.",RECOMMENDED
+S0028,J0037,55,"Deep Learning,Django,HTML","AWS,Java,NumPy",50,MEDIUM,"Matched Deep Learning, Django, HTML. AWS, Java, NumPy missing. Preferred domain differs from job domain (AI/ML).",NOT RECOMMENDED
+S0028,J0055,55,"Deep Learning,Django","Git,NumPy",50,MEDIUM,"Matched Deep Learning, Django. Git, NumPy missing. Preferred domain differs from job domain (Backend).",NOT RECOMMENDED
+S0029,J0067,65,"JavaScript,React","Python,Spring Boot",50,MEDIUM,"Matched JavaScript, React. Python, Spring Boot missing.",RECOMMENDED
+S0029,J0191,59,"JavaScript,React","Azure,Machine Learning,TensorFlow",40,MEDIUM,"Matched JavaScript, React. Azure, Machine Learning, TensorFlow missing.",NOT RECOMMENDED
+S0030,J0151,56,"Git,React,Spring Boot","Pandas,Selenium",60,MEDIUM,"Matched Git, React, Spring Boot. Pandas, Selenium missing. Preferred domain differs from job domain (Data Analytics). Needs 1 more year(s) experience.",NOT RECOMMENDED
+S0030,J0047,55,"Linux,Spring Boot","Flask,Node.js",50,MEDIUM,"Matched Linux, Spring Boot. Flask, Node.js missing. Preferred domain differs from job domain (Backend).",NOT RECOMMENDED
+S0031,J0029,65,"Docker,React","Pandas,SQL",50,MEDIUM,"Matched Docker, React. Pandas, SQL missing.",RECOMMENDED
+S0031,J0120,65,"Machine Learning,MySQL","AWS,SQL",50,MEDIUM,"Matched Machine Learning, MySQL. AWS, SQL missing.",RECOMMENDED
+S0032,J0144,61,"JavaScript,Machine Learning,Testing","Excel,Flask",60,MEDIUM,"Matched JavaScript, Machine Learning, Testing. Excel, Flask missing. Preferred domain differs from job domain (Full Stack).",RECOMMENDED
+S0032,J0007,60,"Machine Learning,Testing","MySQL,Power BI",50,MEDIUM,"Matched Machine Learning, Testing. MySQL, Power BI missing. Needs 1 more year(s) experience.",RECOMMENDED
+S0033,J0029,40,"Docker,Pandas","React,SQL",50,LOW,"Matched Docker, Pandas. React, SQL missing. CGPA below required 7.14.",NOT RECOMMENDED
+S0033,J0024,34,"Docker,Pandas","Power BI,Python,Tableau",40,LOW,"Matched Docker, Pandas. Power BI, Python, Tableau missing. CGPA below required 7.87.",NOT RECOMMENDED
+S0034,J0069,65,"Java,Testing","CSS,Flask",50,MEDIUM,"Matched Java, Testing. CSS, Flask missing.",RECOMMENDED
+S0034,J0161,55,"MySQL,Node.js,Testing","Excel,Linux,Spring Boot",50,MEDIUM,"Matched MySQL, Node.js, Testing. Excel, Linux, Spring Boot missing. Preferred domain differs from job domain (Backend).",NOT RECOMMENDED
+S0035,J0020,59,"Flask,Testing","Java,JavaScript,Node.js",40,MEDIUM,"Matched Flask, Testing. Java, JavaScript, Node.js missing.",NOT RECOMMENDED
+S0035,J0007,55,"Power BI,Testing","Machine Learning,MySQL",50,MEDIUM,"Matched Power BI, Testing. Machine Learning, MySQL missing. Preferred domain differs from job domain (AI/ML).",NOT RECOMMENDED
+S0036,J0053,61,"Azure,Pandas,Testing","Scikit-learn,Spring Boot",60,MEDIUM,"Matched Azure, Pandas, Testing. Scikit-learn, Spring Boot missing. Preferred domain differs from job domain (DevOps).",RECOMMENDED
+S0036,J0002,55,"Azure,Pandas","React,Tableau",50,MEDIUM,"Matched Azure, Pandas. React, Tableau missing. Preferred domain differs from job domain (Frontend).",NOT RECOMMENDED
+S0037,J0002,60,"Azure,Pandas","React,Tableau",50,MEDIUM,"Matched Azure, Pandas. React, Tableau missing. Needs 1 more year(s) experience.",RECOMMENDED
+S0037,J0122,60,"Git,Pandas,Selenium",C++,75,MEDIUM,"Matched Git, Pandas, Selenium. C++ missing. Needs 2 more year(s) experience.",RECOMMENDED
+S0038,J0006,55,"Linux,REST API","JavaScript,Machine Learning,Node.js,React",33,MEDIUM,"Matched Linux, REST API. JavaScript, Machine Learning, Node.js missing.",NOT RECOMMENDED
+S0038,J0049,55,"Deep Learning,Power BI","AWS,TensorFlow",50,MEDIUM,"Matched Deep Learning, Power BI. AWS, TensorFlow missing. Preferred domain differs from job domain (Testing).",NOT RECOMMENDED
+S0039,J0105,65,"AWS,Machine Learning","C++,Java",50,MEDIUM,"Matched AWS, Machine Learning. C++, Java missing.",RECOMMENDED
+S0039,J0123,65,"Django,Machine Learning","JavaScript,MySQL",50,MEDIUM,"Matched Django, Machine Learning. JavaScript, MySQL missing.",RECOMMENDED
+S0040,J0132,70,"Java,Machine Learning,Node.js",Git,75,MEDIUM,"Matched Java, Machine Learning, Node.js. Git missing. Preferred domain differs from job domain (Data Analytics).",RECOMMENDED
+S0040,J0152,70,"Java,Node.js,SQL",TensorFlow,75,MEDIUM,"Matched Java, Node.js, SQL. TensorFlow missing. Preferred domain differs from job domain (Testing).",RECOMMENDED
+S0041,J0009,55,"Node.js,Tableau","Azure,Docker",50,MEDIUM,"Matched Node.js, Tableau. Azure, Docker missing. Preferred domain differs from job domain (Frontend).",NOT RECOMMENDED
+S0041,J0014,55,"Node.js,NumPy,Tableau","CSS,Django,Selenium",50,MEDIUM,"Matched Node.js, NumPy, Tableau. CSS, Django, Selenium missing. Preferred domain differs from job domain (Data Analytics).",NOT RECOMMENDED
+S0042,J0129,80,"Docker,Flask,Testing",TensorFlow,75,HIGH,"Matched Docker, Flask, Testing. TensorFlow missing.",RECOMMENDED
+S0042,J0126,70,"Flask,REST API,Selenium",CSS,75,MEDIUM,"Matched Flask, REST API, Selenium. CSS missing. Preferred domain differs from job domain (AI/ML).",RECOMMENDED
+S0043,J0113,65,"Docker,Testing","Django,HTML",50,MEDIUM,"Matched Docker, Testing. Django, HTML missing.",RECOMMENDED
+S0043,J0020,59,"JavaScript,Testing","Flask,Java,Node.js",40,MEDIUM,"Matched JavaScript, Testing. Flask, Java, Node.js missing.",NOT RECOMMENDED
+S0044,J0181,56,"Excel,NumPy,Tableau","JavaScript,Scikit-learn",60,MEDIUM,"Matched Excel, NumPy, Tableau. JavaScript, Scikit-learn missing. Preferred domain differs from job domain (Testing). Needs 1 more year(s) experience.",NOT RECOMMENDED
+S0044,J0159,55,"Excel,Tableau","Git,MySQL,Power BI,Selenium",33,MEDIUM,"Matched Excel, Tableau. Git, MySQL, Power BI missing.",NOT RECOMMENDED
+S0045,J0009,65,"Azure,Node.js","Docker,Tableau",50,MEDIUM,"Matched Azure, Node.js. Docker, Tableau missing.",RECOMMENDED
+S0045,J0085,60,"Azure,Excel","Django,REST API",50,MEDIUM,"Matched Azure, Excel. Django, REST API missing. Needs 1 more year(s) experience.",RECOMMENDED
+S0046,J0185,66,"C++,Flask,JavaScript","HTML,SQL",60,MEDIUM,"Matched C++, Flask, JavaScript. HTML, SQL missing. Needs 1 more year(s) experience.",RECOMMENDED
+S0046,J0048,65,"Deep Learning,Flask","Git,Spring Boot",50,MEDIUM,"Matched Deep Learning, Flask. Git, Spring Boot missing.",RECOMMENDED
+S0047,J0069,65,"CSS,Java","Flask,Testing",50,MEDIUM,"Matched CSS, Java. Flask, Testing missing.",RECOMMENDED
+S0047,J0195,59,"Java,Python","Linux,MySQL,Node.js",40,MEDIUM,"Matched Java, Python. Linux, MySQL, Node.js missing.",NOT RECOMMENDED
+S0048,J0175,59,"Git,MySQL","C++,Excel,NumPy",40,MEDIUM,"Matched Git, MySQL. C++, Excel, NumPy missing.",NOT RECOMMENDED
+S0048,J0018,55,"MySQL,Scikit-learn","Deep Learning,Java,Python,Spring Boot",33,MEDIUM,"Matched MySQL, Scikit-learn. Deep Learning, Java, Python missing.",NOT RECOMMENDED
+S0049,J0065,73,"HTML,Java,JavaScript,SQL",Testing,80,MEDIUM,"Matched HTML, Java, JavaScript and 1 more. Testing missing. Preferred domain differs from job domain (Backend).",RECOMMENDED
+S0049,J0023,70,"HTML,JavaScript,React",Selenium,75,MEDIUM,"Matched HTML, JavaScript, React. Selenium missing. Preferred domain differs from job domain (DevOps).",RECOMMENDED
+S0050,J0023,70,"HTML,JavaScript,React",Selenium,75,MEDIUM,"Matched HTML, JavaScript, React. Selenium missing. Preferred domain differs from job domain (DevOps).",RECOMMENDED
+S0050,J0113,65,"HTML,Testing","Django,Docker",50,MEDIUM,"Matched HTML, Testing. Django, Docker missing.",RECOMMENDED
+S0051,J0110,65,"AWS,CSS,Scikit-learn","Git,Python,Tableau",50,MEDIUM,"Matched AWS, CSS, Scikit-learn. Git, Python, Tableau missing.",RECOMMENDED
+S0051,J0136,65,"AWS,CSS,JavaScript",Docker,75,MEDIUM,"Matched AWS, CSS, JavaScript. Docker missing. Preferred domain differs from job domain (AI/ML). Needs 1 more year(s) experience.",RECOMMENDED
+S0052,J0156,65,"MySQL,React","Flask,SQL",50,MEDIUM,"Matched MySQL, React. Flask, SQL missing.",RECOMMENDED
+S0052,J0072,61,"MySQL,Scikit-learn,Testing","REST API,Spring Boot",60,MEDIUM,"Matched MySQL, Scikit-learn, Testing. REST API, Spring Boot missing. Preferred domain differs from job domain (Frontend).",RECOMMENDED
+S0053,J0019,59,"NumPy,React","AWS,Docker,JavaScript",40,MEDIUM,"Matched NumPy, React. AWS, Docker, JavaScript missing.",NOT RECOMMENDED
+S0053,J0148,59,"Excel,HTML","Django,Docker,Power BI",40,MEDIUM,"Matched Excel, HTML. Django, Docker, Power BI missing.",NOT RECOMMENDED
+S0054,J0062,65,"AWS,Power BI","Azure,Java",50,MEDIUM,"Matched AWS, Power BI. Azure, Java missing.",RECOMMENDED
+S0054,J0159,55,"Power BI,Tableau","Excel,Git,MySQL,Selenium",33,MEDIUM,"Matched Power BI, Tableau. Excel, Git, MySQL missing.",NOT RECOMMENDED
+S0055,J0097,65,"CSS,Tableau","HTML,Pandas",50,MEDIUM,"Matched CSS, Tableau. HTML, Pandas missing.",RECOMMENDED
+S0055,J0101,65,"Flask,Python,TensorFlow","Git,Pandas,React",50,MEDIUM,"Matched Flask, Python, TensorFlow. Git, Pandas, React missing.",RECOMMENDED
+S0056,J0021,83,"C++,Django,Flask,Python",Tableau,80,HIGH,"Matched C++, Django, Flask and 1 more. Tableau missing.",RECOMMENDED
+S0056,J0084,80,"C++,Django,Python",MySQL,75,HIGH,"Matched C++, Django, Python. MySQL missing.",RECOMMENDED
+S0057,J0039,55,"AWS,Testing","Git,Node.js",50,MEDIUM,"Matched AWS, Testing. Git, Node.js missing. Preferred domain differs from job domain (Frontend).",NOT RECOMMENDED
+S0057,J0077,55,"HTML,TensorFlow,Testing","React,SQL,Spring Boot",50,MEDIUM,"Matched HTML, TensorFlow, Testing. React, SQL, Spring Boot missing. Preferred domain differs from job domain (Testing).",NOT RECOMMENDED
+S0058,J0062,45,"AWS,Java,Power BI",Azure,75,LOW,"Matched AWS, Java, Power BI. Azure missing. CGPA below required 6.9. Preferred domain differs from job domain (DevOps).",NOT RECOMMENDED
+S0058,J0148,44,"Django,Power BI","Docker,Excel,HTML",40,LOW,"Matched Django, Power BI. Docker, Excel, HTML missing. Preferred domain differs from job domain (Frontend). Needs 1 more year(s) experience.",NOT RECOMMENDED
+S0059,J0119,71,"Flask,MySQL,SQL","Node.js,React",60,MEDIUM,"Matched Flask, MySQL, SQL. Node.js, React missing.",RECOMMENDED
+S0059,J0069,65,"CSS,Flask","Java,Testing",50,MEDIUM,"Matched CSS, Flask. Java, Testing missing.",RECOMMENDED
+S0060,J0182,61,"AWS,Deep Learning,Git","Power BI,React",60,MEDIUM,"Matched AWS, Deep Learning, Git. Power BI, React missing. Preferred domain differs from job domain (Frontend).",RECOMMENDED
+S0060,J0029,60,"Pandas,SQL","Docker,React",50,MEDIUM,"Matched Pandas, SQL. Docker, React missing. Needs 1 more year(s) experience.",RECOMMENDED
+S0061,J0012,55,"C++,Node.js","Deep Learning,Excel,JavaScript,Scikit-learn",33,MEDIUM,"Matched C++, Node.js. Deep Learning, Excel, JavaScript missing.",NOT RECOMMENDED
+S0061,J0047,55,"Linux,Node.js","Flask,Spring Boot",50,MEDIUM,"Matched Linux, Node.js. Flask, Spring Boot missing. Preferred domain differs from job domain (Backend).",NOT RECOMMENDED
+S0062,J0111,70,"C++,Power BI,React",Django,75,MEDIUM,"Matched C++, Power BI, React. Django missing. Preferred domain differs from job domain (Testing).",RECOMMENDED
+S0062,J0196,61,"Excel,Flask,Power BI","Java,Scikit-learn",60,MEDIUM,"Matched Excel, Flask, Power BI. Java, Scikit-learn missing. Preferred domain differs from job domain (Backend).",RECOMMENDED
+S0063,J0113,65,"HTML,Testing","Django,Docker",50,MEDIUM,"Matched HTML, Testing. Django, Docker missing.",RECOMMENDED
+S0063,J0161,65,"Excel,Linux,MySQL,Testing","Node.js,Spring Boot",67,MEDIUM,"Matched Excel, Linux, MySQL and 1 more. Node.js, Spring Boot missing. Preferred domain differs from job domain (Backend).",RECOMMENDED
+S0064,J0010,65,"AWS,Docker","REST API,Scikit-learn",50,MEDIUM,"Matched AWS, Docker. REST API, Scikit-learn missing.",RECOMMENDED
+S0064,J0108,65,"AWS,CSS,Docker,HTML","Machine Learning,Python",67,MEDIUM,"Matched AWS, CSS, Docker and 1 more. Machine Learning, Python missing. Preferred domain differs from job domain (AI/ML).",RECOMMENDED
+S0065,J0047,70,"Flask,Node.js,Spring Boot",Linux,75,MEDIUM,"Matched Flask, Node.js, Spring Boot. Linux missing. Preferred domain differs from job domain (Backend).",RECOMMENDED
+S0065,J0009,65,"Node.js,Tableau","Azure,Docker",50,MEDIUM,"Matched Node.js, Tableau. Azure, Docker missing.",RECOMMENDED
+S0066,J0109,65,"Git,TensorFlow,Testing",Tableau,75,MEDIUM,"Matched Git, TensorFlow, Testing. Tableau missing. Preferred domain differs from job domain (Testing). Needs 1 more year(s) experience.",RECOMMENDED
+S0066,J0199,65,"Git,TensorFlow","Flask,NumPy",50,MEDIUM,"Matched Git, TensorFlow. Flask, NumPy missing.",RECOMMENDED
+S0067,J0110,65,"AWS,CSS,Git,Scikit-learn","Python,Tableau",67,MEDIUM,"Matched AWS, CSS, Git and 1 more. Python, Tableau missing. Preferred domain differs from job domain (Frontend).",RECOMMENDED
+S0067,J0033,59,"CSS,Scikit-learn","MySQL,NumPy,Pandas",40,MEDIUM,"Matched CSS, Scikit-learn. MySQL, NumPy, Pandas missing.",NOT RECOMMENDED
+S0068,J0110,65,"Git,Scikit-learn,Tableau","AWS,CSS,Python",50,MEDIUM,"Matched Git, Scikit-learn, Tableau. AWS, CSS, Python missing.",RECOMMENDED
+S0068,J0009,50,Tableau,"Azure,Docker,Node.js",25,LOW,"Matched Tableau. Azure, Docker, Node.js missing.",NOT RECOMMENDED
+S0069,J0049,70,"Deep Learning,Power BI,TensorFlow",AWS,75,MEDIUM,"Matched Deep Learning, Power BI, TensorFlow. AWS missing. Preferred domain differs from job domain (Testing).",RECOMMENDED
+S0069,J0102,65,"Deep Learning,HTML,Machine Learning,Power BI","Docker,Scikit-learn",67,MEDIUM,"Matched Deep Learning, HTML, Machine Learning and 1 more. Docker, Scikit-learn missing. Preferred domain differs from job domain (Frontend).",RECOMMENDED
+S0070,J0163,65,"AWS,Git,NumPy","HTML,MySQL,Node.js",50,MEDIUM,"Matched AWS, Git, NumPy. HTML, MySQL, Node.js missing.",RECOMMENDED
+S0070,J0136,55,"AWS,Docker","CSS,JavaScript",50,MEDIUM,"Matched AWS, Docker. CSS, JavaScript missing. Preferred domain differs from job domain (AI/ML).",NOT RECOMMENDED
+S0071,J0068,60,"Deep Learning,Pandas,Scikit-learn","Azure,C++,Node.js",50,MEDIUM,"Matched Deep Learning, Pandas, Scikit-learn. Azure, C++, Node.js missing. Needs 1 more year(s) experience.",RECOMMENDED
+S0071,J0024,56,"Pandas,Power BI,Python","Docker,Tableau",60,MEDIUM,"Matched Pandas, Power BI, Python. Docker, Tableau missing. Preferred domain differs from job domain (DevOps). Needs 1 more year(s) experience.",NOT RECOMMENDED
+S0072,J0166,70,"AWS,CSS,SQL",Machine Learning,75,MEDIUM,"Matched AWS, CSS, SQL. Machine Learning missing. Preferred domain differs from job domain (Data Analytics).",RECOMMENDED
+S0072,J0110,65,"AWS,CSS,Python","Git,Scikit-learn,Tableau",50,MEDIUM,"Matched AWS, CSS, Python. Git, Scikit-learn, Tableau missing.",RECOMMENDED
+S0073,J0093,65,"C++,Linux,REST API","Azure,Machine Learning,MySQL",50,MEDIUM,"Matched C++, Linux, REST API. Azure, Machine Learning, MySQL missing.",RECOMMENDED
+S0073,J0050,61,"CSS,REST API,SQL","Git,MySQL",60,MEDIUM,"Matched CSS, REST API, SQL. Git, MySQL missing. Preferred domain differs from job domain (Full Stack).",RECOMMENDED
+S0074,J0125,55,"AWS,React,SQL","JavaScript,Power BI,Spring Boot",50,MEDIUM,"Matched AWS, React, SQL. JavaScript, Power BI, Spring Boot missing. Preferred domain differs from job domain (Data Analytics).",NOT RECOMMENDED
+S0074,J0177,55,"AWS,Deep Learning","Flask,Python",50,MEDIUM,"Matched AWS, Deep Learning. Flask, Python missing. Preferred domain differs from job domain (AI/ML).",NOT RECOMMENDED
+S0075,J0047,55,"Node.js,Spring Boot","Flask,Linux",50,MEDIUM,"Matched Node.js, Spring Boot. Flask, Linux missing. Preferred domain differs from job domain (Backend).",NOT RECOMMENDED
+S0075,J0124,55,"Deep Learning,Spring Boot","Azure,C++,CSS,Django",33,MEDIUM,"Matched Deep Learning, Spring Boot. Azure, C++, CSS missing.",NOT RECOMMENDED
+S0076,J0151,61,"Pandas,React,Selenium","Git,Spring Boot",60,MEDIUM,"Matched Pandas, React, Selenium. Git, Spring Boot missing. Preferred domain differs from job domain (Data Analytics).",RECOMMENDED
+S0076,J0029,55,"Pandas,React","Docker,SQL",50,MEDIUM,"Matched Pandas, React. Docker, SQL missing. Preferred domain differs from job domain (DevOps).",NOT RECOMMENDED
+S0077,J0192,44,"HTML,REST API","Java,Tableau,TensorFlow",40,LOW,"Matched HTML, REST API. Java, Tableau, TensorFlow missing. Preferred domain differs from job domain (Frontend). Needs 1 more year(s) experience.",NOT RECOMMENDED
+S0077,J0041,40,"C++,Git,HTML","Docker,SQL,Testing",50,LOW,"Matched C++, Git, HTML. Docker, SQL, Testing missing. CGPA below required 7.77.",NOT RECOMMENDED
+S0078,J0154,60,"MySQL,Selenium","HTML,TensorFlow",50,MEDIUM,"Matched MySQL, Selenium. HTML, TensorFlow missing. Needs 1 more year(s) experience.",RECOMMENDED
+S0078,J0046,45,"Django,Machine Learning","Java,NumPy,React,Spring Boot",33,LOW,"Matched Django, Machine Learning. Java, NumPy, React missing. Preferred domain differs from job domain (DevOps).",NOT RECOMMENDED
+S0079,J0030,61,"Deep Learning,HTML,Selenium","Docker,Linux",60,MEDIUM,"Matched Deep Learning, HTML, Selenium. Docker, Linux missing. Preferred domain differs from job domain (AI/ML).",RECOMMENDED
+S0079,J0091,59,"Deep Learning,Git","Azure,Java,Pandas",40,MEDIUM,"Matched Deep Learning, Git. Azure, Java, Pandas missing.",NOT RECOMMENDED
+S0080,J0154,50,TensorFlow,"HTML,MySQL,Selenium",25,LOW,"Matched TensorFlow. HTML, MySQL, Selenium missing.",NOT RECOMMENDED
+S0080,J0148,49,"Docker,Excel","Django,HTML,Power BI",40,LOW,"Matched Docker, Excel. Django, HTML, Power BI missing. Preferred domain differs from job domain (Frontend).",NOT RECOMMENDED
+S0081,J0065,71,"Java,JavaScript,Testing","HTML,SQL",60,MEDIUM,"Matched Java, JavaScript, Testing. HTML, SQL missing.",RECOMMENDED
+S0081,J0069,70,"CSS,Java,Testing",Flask,75,MEDIUM,"Matched CSS, Java, Testing. Flask missing. Preferred domain differs from job domain (Frontend).",RECOMMENDED
+S0082,J0049,65,"Power BI,TensorFlow","AWS,Deep Learning",50,MEDIUM,"Matched Power BI, TensorFlow. AWS, Deep Learning missing.",RECOMMENDED
+S0082,J0003,56,"Excel,Power BI,TensorFlow","REST API,React",60,MEDIUM,"Matched Excel, Power BI, TensorFlow. REST API, React missing. Preferred domain differs from job domain (DevOps). Needs 1 more year(s) experience.",NOT RECOMMENDED
+S0083,J0002,60,"React,Tableau","Azure,Pandas",50,MEDIUM,"Matched React, Tableau. Azure, Pandas missing. Needs 1 more year(s) experience.",RECOMMENDED
+S0083,J0182,59,"AWS,React","Deep Learning,Git,Power BI",40,MEDIUM,"Matched AWS, React. Deep Learning, Git, Power BI missing.",NOT RECOMMENDED
+S0084,J0067,55,"JavaScript,Python","React,Spring Boot",50,MEDIUM,"Matched JavaScript, Python. React, Spring Boot missing. Preferred domain differs from job domain (Data Analytics).",NOT RECOMMENDED
+S0084,J0128,55,"JavaScript,Python","Azure,CSS",50,MEDIUM,"Matched JavaScript, Python. Azure, CSS missing. Preferred domain differs from job domain (AI/ML).",NOT RECOMMENDED
+S0085,J0046,65,"Java,Machine Learning,NumPy,React","Django,Spring Boot",67,MEDIUM,"Matched Java, Machine Learning, NumPy and 1 more. Django, Spring Boot missing. Preferred domain differs from job domain (DevOps).",RECOMMENDED
+S0085,J0105,65,"AWS,Java,Machine Learning",C++,75,MEDIUM,"Matched AWS, Java, Machine Learning. C++ missing. Preferred domain differs from job domain (Testing). Needs 1 more year(s) experience.",RECOMMENDED
+S0086,J0053,53,"Azure,Pandas,Scikit-learn,Spring Boot",Testing,80,LOW,"Matched Azure, Pandas, Scikit-learn and 1 more. Testing missing. CGPA below required 7.92. Needs 1 more year(s) experience.",NOT RECOMMENDED
+S0086,J0033,49,"Pandas,Scikit-learn","CSS,MySQL,NumPy",40,LOW,"Matched Pandas, Scikit-learn. CSS, MySQL, NumPy missing. Preferred domain differs from job domain (Testing).",NOT RECOMMENDED
+S0087,J0165,61,"CSS,Django,Linux","Deep Learning,SQL",60,MEDIUM,"Matched CSS, Django, Linux. Deep Learning, SQL missing. Preferred domain differs from job domain (Full Stack).",RECOMMENDED
+S0087,J0059,60,"Linux,MySQL","Machine Learning,Python",50,MEDIUM,"Matched Linux, MySQL. Machine Learning, Python missing. Needs 1 more year(s) experience.",RECOMMENDED
+S0088,J0023,65,"HTML,React","JavaScript,Selenium",50,MEDIUM,"Matched HTML, React. JavaScript, Selenium missing.",RECOMMENDED
+S0088,J0079,65,"HTML,MySQL,React,Tableau","Deep Learning,Spring Boot",67,MEDIUM,"Matched HTML, MySQL, React and 1 more. Deep Learning, Spring Boot missing. Preferred domain differs from job domain (Full Stack).",RECOMMENDED
+S0089,J0076,59,"Azure,TensorFlow","Git,Node.js,React",40,MEDIUM,"Matched Azure, TensorFlow. Git, Node.js, React missing.",NOT RECOMMENDED
+S0089,J0052,50,"JavaScript,Machine Learning,TensorFlow","Node.js,REST API,Spring Boot",50,LOW,"Matched JavaScript, Machine Learning, TensorFlow. Node.js, REST API, Spring Boot missing. Preferred domain differs from job domain (Testing). Needs 1 more year(s) experience.",NOT RECOMMENDED
+S0090,J0056,65,"Tableau,TensorFlow","Flask,SQL",50,MEDIUM,"Matched Tableau, TensorFlow. Flask, SQL missing.",RECOMMENDED
+S0090,J0182,61,"AWS,Power BI,React","Deep Learning,Git",60,MEDIUM,"Matched AWS, Power BI, React. Deep Learning, Git missing. Preferred domain differs from job domain (Frontend).",RECOMMENDED
+S0091,J0140,71,"Git,Java,TensorFlow","JavaScript,Testing",60,MEDIUM,"Matched Git, Java, TensorFlow. JavaScript, Testing missing.",RECOMMENDED
+S0091,J0069,65,"CSS,Java","Flask,Testing",50,MEDIUM,"Matched CSS, Java. Flask, Testing missing.",RECOMMENDED
+S0092,J0011,66,"JavaScript,Node.js,TensorFlow","Java,React",60,MEDIUM,"Matched JavaScript, Node.js, TensorFlow. Java, React missing. Needs 1 more year(s) experience.",RECOMMENDED
+S0092,J0052,60,"JavaScript,Node.js,REST API,TensorFlow","Machine Learning,Spring Boot",67,MEDIUM,"Matched JavaScript, Node.js, REST API and 1 more. Machine Learning, Spring Boot missing. Preferred domain differs from job domain (Testing). Needs 1 more year(s) experience.",RECOMMENDED
+S0093,J0138,70,"C++,CSS,Django",Python,75,MEDIUM,"Matched C++, CSS, Django. Python missing. Preferred domain differs from job domain (Data Analytics).",RECOMMENDED
+S0093,J0147,70,"CSS,MySQL,REST API",Git,75,MEDIUM,"Matched CSS, MySQL, REST API. Git missing. Preferred domain differs from job domain (AI/ML).",RECOMMENDED
+S0094,J0192,61,"REST API,Tableau,TensorFlow","HTML,Java",60,MEDIUM,"Matched REST API, Tableau, TensorFlow. HTML, Java missing. Preferred domain differs from job domain (Frontend).",RECOMMENDED
+S0094,J0101,55,"Flask,React,TensorFlow","Git,Pandas,Python",50,MEDIUM,"Matched Flask, React, TensorFlow. Git, Pandas, Python missing. Preferred domain differs from job domain (Testing).",NOT RECOMMENDED
+S0095,J0010,55,"Docker,Scikit-learn","AWS,REST API",50,MEDIUM,"Matched Docker, Scikit-learn. AWS, REST API missing. Preferred domain differs from job domain (Backend).",NOT RECOMMENDED
+S0095,J0041,55,"C++,Docker,SQL","Git,HTML,Testing",50,MEDIUM,"Matched C++, Docker, SQL. Git, HTML, Testing missing. Preferred domain differs from job domain (Backend).",NOT RECOMMENDED
+S0096,J0148,49,"Excel,Power BI","Django,Docker,HTML",40,LOW,"Matched Excel, Power BI. Django, Docker, HTML missing. Preferred domain differs from job domain (Frontend).",NOT RECOMMENDED
+S0096,J0159,40,"Excel,MySQL,Power BI","Git,Selenium,Tableau",50,LOW,"Matched Excel, MySQL, Power BI. Git, Selenium, Tableau missing. CGPA below required 7.27.",NOT RECOMMENDED
+S0097,J0072,56,"REST API,Scikit-learn,Spring Boot","MySQL,Testing",60,MEDIUM,"Matched REST API, Scikit-learn, Spring Boot. MySQL, Testing missing. Preferred domain differs from job domain (Frontend). Needs 1 more year(s) experience.",NOT RECOMMENDED
+S0097,J0069,55,"CSS,Flask","Java,Testing",50,MEDIUM,"Matched CSS, Flask. Java, Testing missing. Preferred domain differs from job domain (Frontend).",NOT RECOMMENDED
+S0098,J0113,55,"HTML,Testing","Django,Docker",50,MEDIUM,"Matched HTML, Testing. Django, Docker missing. Preferred domain differs from job domain (Testing).",NOT RECOMMENDED
+S0098,J0037,50,"Deep Learning,HTML","AWS,Django,Java,NumPy",33,LOW,"Matched Deep Learning, HTML. AWS, Django, Java missing. Needs 1 more year(s) experience.",NOT RECOMMENDED
+S0099,J0037,65,"Deep Learning,HTML,NumPy","AWS,Django,Java",50,MEDIUM,"Matched Deep Learning, HTML, NumPy. AWS, Django, Java missing.",RECOMMENDED
+S0099,J0066,61,"Deep Learning,Machine Learning,NumPy","React,TensorFlow",60,MEDIUM,"Matched Deep Learning, Machine Learning, NumPy. React, TensorFlow missing. Preferred domain differs from job domain (DevOps).",RECOMMENDED
+S0100,J0177,70,"Deep Learning,Flask,Python",AWS,75,MEDIUM,"Matched Deep Learning, Flask, Python. AWS missing. Preferred domain differs from job domain (AI/ML).",RECOMMENDED
+S0100,J0059,60,"Linux,Machine Learning,Python",MySQL,75,MEDIUM,"Matched Linux, Machine Learning, Python. MySQL missing. Needs 3 more year(s) experience.",RECOMMENDED
+S0101,J0062,70,"AWS,Azure,Power BI",Java,75,MEDIUM,"Matched AWS, Azure, Power BI. Java missing. Preferred domain differs from job domain (DevOps).",RECOMMENDED
+S0101,J0049,65,"AWS,Power BI","Deep Learning,TensorFlow",50,MEDIUM,"Matched AWS, Power BI. Deep Learning, TensorFlow missing.",RECOMMENDED
+S0102,J0026,66,"Flask,MySQL,Testing","C++,Tableau",60,MEDIUM,"Matched Flask, MySQL, Testing. C++, Tableau missing. Needs 1 more year(s) experience.",RECOMMENDED
+S0102,J0025,65,"Django,Testing","Machine Learning,Tableau",50,MEDIUM,"Matched Django, Testing. Machine Learning, Tableau missing.",RECOMMENDED
+S0103,J0033,49,"NumPy,Pandas","CSS,MySQL,Scikit-learn",40,LOW,"Matched NumPy, Pandas. CSS, MySQL, Scikit-learn missing. Preferred domain differs from job domain (Testing).",NOT RECOMMENDED
+S0103,J0148,49,"Docker,Excel","Django,HTML,Power BI",40,LOW,"Matched Docker, Excel. Django, HTML, Power BI missing. Preferred domain differs from job domain (Frontend).",NOT RECOMMENDED
+S0104,J0009,65,"Azure,Docker","Node.js,Tableau",50,MEDIUM,"Matched Azure, Docker. Node.js, Tableau missing.",RECOMMENDED
+S0104,J0129,65,"Docker,TensorFlow","Flask,Testing",50,MEDIUM,"Matched Docker, TensorFlow. Flask, Testing missing.",RECOMMENDED
+S0105,J0114,71,"Azure,C++,React","Deep Learning,Django",60,MEDIUM,"Matched Azure, C++, React. Deep Learning, Django missing.",RECOMMENDED
+S0105,J0111,70,"C++,Power BI,React",Django,75,MEDIUM,"Matched C++, Power BI, React. Django missing. Preferred domain differs from job domain (Testing).",RECOMMENDED
+S0106,J0100,66,"Django,Machine Learning,Node.js","Azure,SQL",60,MEDIUM,"Matched Django, Machine Learning, Node.js. Azure, SQL missing. Needs 1 more year(s) experience.",RECOMMENDED
+S0106,J0123,60,"Django,Machine Learning","JavaScript,MySQL",50,MEDIUM,"Matched Django, Machine Learning. JavaScript, MySQL missing. Needs 1 more year(s) experience.",RECOMMENDED
+S0107,J0157,73,"C++,Django,Spring Boot,TensorFlow",Java,80,MEDIUM,"Matched C++, Django, Spring Boot and 1 more. Java missing. Preferred domain differs from job domain (Full Stack).",RECOMMENDED
+S0107,J0111,65,"C++,Django","Power BI,React",50,MEDIUM,"Matched C++, Django. Power BI, React missing.",RECOMMENDED
+S0108,J0102,55,"Deep Learning,Scikit-learn","Docker,HTML,Machine Learning,Power BI",33,MEDIUM,"Matched Deep Learning, Scikit-learn. Docker, HTML, Machine Learning missing.",NOT RECOMMENDED
+S0108,J0069,50,CSS,"Flask,Java,Testing",25,LOW,"Matched CSS. Flask, Java, Testing missing.",NOT RECOMMENDED
+S0109,J0001,55,"Excel,SQL","AWS,Docker,React,Selenium",33,MEDIUM,"Matched Excel, SQL. AWS, Docker, React missing.",NOT RECOMMENDED
+S0109,J0025,55,"Django,Testing","Machine Learning,Tableau",50,MEDIUM,"Matched Django, Testing. Machine Learning, Tableau missing. Preferred domain differs from job domain (Backend).",NOT RECOMMENDED
+S0110,J0036,60,"HTML,SQL,Scikit-learn","Java,Linux,Testing",50,MEDIUM,"Matched HTML, SQL, Scikit-learn. Java, Linux, Testing missing. Needs 1 more year(s) experience.",RECOMMENDED
+S0110,J0061,55,"Power BI,Scikit-learn","CSS,Testing",50,MEDIUM,"Matched Power BI, Scikit-learn. CSS, Testing missing. Preferred domain differs from job domain (AI/ML).",NOT RECOMMENDED
+S0111,J0104,54,"C++,HTML","Django,Flask,Selenium",40,LOW,"Matched C++, HTML. Django, Flask, Selenium missing. Needs 1 more year(s) experience.",NOT RECOMMENDED
+S0111,J0097,50,HTML,"CSS,Pandas,Tableau",25,LOW,"Matched HTML. CSS, Pandas, Tableau missing.",NOT RECOMMENDED
+S0112,J0175,59,"MySQL,NumPy","C++,Excel,Git",40,MEDIUM,"Matched MySQL, NumPy. C++, Excel, Git missing.",NOT RECOMMENDED
+S0112,J0009,55,"Azure,Node.js","Docker,Tableau",50,MEDIUM,"Matched Azure, Node.js. Docker, Tableau missing. Preferred domain differs from job domain (Frontend).",NOT RECOMMENDED
+S0113,J0005,61,"Python,Spring Boot,Testing","JavaScript,MySQL",60,MEDIUM,"Matched Python, Spring Boot, Testing. JavaScript, MySQL missing. Preferred domain differs from job domain (Frontend).",RECOMMENDED
+S0113,J0018,55,"Python,Spring Boot","Deep Learning,Java,MySQL,Scikit-learn",33,MEDIUM,"Matched Python, Spring Boot. Deep Learning, Java, MySQL missing.",NOT RECOMMENDED
+S0114,J0128,55,"Azure,Python","CSS,JavaScript",50,MEDIUM,"Matched Azure, Python. CSS, JavaScript missing. Preferred domain differs from job domain (AI/ML).",NOT RECOMMENDED
+S0114,J0200,47,Azure,"CSS,Django,NumPy,REST API",20,LOW,"Matched Azure. CSS, Django, NumPy missing.",NOT RECOMMENDED
+S0115,J0136,70,"CSS,Docker,JavaScript",AWS,75,MEDIUM,"Matched CSS, Docker, JavaScript. AWS missing. Preferred domain differs from job domain (AI/ML).",RECOMMENDED
+S0115,J0148,49,"Docker,Excel","Django,HTML,Power BI",40,LOW,"Matched Docker, Excel. Django, HTML, Power BI missing. Preferred domain differs from job domain (Frontend).",NOT RECOMMENDED
+S0116,J0020,71,"Flask,Java,JavaScript","Node.js,Testing",60,MEDIUM,"Matched Flask, Java, JavaScript. Node.js, Testing missing.",RECOMMENDED
+S0116,J0058,65,"Deep Learning,Docker,Java,JavaScript","Linux,Node.js",67,MEDIUM,"Matched Deep Learning, Docker, Java and 1 more. Linux, Node.js missing. Preferred domain differs from job domain (Backend).",RECOMMENDED
+S0117,J0147,65,"CSS,Git","MySQL,REST API",50,MEDIUM,"Matched CSS, Git. MySQL, REST API missing.",RECOMMENDED
+S0117,J0126,60,"CSS,Selenium","Flask,REST API",50,MEDIUM,"Matched CSS, Selenium. Flask, REST API missing. Needs 1 more year(s) experience.",RECOMMENDED
+S0118,J0009,65,"Node.js,Tableau","Azure,Docker",50,MEDIUM,"Matched Node.js, Tableau. Azure, Docker missing.",RECOMMENDED
+S0118,J0011,61,"Node.js,React,TensorFlow","Java,JavaScript",60,MEDIUM,"Matched Node.js, React, TensorFlow. Java, JavaScript missing. Preferred domain differs from job domain (Full Stack).",RECOMMENDED
+S0119,J0010,55,"AWS,REST API","Docker,Scikit-learn",50,MEDIUM,"Matched AWS, REST API. Docker, Scikit-learn missing. Preferred domain differs from job domain (Backend).",NOT RECOMMENDED
+S0119,J0025,55,"Django,Testing","Machine Learning,Tableau",50,MEDIUM,"Matched Django, Testing. Machine Learning, Tableau missing. Preferred domain differs from job domain (Backend).",NOT RECOMMENDED
+S0120,J0056,80,"Flask,SQL,TensorFlow",Tableau,75,HIGH,"Matched Flask, SQL, TensorFlow. Tableau missing.",RECOMMENDED
+S0120,J0129,70,"Docker,Flask,TensorFlow",Testing,75,MEDIUM,"Matched Docker, Flask, TensorFlow. Testing missing. Preferred domain differs from job domain (Frontend).",RECOMMENDED
+S0121,J0148,49,"Docker,Excel","Django,HTML,Power BI",40,LOW,"Matched Docker, Excel. Django, HTML, Power BI missing. Preferred domain differs from job domain (Frontend).",NOT RECOMMENDED
+S0121,J0103,45,"C++,SQL","Django,Git,Spring Boot,Testing",33,LOW,"Matched C++, SQL. Django, Git, Spring Boot missing. Preferred domain differs from job domain (AI/ML).",NOT RECOMMENDED
+S0122,J0144,71,"Excel,Flask,Testing","JavaScript,Machine Learning",60,MEDIUM,"Matched Excel, Flask, Testing. JavaScript, Machine Learning missing.",RECOMMENDED
+S0122,J0056,70,"Flask,SQL,TensorFlow",Tableau,75,MEDIUM,"Matched Flask, SQL, TensorFlow. Tableau missing. Preferred domain differs from job domain (Backend).",RECOMMENDED
+S0123,J0134,61,"JavaScript,Node.js,NumPy","CSS,REST API",60,MEDIUM,"Matched JavaScript, Node.js, NumPy. CSS, REST API missing. Preferred domain differs from job domain (DevOps).",RECOMMENDED
+S0123,J0045,55,"Node.js,NumPy","CSS,Flask",50,MEDIUM,"Matched Node.js, NumPy. CSS, Flask missing. Preferred domain differs from job domain (DevOps).",NOT RECOMMENDED
+S0124,J0053,66,"Azure,Scikit-learn,Spring Boot","Pandas,Testing",60,MEDIUM,"Matched Azure, Scikit-learn, Spring Boot. Pandas, Testing missing. Needs 1 more year(s) experience.",RECOMMENDED
+S0124,J0062,65,"AWS,Azure","Java,Power BI",50,MEDIUM,"Matched AWS, Azure. Java, Power BI missing.",RECOMMENDED
+S0125,J0177,70,"AWS,Deep Learning,Python",Flask,75,MEDIUM,"Matched AWS, Deep Learning, Python. Flask missing. Preferred domain differs from job domain (AI/ML).",RECOMMENDED
+S0125,J0062,65,"AWS,Power BI","Azure,Java",50,MEDIUM,"Matched AWS, Power BI. Azure, Java missing.",RECOMMENDED
+S0126,J0019,71,"Docker,JavaScript,NumPy","AWS,React",60,MEDIUM,"Matched Docker, JavaScript, NumPy. AWS, React missing.",RECOMMENDED
+S0126,J0172,65,"JavaScript,NumPy","MySQL,Scikit-learn",50,MEDIUM,"Matched JavaScript, NumPy. MySQL, Scikit-learn missing.",RECOMMENDED
+S0127,J0179,60,"AWS,C++,Node.js","Linux,SQL,Selenium",50,MEDIUM,"Matched AWS, C++, Node.js. Linux, SQL, Selenium missing. Needs 1 more year(s) experience.",RECOMMENDED
+S0127,J0047,55,"Node.js,Spring Boot","Flask,Linux",50,MEDIUM,"Matched Node.js, Spring Boot. Flask, Linux missing. Preferred domain differs from job domain (Backend).",NOT RECOMMENDED
+S0128,J0069,55,"CSS,Flask","Java,Testing",50,MEDIUM,"Matched CSS, Flask. Java, Testing missing. Preferred domain differs from job domain (Frontend).",NOT RECOMMENDED
+S0128,J0161,55,"Excel,Spring Boot","Linux,MySQL,Node.js,Testing",33,MEDIUM,"Matched Excel, Spring Boot. Linux, MySQL, Node.js missing.",NOT RECOMMENDED
+S0129,J0020,61,"Flask,JavaScript,Node.js","Java,Testing",60,MEDIUM,"Matched Flask, JavaScript, Node.js. Java, Testing missing. Preferred domain differs from job domain (Testing).",RECOMMENDED
+S0129,J0047,55,"Flask,Node.js","Linux,Spring Boot",50,MEDIUM,"Matched Flask, Node.js. Linux, Spring Boot missing. Preferred domain differs from job domain (Backend).",NOT RECOMMENDED
+S0130,J0177,65,"AWS,Deep Learning","Flask,Python",50,MEDIUM,"Matched AWS, Deep Learning. Flask, Python missing.",RECOMMENDED
+S0130,J0108,55,"AWS,Machine Learning","CSS,Docker,HTML,Python",33,MEDIUM,"Matched AWS, Machine Learning. CSS, Docker, HTML missing.",NOT RECOMMENDED
+S0131,J0101,55,"Flask,Git,React","Pandas,Python,TensorFlow",50,MEDIUM,"Matched Flask, Git, React. Pandas, Python, TensorFlow missing. Preferred domain differs from job domain (Testing).",NOT RECOMMENDED
+S0131,J0102,55,"Power BI,Scikit-learn","Deep Learning,Docker,HTML,Machine Learning",33,MEDIUM,"Matched Power BI, Scikit-learn. Deep Learning, Docker, HTML missing.",NOT RECOMMENDED
+S0132,J0052,65,"Node.js,REST API,TensorFlow","JavaScript,Machine Learning,Spring Boot",50,MEDIUM,"Matched Node.js, REST API, TensorFlow. JavaScript, Machine Learning, Spring Boot missing.",RECOMMENDED
+S0132,J0152,65,"Node.js,TensorFlow","Java,SQL",50,MEDIUM,"Matched Node.js, TensorFlow. Java, SQL missing.",RECOMMENDED
+S0133,J0142,59,"Pandas,Spring Boot","Django,Java,Power BI",40,MEDIUM,"Matched Pandas, Spring Boot. Django, Java, Power BI missing.",NOT RECOMMENDED
+S0133,J0002,55,"Azure,Pandas","React,Tableau",50,MEDIUM,"Matched Azure, Pandas. React, Tableau missing. Preferred domain differs from job domain (Frontend).",NOT RECOMMENDED
+S0134,J0010,65,"Docker,REST API","AWS,Scikit-learn",50,MEDIUM,"Matched Docker, REST API. AWS, Scikit-learn missing.",RECOMMENDED
+S0134,J0056,65,"Tableau,TensorFlow","Flask,SQL",50,MEDIUM,"Matched Tableau, TensorFlow. Flask, SQL missing.",RECOMMENDED
+S0135,J0007,65,"MySQL,Power BI","Machine Learning,Testing",50,MEDIUM,"Matched MySQL, Power BI. Machine Learning, Testing missing.",RECOMMENDED
+S0135,J0094,65,"Docker,MySQL,Power BI","Flask,HTML,Pandas",50,MEDIUM,"Matched Docker, MySQL, Power BI. Flask, HTML, Pandas missing.",RECOMMENDED
+S0136,J0097,80,"CSS,HTML,Pandas",Tableau,75,HIGH,"Matched CSS, HTML, Pandas. Tableau missing.",RECOMMENDED
+S0136,J0104,71,"C++,Django,HTML","Flask,Selenium",60,MEDIUM,"Matched C++, Django, HTML. Flask, Selenium missing.",RECOMMENDED
+S0137,J0124,75,"C++,CSS,Deep Learning,Django","Azure,Spring Boot",67,MEDIUM,"Matched C++, CSS, Deep Learning and 1 more. Azure, Spring Boot missing.",RECOMMENDED
+S0137,J0078,71,"C++,CSS,Django","Flask,Java",60,MEDIUM,"Matched C++, CSS, Django. Flask, Java missing.",RECOMMENDED
+S0138,J0189,65,"Java,Linux","C++,Docker",50,MEDIUM,"Matched Java, Linux. C++, Docker missing.",RECOMMENDED
+S0138,J0058,55,"Deep Learning,Java,Linux","Docker,JavaScript,Node.js",50,MEDIUM,"Matched Deep Learning, Java, Linux. Docker, JavaScript, Node.js missing. Preferred domain differs from job domain (Backend).",NOT RECOMMENDED
+S0139,J0113,70,"Django,HTML,Testing",Docker,75,MEDIUM,"Matched Django, HTML, Testing. Docker missing. Preferred domain differs from job domain (Testing).",RECOMMENDED
+S0139,J0065,66,"HTML,Java,Testing","JavaScript,SQL",60,MEDIUM,"Matched HTML, Java, Testing. JavaScript, SQL missing. Needs 1 more year(s) experience.",RECOMMENDED
+S0140,J0138,60,"C++,Django","CSS,Python",50,MEDIUM,"Matched C++, Django. CSS, Python missing. Needs 1 more year(s) experience.",RECOMMENDED
+S0140,J0055,55,"Django,Git","Deep Learning,NumPy",50,MEDIUM,"Matched Django, Git. Deep Learning, NumPy missing. Preferred domain differs from job domain (Backend).",NOT RECOMMENDED
+S0141,J0074,55,"Selenium,Tableau","Azure,Git,Linux,SQL",33,MEDIUM,"Matched Selenium, Tableau. Azure, Git, Linux missing.",NOT RECOMMENDED
+S0141,J0079,55,"Deep Learning,Tableau","HTML,MySQL,React,Spring Boot",33,MEDIUM,"Matched Deep Learning, Tableau. HTML, MySQL, React missing.",NOT RECOMMENDED
+S0142,J0056,80,"Flask,SQL,TensorFlow",Tableau,75,HIGH,"Matched Flask, SQL, TensorFlow. Tableau missing.",RECOMMENDED
+S0142,J0156,70,"Flask,React,SQL",MySQL,75,MEDIUM,"Matched Flask, React, SQL. MySQL missing. Preferred domain differs from job domain (Testing).",RECOMMENDED
+S0143,J0177,55,"Deep Learning,Flask","AWS,Python",50,MEDIUM,"Matched Deep Learning, Flask. AWS, Python missing. Preferred domain differs from job domain (AI/ML).",NOT RECOMMENDED
+S0143,J0132,50,Git,"Java,Machine Learning,Node.js",25,LOW,"Matched Git. Java, Machine Learning, Node.js missing.",NOT RECOMMENDED
+S0144,J0101,65,"Flask,Git,TensorFlow","Pandas,Python,React",50,MEDIUM,"Matched Flask, Git, TensorFlow. Pandas, Python, React missing.",RECOMMENDED
+S0144,J0076,61,"Azure,Git,TensorFlow","Node.js,React",60,MEDIUM,"Matched Azure, Git, TensorFlow. Node.js, React missing. Preferred domain differs from job domain (Backend).",RECOMMENDED
+S0145,J0014,55,"CSS,NumPy","Django,Node.js,Selenium,Tableau",33,MEDIUM,"Matched CSS, NumPy. Django, Node.js, Selenium missing.",NOT RECOMMENDED
+S0145,J0063,50,"CSS,NumPy,TensorFlow","Docker,JavaScript,MySQL",50,LOW,"Matched CSS, NumPy, TensorFlow. Docker, JavaScript, MySQL missing. Preferred domain differs from job domain (DevOps). Needs 1 more year(s) experience.",NOT RECOMMENDED
+S0146,J0023,55,"JavaScript,React","HTML,Selenium",50,MEDIUM,"Matched JavaScript, React. HTML, Selenium missing. Preferred domain differs from job domain (DevOps).",NOT RECOMMENDED
+S0146,J0042,54,"AWS,React","Java,Pandas,Tableau",40,LOW,"Matched AWS, React. Java, Pandas, Tableau missing. Needs 1 more year(s) experience.",NOT RECOMMENDED
+S0147,J0031,55,"AWS,Pandas","Python,Spring Boot",50,MEDIUM,"Matched AWS, Pandas. Python, Spring Boot missing. Preferred domain differs from job domain (Full Stack).",NOT RECOMMENDED
+S0147,J0101,55,"Git,Pandas","Flask,Python,React,TensorFlow",33,MEDIUM,"Matched Git, Pandas. Flask, Python, React missing.",NOT RECOMMENDED
+S0148,J0044,65,"AWS,Spring Boot","Machine Learning,Python",50,MEDIUM,"Matched AWS, Spring Boot. Machine Learning, Python missing.",RECOMMENDED
+S0148,J0016,61,"AWS,Deep Learning,Spring Boot","Django,Python",60,MEDIUM,"Matched AWS, Deep Learning, Spring Boot. Django, Python missing. Preferred domain differs from job domain (Backend).",RECOMMENDED
+S0149,J0040,55,"HTML,Node.js","Git,Testing",50,MEDIUM,"Matched HTML, Node.js. Git, Testing missing. Preferred domain differs from job domain (Backend).",NOT RECOMMENDED
+S0149,J0045,55,"Flask,Node.js","CSS,NumPy",50,MEDIUM,"Matched Flask, Node.js. CSS, NumPy missing. Preferred domain differs from job domain (DevOps).",NOT RECOMMENDED
+S0150,J0078,71,"CSS,Django,Java","C++,Flask",60,MEDIUM,"Matched CSS, Django, Java. C++, Flask missing.",RECOMMENDED
+S0150,J0200,71,"CSS,Django,REST API","Azure,NumPy",60,MEDIUM,"Matched CSS, Django, REST API. Azure, NumPy missing.",RECOMMENDED
+S0151,J0144,46,"JavaScript,Machine Learning,Testing","Excel,Flask",60,LOW,"Matched JavaScript, Machine Learning, Testing. Excel, Flask missing. CGPA below required 7.05.",NOT RECOMMENDED
+S0151,J0069,40,Testing,"CSS,Flask,Java",25,LOW,"Matched Testing. CSS, Flask, Java missing. Preferred domain differs from job domain (Frontend).",NOT RECOMMENDED
+S0152,J0181,61,"Excel,JavaScript,Tableau","NumPy,Scikit-learn",60,MEDIUM,"Matched Excel, JavaScript, Tableau. NumPy, Scikit-learn missing. Preferred domain differs from job domain (Testing).",RECOMMENDED
+S0152,J0169,59,"Excel,Java","Django,Power BI,Selenium",40,MEDIUM,"Matched Excel, Java. Django, Power BI, Selenium missing.",NOT RECOMMENDED
+S0153,J0101,45,"Git,TensorFlow","Flask,Pandas,Python,React",33,LOW,"Matched Git, TensorFlow. Flask, Pandas, Python missing. Preferred domain differs from job domain (Testing).",NOT RECOMMENDED
+S0153,J0179,45,Linux,"AWS,C++,Node.js,SQL,Selenium",17,LOW,"Matched Linux. AWS, C++, Node.js missing.",NOT RECOMMENDED
+S0154,J0138,80,"C++,CSS,Python",Django,75,HIGH,"Matched C++, CSS, Python. Django missing.",RECOMMENDED
+S0154,J0073,71,"C++,CSS,Python","Power BI,SQL",60,MEDIUM,"Matched C++, CSS, Python. Power BI, SQL missing.",RECOMMENDED
+S0155,J0152,65,"Java,SQL","Node.js,TensorFlow",50,MEDIUM,"Matched Java, SQL. Node.js, TensorFlow missing.",RECOMMENDED
+S0155,J0091,59,"Deep Learning,Java","Azure,Git,Pandas",40,MEDIUM,"Matched Deep Learning, Java. Azure, Git, Pandas missing.",NOT RECOMMENDED
+S0156,J0067,80,"JavaScript,Python,React,Spring Boot",,100,HIGH,"Matched JavaScript, Python, React and 1 more. Preferred domain differs from job domain (Data Analytics). Needs 1 more year(s) experience.",RECOMMENDED
+S0156,J0123,65,"Django,JavaScript","Machine Learning,MySQL",50,MEDIUM,"Matched Django, JavaScript. Machine Learning, MySQL missing.",RECOMMENDED
+S0157,J0047,55,"Flask,Node.js","Linux,Spring Boot",50,MEDIUM,"Matched Flask, Node.js. Linux, Spring Boot missing. Preferred domain differs from job domain (Backend).",NOT RECOMMENDED
+S0157,J0092,55,"Flask,Node.js,Pandas","CSS,Java,Testing",50,MEDIUM,"Matched Flask, Node.js, Pandas. CSS, Java, Testing missing. Preferred domain differs from job domain (Full Stack).",NOT RECOMMENDED
+S0158,J0025,80,"Django,Machine Learning,Tableau",Testing,75,HIGH,"Matched Django, Machine Learning, Tableau. Testing missing.",RECOMMENDED
+S0158,J0007,50,"Machine Learning,Power BI","MySQL,Testing",50,LOW,"Matched Machine Learning, Power BI. MySQL, Testing missing. Preferred domain differs from job domain (AI/ML). Needs 1 more year(s) experience.",NOT RECOMMENDED
+S0159,J0135,65,"Node.js,TensorFlow","Excel,Scikit-learn",50,MEDIUM,"Matched Node.js, TensorFlow. Excel, Scikit-learn missing.",RECOMMENDED
+S0159,J0009,55,"Docker,Node.js","Azure,Tableau",50,MEDIUM,"Matched Docker, Node.js. Azure, Tableau missing. Preferred domain differs from job domain (Frontend).",NOT RECOMMENDED
+S0160,J0033,71,"CSS,MySQL,Pandas","NumPy,Scikit-learn",60,MEDIUM,"Matched CSS, MySQL, Pandas. NumPy, Scikit-learn missing.",RECOMMENDED
+S0160,J0147,70,"CSS,Git,MySQL",REST API,75,MEDIUM,"Matched CSS, Git, MySQL. REST API missing. Preferred domain differs from job domain (AI/ML).",RECOMMENDED
+S0161,J0154,55,"Selenium,TensorFlow","HTML,MySQL",50,MEDIUM,"Matched Selenium, TensorFlow. HTML, MySQL missing. Preferred domain differs from job domain (AI/ML).",NOT RECOMMENDED
+S0161,J0192,49,"Java,TensorFlow","HTML,REST API,Tableau",40,LOW,"Matched Java, TensorFlow. HTML, REST API, Tableau missing. Preferred domain differs from job domain (Frontend).",NOT RECOMMENDED
+S0162,J0055,55,"Deep Learning,Django,NumPy",Git,75,MEDIUM,"Matched Deep Learning, Django, NumPy. Git missing. CGPA below required 7.01.",NOT RECOMMENDED
+S0162,J0037,50,"AWS,Deep Learning,Django,Java,NumPy",HTML,83,LOW,"Matched AWS, Deep Learning, Django and 2 more. HTML missing. CGPA below required 7.3. Preferred domain differs from job domain (AI/ML).",NOT RECOMMENDED
+S0163,J0198,66,"CSS,Git,TensorFlow","Node.js,Python",60,MEDIUM,"Matched CSS, Git, TensorFlow. Node.js, Python missing. Needs 1 more year(s) experience.",RECOMMENDED
+S0163,J0049,55,"Power BI,TensorFlow","AWS,Deep Learning",50,MEDIUM,"Matched Power BI, TensorFlow. AWS, Deep Learning missing. Preferred domain differs from job domain (Testing).",NOT RECOMMENDED
+S0164,J0076,59,"React,TensorFlow","Azure,Git,Node.js",40,MEDIUM,"Matched React, TensorFlow. Azure, Git, Node.js missing.",NOT RECOMMENDED
+S0164,J0029,50,"React,SQL","Docker,Pandas",50,LOW,"Matched React, SQL. Docker, Pandas missing. Preferred domain differs from job domain (DevOps). Needs 1 more year(s) experience.",NOT RECOMMENDED
+S0165,J0062,65,"Java,Power BI","AWS,Azure",50,MEDIUM,"Matched Java, Power BI. AWS, Azure missing.",RECOMMENDED
+S0165,J0091,61,"Git,Java,Pandas","Azure,Deep Learning",60,MEDIUM,"Matched Git, Java, Pandas. Azure, Deep Learning missing. Preferred domain differs from job domain (Testing).",RECOMMENDED
+S0166,J0089,65,"Docker,Flask","CSS,Django",50,MEDIUM,"Matched Docker, Flask. CSS, Django missing.",RECOMMENDED
+S0166,J0094,65,"Docker,Flask,Power BI","HTML,MySQL,Pandas",50,MEDIUM,"Matched Docker, Flask, Power BI. HTML, MySQL, Pandas missing.",RECOMMENDED
+S0167,J0062,65,"AWS,Power BI","Azure,Java",50,MEDIUM,"Matched AWS, Power BI. Azure, Java missing.",RECOMMENDED
+S0167,J0046,45,Django,"Java,Machine Learning,NumPy,React,Spring Boot",17,LOW,"Matched Django. Java, Machine Learning, NumPy missing.",NOT RECOMMENDED
+S0168,J0007,55,"MySQL,Power BI","Machine Learning,Testing",50,MEDIUM,"Matched MySQL, Power BI. Machine Learning, Testing missing. Preferred domain differs from job domain (AI/ML).",NOT RECOMMENDED
+S0168,J0123,55,"JavaScript,MySQL","Django,Machine Learning",50,MEDIUM,"Matched JavaScript, MySQL. Django, Machine Learning missing. Preferred domain differs from job domain (Testing).",NOT RECOMMENDED
+S0169,J0033,37,CSS,"MySQL,NumPy,Pandas,Scikit-learn",20,LOW,"Matched CSS. MySQL, NumPy, Pandas missing. Preferred domain differs from job domain (Testing).",NOT RECOMMENDED
+S0169,J0136,35,"CSS,JavaScript","AWS,Docker",50,LOW,"Matched CSS, JavaScript. AWS, Docker missing. Preferred domain differs from job domain (AI/ML). Needs 3 more year(s) experience.",NOT RECOMMENDED
+S0170,J0074,65,"Git,SQL,Selenium","Azure,Linux,Tableau",50,MEDIUM,"Matched Git, SQL, Selenium. Azure, Linux, Tableau missing.",RECOMMENDED
+S0170,J0017,59,"NumPy,Selenium","Java,Linux,Scikit-learn",40,MEDIUM,"Matched NumPy, Selenium. Java, Linux, Scikit-learn missing.",NOT RECOMMENDED
+S0171,J0052,55,"REST API,TensorFlow","JavaScript,Machine Learning,Node.js,Spring Boot",33,MEDIUM,"Matched REST API, TensorFlow. JavaScript, Machine Learning, Node.js missing.",NOT RECOMMENDED
+S0171,J0056,55,"Flask,TensorFlow","SQL,Tableau",50,MEDIUM,"Matched Flask, TensorFlow. SQL, Tableau missing. Preferred domain differs from job domain (Backend).",NOT RECOMMENDED
+S0172,J0142,71,"Django,Pandas,Power BI","Java,Spring Boot",60,MEDIUM,"Matched Django, Pandas, Power BI. Java, Spring Boot missing.",RECOMMENDED
+S0172,J0122,65,"Git,Pandas,Selenium",C++,75,MEDIUM,"Matched Git, Pandas, Selenium. C++ missing. Preferred domain differs from job domain (Frontend). Needs 1 more year(s) experience.",RECOMMENDED
+S0173,J0154,45,"HTML,MySQL","Selenium,TensorFlow",50,LOW,"Matched HTML, MySQL. Selenium, TensorFlow missing. Needs 2 more year(s) experience.",NOT RECOMMENDED
+S0173,J0148,44,"HTML,Power BI","Django,Docker,Excel",40,LOW,"Matched HTML, Power BI. Django, Docker, Excel missing. Preferred domain differs from job domain (Frontend). Needs 1 more year(s) experience.",NOT RECOMMENDED
+S0174,J0195,71,"Linux,MySQL,Node.js","Java,Python",60,MEDIUM,"Matched Linux, MySQL, Node.js. Java, Python missing.",RECOMMENDED
+S0174,J0168,65,"MySQL,Node.js,TensorFlow",Java,75,MEDIUM,"Matched MySQL, Node.js, TensorFlow. Java missing. Preferred domain differs from job domain (DevOps). Needs 1 more year(s) experience.",RECOMMENDED
+S0175,J0031,60,"AWS,Pandas","Python,Spring Boot",50,MEDIUM,"Matched AWS, Pandas. Python, Spring Boot missing. Needs 1 more year(s) experience.",RECOMMENDED
+S0175,J0175,59,"Excel,MySQL","C++,Git,NumPy",40,MEDIUM,"Matched Excel, MySQL. C++, Git, NumPy missing.",NOT RECOMMENDED
+S0176,J0196,49,"Power BI,Scikit-learn","Excel,Flask,Java",40,LOW,"Matched Power BI, Scikit-learn. Excel, Flask, Java missing. Preferred domain differs from job domain (Backend).",NOT RECOMMENDED
+S0176,J0011,47,JavaScript,"Java,Node.js,React,TensorFlow",20,LOW,"Matched JavaScript. Java, Node.js, React missing.",NOT RECOMMENDED
+S0177,J0046,65,"Django,React,Spring Boot","Java,Machine Learning,NumPy",50,MEDIUM,"Matched Django, React, Spring Boot. Java, Machine Learning, NumPy missing.",RECOMMENDED
+S0177,J0124,65,"Deep Learning,Django,Spring Boot","Azure,C++,CSS",50,MEDIUM,"Matched Deep Learning, Django, Spring Boot. Azure, C++, CSS missing.",RECOMMENDED
+S0178,J0047,70,"Linux,Node.js,Spring Boot",Flask,75,MEDIUM,"Matched Linux, Node.js, Spring Boot. Flask missing. Preferred domain differs from job domain (Backend).",RECOMMENDED
+S0178,J0168,65,"Java,Node.js,TensorFlow",MySQL,75,MEDIUM,"Matched Java, Node.js, TensorFlow. MySQL missing. Preferred domain differs from job domain (DevOps). Needs 1 more year(s) experience.",RECOMMENDED
+S0179,J0098,66,"Excel,Python,REST API","JavaScript,MySQL",60,MEDIUM,"Matched Excel, Python, REST API. JavaScript, MySQL missing. Needs 1 more year(s) experience.",RECOMMENDED
+S0179,J0016,61,"Django,Python,Spring Boot","AWS,Deep Learning",60,MEDIUM,"Matched Django, Python, Spring Boot. AWS, Deep Learning missing. Preferred domain differs from job domain (Backend).",RECOMMENDED
+S0180,J0122,80,"C++,Git,Pandas",Selenium,75,HIGH,"Matched C++, Git, Pandas. Selenium missing.",RECOMMENDED
+S0180,J0140,59,"Git,Java","JavaScript,TensorFlow,Testing",40,MEDIUM,"Matched Git, Java. JavaScript, TensorFlow, Testing missing.",NOT RECOMMENDED
+S0181,J0139,61,"MySQL,REST API,Tableau","AWS,Git",60,MEDIUM,"Matched MySQL, REST API, Tableau. AWS, Git missing. Preferred domain differs from job domain (Frontend).",RECOMMENDED
+S0181,J0192,61,"REST API,Tableau,TensorFlow","HTML,Java",60,MEDIUM,"Matched REST API, Tableau, TensorFlow. HTML, Java missing. Preferred domain differs from job domain (Frontend).",RECOMMENDED
+S0182,J0065,61,"HTML,Java,SQL","JavaScript,Testing",60,MEDIUM,"Matched HTML, Java, SQL. JavaScript, Testing missing. Preferred domain differs from job domain (Backend).",RECOMMENDED
+S0182,J0036,60,"HTML,Java,SQL,Scikit-learn","Linux,Testing",67,MEDIUM,"Matched HTML, Java, SQL and 1 more. Linux, Testing missing. Preferred domain differs from job domain (DevOps). Needs 1 more year(s) experience.",RECOMMENDED
+S0183,J0019,71,"AWS,Docker,NumPy","JavaScript,React",60,MEDIUM,"Matched AWS, Docker, NumPy. JavaScript, React missing.",RECOMMENDED
+S0183,J0136,70,"AWS,CSS,Docker",JavaScript,75,MEDIUM,"Matched AWS, CSS, Docker. JavaScript missing. Preferred domain differs from job domain (AI/ML).",RECOMMENDED
+S0184,J0017,56,"Java,NumPy,Scikit-learn","Linux,Selenium",60,MEDIUM,"Matched Java, NumPy, Scikit-learn. Linux, Selenium missing. Preferred domain differs from job domain (Full Stack). Needs 1 more year(s) experience.",NOT RECOMMENDED
+S0184,J0058,55,"Java,Node.js","Deep Learning,Docker,JavaScript,Linux",33,MEDIUM,"Matched Java, Node.js. Deep Learning, Docker, JavaScript missing.",NOT RECOMMENDED
+S0185,J0144,71,"Excel,Machine Learning,Testing","Flask,JavaScript",60,MEDIUM,"Matched Excel, Machine Learning, Testing. Flask, JavaScript missing.",RECOMMENDED
+S0185,J0007,70,"Machine Learning,MySQL,Testing",Power BI,75,MEDIUM,"Matched Machine Learning, MySQL, Testing. Power BI missing. Preferred domain differs from job domain (AI/ML).",RECOMMENDED
+S0186,J0111,45,"C++,Power BI,React",Django,75,LOW,"Matched C++, Power BI, React. Django missing. CGPA below required 8.21. Preferred domain differs from job domain (Testing).",NOT RECOMMENDED
+S0186,J0008,40,"C++,NumPy,Tableau","Docker,Linux,Node.js",50,LOW,"Matched C++, NumPy, Tableau. Docker, Linux, Node.js missing. CGPA below required 7.15.",NOT RECOMMENDED
+S0187,J0191,71,"Azure,React,TensorFlow","JavaScript,Machine Learning",60,MEDIUM,"Matched Azure, React, TensorFlow. JavaScript, Machine Learning missing.",RECOMMENDED
+S0187,J0049,70,"AWS,Power BI,TensorFlow",Deep Learning,75,MEDIUM,"Matched AWS, Power BI, TensorFlow. Deep Learning missing. Preferred domain differs from job domain (Testing).",RECOMMENDED
+S0188,J0154,55,"MySQL,TensorFlow","HTML,Selenium",50,MEDIUM,"Matched MySQL, TensorFlow. HTML, Selenium missing. Preferred domain differs from job domain (AI/ML).",NOT RECOMMENDED
+S0188,J0101,45,"Git,TensorFlow","Flask,Pandas,Python,React",33,LOW,"Matched Git, TensorFlow. Flask, Pandas, Python missing. Preferred domain differs from job domain (Testing).",NOT RECOMMENDED
+S0189,J0024,71,"Docker,Pandas,Tableau","Power BI,Python",60,MEDIUM,"Matched Docker, Pandas, Tableau. Power BI, Python missing.",RECOMMENDED
+S0189,J0029,65,"Docker,Pandas","React,SQL",50,MEDIUM,"Matched Docker, Pandas. React, SQL missing.",RECOMMENDED
+S0190,J0129,65,"Flask,TensorFlow","Docker,Testing",50,MEDIUM,"Matched Flask, TensorFlow. Docker, Testing missing.",RECOMMENDED
+S0190,J0195,59,"Linux,Python","Java,MySQL,Node.js",40,MEDIUM,"Matched Linux, Python. Java, MySQL, Node.js missing.",NOT RECOMMENDED
+S0191,J0010,85,"AWS,Docker,REST API,Scikit-learn",,100,HIGH,"Matched AWS, Docker, REST API and 1 more. Preferred domain differs from job domain (Backend).",RECOMMENDED
+S0191,J0009,70,"Azure,Docker,Node.js",Tableau,75,MEDIUM,"Matched Azure, Docker, Node.js. Tableau missing. Preferred domain differs from job domain (Frontend).",RECOMMENDED
+S0192,J0152,65,"Java,Node.js,SQL",TensorFlow,75,MEDIUM,"Matched Java, Node.js, SQL. TensorFlow missing. Preferred domain differs from job domain (Testing). Needs 1 more year(s) experience.",RECOMMENDED
+S0192,J0176,65,"Java,SQL","Azure,NumPy",50,MEDIUM,"Matched Java, SQL. Azure, NumPy missing.",RECOMMENDED
+S0193,J0031,65,"AWS,Spring Boot","Pandas,Python",50,MEDIUM,"Matched AWS, Spring Boot. Pandas, Python missing.",RECOMMENDED
+S0193,J0144,59,"Excel,JavaScript","Flask,Machine Learning,Testing",40,MEDIUM,"Matched Excel, JavaScript. Flask, Machine Learning, Testing missing.",NOT RECOMMENDED
+S0194,J0069,55,"CSS,Flask","Java,Testing",50,MEDIUM,"Matched CSS, Flask. Java, Testing missing. Preferred domain differs from job domain (Frontend).",NOT RECOMMENDED
+S0194,J0101,55,"Flask,React,TensorFlow","Git,Pandas,Python",50,MEDIUM,"Matched Flask, React, TensorFlow. Git, Pandas, Python missing. Preferred domain differs from job domain (Testing).",NOT RECOMMENDED
+S0195,J0044,65,"Machine Learning,Spring Boot","AWS,Python",50,MEDIUM,"Matched Machine Learning, Spring Boot. AWS, Python missing.",RECOMMENDED
+S0195,J0070,65,"Azure,Django,Git,Spring Boot","Node.js,Testing",67,MEDIUM,"Matched Azure, Django, Git and 1 more. Node.js, Testing missing. Preferred domain differs from job domain (Frontend).",RECOMMENDED
+S0196,J0182,71,"AWS,Deep Learning,Git","Power BI,React",60,MEDIUM,"Matched AWS, Deep Learning, Git. Power BI, React missing.",RECOMMENDED
+S0196,J0055,70,"Deep Learning,Git,NumPy",Django,75,MEDIUM,"Matched Deep Learning, Git, NumPy. Django missing. Preferred domain differs from job domain (Backend).",RECOMMENDED
+S0197,J0062,55,"AWS,Power BI","Azure,Java",50,MEDIUM,"Matched AWS, Power BI. Azure, Java missing. Preferred domain differs from job domain (DevOps).",NOT RECOMMENDED
+S0197,J0161,55,"Linux,Testing","Excel,MySQL,Node.js,Spring Boot",33,MEDIUM,"Matched Linux, Testing. Excel, MySQL, Node.js missing.",NOT RECOMMENDED
+S0198,J0066,71,"Machine Learning,NumPy,React","Deep Learning,TensorFlow",60,MEDIUM,"Matched Machine Learning, NumPy, React. Deep Learning, TensorFlow missing.",RECOMMENDED
+S0198,J0164,71,"CSS,Linux,React","Deep Learning,Node.js",60,MEDIUM,"Matched CSS, Linux, React. Deep Learning, Node.js missing.",RECOMMENDED
+S0199,J0020,73,"Flask,Java,JavaScript,Testing",Node.js,80,MEDIUM,"Matched Flask, Java, JavaScript and 1 more. Node.js missing. Preferred domain differs from job domain (Testing).",RECOMMENDED
+S0199,J0069,70,"Flask,Java,Testing",CSS,75,MEDIUM,"Matched Flask, Java, Testing. CSS missing. Preferred domain differs from job domain (Frontend).",RECOMMENDED
+S0200,J0031,70,"AWS,Pandas,Python",Spring Boot,75,MEDIUM,"Matched AWS, Pandas, Python. Spring Boot missing. Preferred domain differs from job domain (Full Stack).",RECOMMENDED
+S0200,J0197,70,"Pandas,Python,React",TensorFlow,75,MEDIUM,"Matched Pandas, Python, React. TensorFlow missing. Preferred domain differs from job domain (AI/ML).",RECOMMENDED
+S0201,J0078,59,"C++,Django","CSS,Flask,Java",40,MEDIUM,"Matched C++, Django. CSS, Flask, Java missing.",NOT RECOMMENDED
+S0201,J0104,56,"C++,Django,Selenium","Flask,HTML",60,MEDIUM,"Matched C++, Django, Selenium. Flask, HTML missing. Preferred domain differs from job domain (Testing). Needs 1 more year(s) experience.",NOT RECOMMENDED
+S0202,J0017,61,"Java,Linux,Selenium","NumPy,Scikit-learn",60,MEDIUM,"Matched Java, Linux, Selenium. NumPy, Scikit-learn missing. Preferred domain differs from job domain (Full Stack).",RECOMMENDED
+S0202,J0095,59,"Linux,Selenium","C++,MySQL,Spring Boot",40,MEDIUM,"Matched Linux, Selenium. C++, MySQL, Spring Boot missing.",NOT RECOMMENDED
+S0203,J0027,71,"HTML,React,TensorFlow","Selenium,Spring Boot",60,MEDIUM,"Matched HTML, React, TensorFlow. Selenium, Spring Boot missing.",RECOMMENDED
+S0203,J0077,65,"HTML,React,SQL,TensorFlow","Spring Boot,Testing",67,MEDIUM,"Matched HTML, React, SQL and 1 more. Spring Boot, Testing missing. Preferred domain differs from job domain (Testing).",RECOMMENDED
+S0204,J0113,70,"Django,Docker,HTML",Testing,75,MEDIUM,"Matched Django, Docker, HTML. Testing missing. Preferred domain differs from job domain (Testing).",RECOMMENDED
+S0204,J0089,65,"Django,Docker","CSS,Flask",50,MEDIUM,"Matched Django, Docker. CSS, Flask missing.",RECOMMENDED
+S0205,J0031,65,"Pandas,Spring Boot","AWS,Python",50,MEDIUM,"Matched Pandas, Spring Boot. AWS, Python missing.",RECOMMENDED
+S0205,J0142,61,"Django,Pandas,Spring Boot","Java,Power BI",60,MEDIUM,"Matched Django, Pandas, Spring Boot. Java, Power BI missing. Preferred domain differs from job domain (AI/ML).",RECOMMENDED
+S0206,J0147,65,"CSS,MySQL","Git,REST API",50,MEDIUM,"Matched CSS, MySQL. Git, REST API missing.",RECOMMENDED
+S0206,J0033,61,"CSS,MySQL,Pandas","NumPy,Scikit-learn",60,MEDIUM,"Matched CSS, MySQL, Pandas. NumPy, Scikit-learn missing. Preferred domain differs from job domain (Testing).",RECOMMENDED
+S0207,J0174,70,"Deep Learning,Docker,Python",Git,75,MEDIUM,"Matched Deep Learning, Docker, Python. Git missing. Preferred domain differs from job domain (Full Stack).",RECOMMENDED
+S0207,J0100,59,"Machine Learning,Node.js","Azure,Django,SQL",40,MEDIUM,"Matched Machine Learning, Node.js. Azure, Django, SQL missing.",NOT RECOMMENDED
+S0208,J0028,73,"Git,JavaScript,Selenium,Testing",MySQL,80,MEDIUM,"Matched Git, JavaScript, Selenium and 1 more. MySQL missing. Preferred domain differs from job domain (DevOps).",RECOMMENDED
+S0208,J0020,71,"Flask,JavaScript,Testing","Java,Node.js",60,MEDIUM,"Matched Flask, JavaScript, Testing. Java, Node.js missing.",RECOMMENDED
+S0209,J0148,59,"Docker,HTML","Django,Excel,Power BI",40,MEDIUM,"Matched Docker, HTML. Django, Excel, Power BI missing.",NOT RECOMMENDED
+S0209,J0063,55,"CSS,Docker,MySQL","JavaScript,NumPy,TensorFlow",50,MEDIUM,"Matched CSS, Docker, MySQL. JavaScript, NumPy, TensorFlow missing. Preferred domain differs from job domain (DevOps).",NOT RECOMMENDED
+S0210,J0010,55,"AWS,Scikit-learn","Docker,REST API",50,MEDIUM,"Matched AWS, Scikit-learn. Docker, REST API missing. Preferred domain differs from job domain (Backend).",NOT RECOMMENDED
+S0210,J0047,55,"Flask,Spring Boot","Linux,Node.js",50,MEDIUM,"Matched Flask, Spring Boot. Linux, Node.js missing. Preferred domain differs from job domain (Backend).",NOT RECOMMENDED
+S0211,J0081,66,"Java,React,Testing","Power BI,Python",60,MEDIUM,"Matched Java, React, Testing. Power BI, Python missing. Needs 1 more year(s) experience.",RECOMMENDED
+S0211,J0164,59,"Linux,React","CSS,Deep Learning,Node.js",40,MEDIUM,"Matched Linux, React. CSS, Deep Learning, Node.js missing.",NOT RECOMMENDED
+S0212,J0015,71,"Flask,Node.js,SQL","C++,Selenium",60,MEDIUM,"Matched Flask, Node.js, SQL. C++, Selenium missing.",RECOMMENDED
+S0212,J0045,70,"Flask,Node.js,NumPy",CSS,75,MEDIUM,"Matched Flask, Node.js, NumPy. CSS missing. Preferred domain differs from job domain (DevOps).",RECOMMENDED
+S0213,J0152,65,"Java,Node.js","SQL,TensorFlow",50,MEDIUM,"Matched Java, Node.js. SQL, TensorFlow missing.",RECOMMENDED
+S0213,J0011,61,"Java,Node.js,React","JavaScript,TensorFlow",60,MEDIUM,"Matched Java, Node.js, React. JavaScript, TensorFlow missing. Preferred domain differs from job domain (Full Stack).",RECOMMENDED
+S0214,J0169,73,"Excel,Java,Power BI,Selenium",Django,80,MEDIUM,"Matched Excel, Java, Power BI and 1 more. Django missing. Preferred domain differs from job domain (Data Analytics).",RECOMMENDED
+S0214,J0159,65,"Excel,Git,Power BI,Selenium","MySQL,Tableau",67,MEDIUM,"Matched Excel, Git, Power BI and 1 more. MySQL, Tableau missing. Preferred domain differs from job domain (DevOps).",RECOMMENDED
+S0215,J0148,71,"Django,Docker,Excel","HTML,Power BI",60,MEDIUM,"Matched Django, Docker, Excel. HTML, Power BI missing.",RECOMMENDED
+S0215,J0113,55,"Django,Docker","HTML,Testing",50,MEDIUM,"Matched Django, Docker. HTML, Testing missing. Preferred domain differs from job domain (Testing).",NOT RECOMMENDED
+S0216,J0029,65,"React,SQL","Docker,Pandas",50,MEDIUM,"Matched React, SQL. Docker, Pandas missing.",RECOMMENDED
+S0216,J0111,65,"Django,Power BI,React",C++,75,MEDIUM,"Matched Django, Power BI, React. C++ missing. Preferred domain differs from job domain (Testing). Needs 1 more year(s) experience.",RECOMMENDED
+S0217,J0177,70,"AWS,Deep Learning,Python",Flask,75,MEDIUM,"Matched AWS, Deep Learning, Python. Flask missing. Preferred domain differs from job domain (AI/ML).",RECOMMENDED
+S0217,J0016,61,"AWS,Deep Learning,Python","Django,Spring Boot",60,MEDIUM,"Matched AWS, Deep Learning, Python. Django, Spring Boot missing. Preferred domain differs from job domain (Backend).",RECOMMENDED
+S0218,J0108,55,"AWS,Docker","CSS,HTML,Machine Learning,Python",33,MEDIUM,"Matched AWS, Docker. CSS, HTML, Machine Learning missing.",NOT RECOMMENDED
+S0218,J0113,55,"Docker,Testing","Django,HTML",50,MEDIUM,"Matched Docker, Testing. Django, HTML missing. Preferred domain differs from job domain (Testing).",NOT RECOMMENDED
+S0219,J0047,55,"Flask,Spring Boot","Linux,Node.js",50,MEDIUM,"Matched Flask, Spring Boot. Linux, Node.js missing. Preferred domain differs from job domain (Backend).",NOT RECOMMENDED
+S0219,J0069,55,"Flask,Java","CSS,Testing",50,MEDIUM,"Matched Flask, Java. CSS, Testing missing. Preferred domain differs from job domain (Frontend).",NOT RECOMMENDED
+S0220,J0139,61,"AWS,MySQL,REST API","Git,Tableau",60,MEDIUM,"Matched AWS, MySQL, REST API. Git, Tableau missing. Preferred domain differs from job domain (Frontend).",RECOMMENDED
+S0220,J0062,55,"AWS,Java","Azure,Power BI",50,MEDIUM,"Matched AWS, Java. Azure, Power BI missing. Preferred domain differs from job domain (DevOps).",NOT RECOMMENDED
+S0221,J0129,65,"Flask,TensorFlow","Docker,Testing",50,MEDIUM,"Matched Flask, TensorFlow. Docker, Testing missing.",RECOMMENDED
+S0221,J0172,65,"MySQL,Scikit-learn","JavaScript,NumPy",50,MEDIUM,"Matched MySQL, Scikit-learn. JavaScript, NumPy missing.",RECOMMENDED
+S0222,J0099,70,"Django,React,Selenium",Power BI,75,MEDIUM,"Matched Django, React, Selenium. Power BI missing. Preferred domain differs from job domain (Testing).",RECOMMENDED
+S0222,J0089,65,"Django,Flask","CSS,Docker",50,MEDIUM,"Matched Django, Flask. CSS, Docker missing.",RECOMMENDED
+S0223,J0002,55,"Pandas,Tableau","Azure,React",50,MEDIUM,"Matched Pandas, Tableau. Azure, React missing. Preferred domain differs from job domain (Frontend).",NOT RECOMMENDED
+S0223,J0086,55,"Pandas,Tableau","HTML,Linux,Power BI,Scikit-learn",33,MEDIUM,"Matched Pandas, Tableau. HTML, Linux, Power BI missing.",NOT RECOMMENDED
+S0224,J0023,70,"JavaScript,React,Selenium",HTML,75,MEDIUM,"Matched JavaScript, React, Selenium. HTML missing. Preferred domain differs from job domain (DevOps).",RECOMMENDED
+S0224,J0159,65,"Excel,MySQL,Selenium,Tableau","Git,Power BI",67,MEDIUM,"Matched Excel, MySQL, Selenium and 1 more. Git, Power BI missing. Preferred domain differs from job domain (DevOps).",RECOMMENDED
+S0225,J0058,55,"Docker,Linux","Deep Learning,Java,JavaScript,Node.js",33,MEDIUM,"Matched Docker, Linux. Deep Learning, Java, JavaScript missing.",NOT RECOMMENDED
+S0225,J0189,55,"Docker,Linux","C++,Java",50,MEDIUM,"Matched Docker, Linux. C++, Java missing. Preferred domain differs from job domain (Testing).",NOT RECOMMENDED
+S0226,J0047,65,"Flask,Linux","Node.js,Spring Boot",50,MEDIUM,"Matched Flask, Linux. Node.js, Spring Boot missing.",RECOMMENDED
+S0226,J0019,56,"Docker,NumPy,React","AWS,JavaScript",60,MEDIUM,"Matched Docker, NumPy, React. AWS, JavaScript missing. Preferred domain differs from job domain (Frontend). Needs 1 more year(s) experience.",NOT RECOMMENDED
+S0227,J0027,59,"Selenium,Spring Boot","HTML,React,TensorFlow",40,MEDIUM,"Matched Selenium, Spring Boot. HTML, React, TensorFlow missing.",NOT RECOMMENDED
+S0227,J0095,59,"Selenium,Spring Boot","C++,Linux,MySQL",40,MEDIUM,"Matched Selenium, Spring Boot. C++, Linux, MySQL missing.",NOT RECOMMENDED
+S0228,J0173,70,"CSS,Power BI,Selenium",Python,75,MEDIUM,"Matched CSS, Power BI, Selenium. Python missing. Preferred domain differs from job domain (Frontend).",RECOMMENDED
+S0228,J0007,65,"Machine Learning,Power BI","MySQL,Testing",50,MEDIUM,"Matched Machine Learning, Power BI. MySQL, Testing missing.",RECOMMENDED
+S0229,J0116,65,"Docker,Java,Node.js,Scikit-learn","C++,MySQL",67,MEDIUM,"Matched Docker, Java, Node.js and 1 more. C++, MySQL missing. Preferred domain differs from job domain (Full Stack).",RECOMMENDED
+S0229,J0009,55,"Docker,Node.js","Azure,Tableau",50,MEDIUM,"Matched Docker, Node.js. Azure, Tableau missing. Preferred domain differs from job domain (Frontend).",NOT RECOMMENDED
+S0230,J0009,55,"Node.js,Tableau","Azure,Docker",50,MEDIUM,"Matched Node.js, Tableau. Azure, Docker missing. Preferred domain differs from job domain (Frontend).",NOT RECOMMENDED
+S0230,J0110,55,"CSS,Scikit-learn,Tableau","AWS,Git,Python",50,MEDIUM,"Matched CSS, Scikit-learn, Tableau. AWS, Git, Python missing. Preferred domain differs from job domain (Frontend).",NOT RECOMMENDED
+S0231,J0033,61,"CSS,MySQL,Pandas","NumPy,Scikit-learn",60,MEDIUM,"Matched CSS, MySQL, Pandas. NumPy, Scikit-learn missing. Preferred domain differs from job domain (Testing).",RECOMMENDED
+S0231,J0029,55,"Docker,Pandas,React",SQL,75,MEDIUM,"Matched Docker, Pandas, React. SQL missing. CGPA below required 7.14.",NOT RECOMMENDED
+S0232,J0117,65,"Django,Java,MySQL,Python","Pandas,Selenium",67,MEDIUM,"Matched Django, Java, MySQL and 1 more. Pandas, Selenium missing. Preferred domain differs from job domain (DevOps).",RECOMMENDED
+S0232,J0177,65,"AWS,Python","Deep Learning,Flask",50,MEDIUM,"Matched AWS, Python. Deep Learning, Flask missing.",RECOMMENDED
+S0233,J0104,71,"Django,Flask,Selenium","C++,HTML",60,MEDIUM,"Matched Django, Flask, Selenium. C++, HTML missing.",RECOMMENDED
+S0233,J0107,70,"Django,Selenium,Spring Boot",SQL,75,MEDIUM,"Matched Django, Selenium, Spring Boot. SQL missing. Preferred domain differs from job domain (Data Analytics).",RECOMMENDED
+S0234,J0108,65,"Docker,Machine Learning,Python","AWS,CSS,HTML",50,MEDIUM,"Matched Docker, Machine Learning, Python. AWS, CSS, HTML missing.",RECOMMENDED
+S0234,J0128,65,"JavaScript,Python","Azure,CSS",50,MEDIUM,"Matched JavaScript, Python. Azure, CSS missing.",RECOMMENDED
+S0235,J0033,61,"MySQL,NumPy,Scikit-learn","CSS,Pandas",60,MEDIUM,"Matched MySQL, NumPy, Scikit-learn. CSS, Pandas missing. Preferred domain differs from job domain (Testing).",RECOMMENDED
+S0235,J0172,60,"JavaScript,MySQL,NumPy,Scikit-learn",,100,MEDIUM,"Matched JavaScript, MySQL, NumPy and 1 more. CGPA below required 8.16. Preferred domain differs from job domain (Frontend).",RECOMMENDED
+S0236,J0055,55,"Deep Learning,Git","Django,NumPy",50,MEDIUM,"Matched Deep Learning, Git. Django, NumPy missing. Preferred domain differs from job domain (Backend).",NOT RECOMMENDED
+S0236,J0102,55,"Deep Learning,HTML,Scikit-learn","Docker,Machine Learning,Power BI",50,MEDIUM,"Matched Deep Learning, HTML, Scikit-learn. Docker, Machine Learning, Power BI missing. Preferred domain differs from job domain (Frontend).",NOT RECOMMENDED
+S0237,J0069,65,"CSS,Java","Flask,Testing",50,MEDIUM,"Matched CSS, Java. Flask, Testing missing.",RECOMMENDED
+S0237,J0142,61,"Django,Java,Pandas","Power BI,Spring Boot",60,MEDIUM,"Matched Django, Java, Pandas. Power BI, Spring Boot missing. Preferred domain differs from job domain (AI/ML).",RECOMMENDED
+S0238,J0020,61,"Java,JavaScript,Testing","Flask,Node.js",60,MEDIUM,"Matched Java, JavaScript, Testing. Flask, Node.js missing. Preferred domain differs from job domain (Testing).",RECOMMENDED
+S0238,J0028,61,"JavaScript,Selenium,Testing","Git,MySQL",60,MEDIUM,"Matched JavaScript, Selenium, Testing. Git, MySQL missing. Preferred domain differs from job domain (DevOps).",RECOMMENDED
+S0239,J0179,40,Selenium,"AWS,C++,Linux,Node.js,SQL",17,LOW,"Matched Selenium. AWS, C++, Linux missing. Needs 1 more year(s) experience.",NOT RECOMMENDED
+S0239,J0144,36,"Flask,Machine Learning,Testing","Excel,JavaScript",60,LOW,"Matched Flask, Machine Learning, Testing. Excel, JavaScript missing. CGPA below required 7.05. Preferred domain differs from job domain (Full Stack).",NOT RECOMMENDED
+S0240,J0009,55,"Node.js,Tableau","Azure,Docker",50,MEDIUM,"Matched Node.js, Tableau. Azure, Docker missing. Preferred domain differs from job domain (Frontend).",NOT RECOMMENDED
+S0240,J0179,55,"C++,Linux,Node.js","AWS,SQL,Selenium",50,MEDIUM,"Matched C++, Linux, Node.js. AWS, SQL, Selenium missing. Preferred domain differs from job domain (Data Analytics).",NOT RECOMMENDED
+S0241,J0009,55,"Azure,Docker","Node.js,Tableau",50,MEDIUM,"Matched Azure, Docker. Node.js, Tableau missing. Preferred domain differs from job domain (Frontend).",NOT RECOMMENDED
+S0241,J0041,55,"C++,Docker,Git","HTML,SQL,Testing",50,MEDIUM,"Matched C++, Docker, Git. HTML, SQL, Testing missing. Preferred domain differs from job domain (Backend).",NOT RECOMMENDED
+S0242,J0016,73,"AWS,Django,Python,Spring Boot",Deep Learning,80,MEDIUM,"Matched AWS, Django, Python and 1 more. Deep Learning missing. Preferred domain differs from job domain (Backend).",RECOMMENDED
+S0242,J0157,71,"Django,Spring Boot,TensorFlow","C++,Java",60,MEDIUM,"Matched Django, Spring Boot, TensorFlow. C++, Java missing.",RECOMMENDED
+S0243,J0082,60,"Excel,Node.js,Tableau",Git,75,MEDIUM,"Matched Excel, Node.js, Tableau. Git missing. Needs 3 more year(s) experience.",RECOMMENDED
+S0243,J0144,59,"Excel,Flask","JavaScript,Machine Learning,Testing",40,MEDIUM,"Matched Excel, Flask. JavaScript, Machine Learning, Testing missing.",NOT RECOMMENDED
+S0244,J0009,55,"Azure,Tableau","Docker,Node.js",50,MEDIUM,"Matched Azure, Tableau. Docker, Node.js missing. Preferred domain differs from job domain (Frontend).",NOT RECOMMENDED
+S0244,J0200,49,"Azure,Django","CSS,NumPy,REST API",40,LOW,"Matched Azure, Django. CSS, NumPy, REST API missing. Preferred domain differs from job domain (DevOps).",NOT RECOMMENDED
+S0245,J0108,65,"AWS,HTML,Machine Learning","CSS,Docker,Python",50,MEDIUM,"Matched AWS, HTML, Machine Learning. CSS, Docker, Python missing.",RECOMMENDED
+S0245,J0177,50,AWS,"Deep Learning,Flask,Python",25,LOW,"Matched AWS. Deep Learning, Flask, Python missing.",NOT RECOMMENDED
+S0246,J0073,68,"C++,Power BI,Python,SQL",CSS,80,MEDIUM,"Matched C++, Power BI, Python and 1 more. CSS missing. Preferred domain differs from job domain (Data Analytics). Needs 1 more year(s) experience.",RECOMMENDED
+S0246,J0029,60,"React,SQL","Docker,Pandas",50,MEDIUM,"Matched React, SQL. Docker, Pandas missing. Needs 1 more year(s) experience.",RECOMMENDED
+S0247,J0029,65,"Docker,React","Pandas,SQL",50,MEDIUM,"Matched Docker, React. Pandas, SQL missing.",RECOMMENDED
+S0247,J0113,55,"Docker,Testing","Django,HTML",50,MEDIUM,"Matched Docker, Testing. Django, HTML missing. Preferred domain differs from job domain (Testing).",NOT RECOMMENDED
+S0248,J0033,61,"CSS,MySQL,Pandas","NumPy,Scikit-learn",60,MEDIUM,"Matched CSS, MySQL, Pandas. NumPy, Scikit-learn missing. Preferred domain differs from job domain (Testing).",RECOMMENDED
+S0248,J0147,55,"CSS,MySQL","Git,REST API",50,MEDIUM,"Matched CSS, MySQL. Git, REST API missing. Preferred domain differs from job domain (AI/ML).",NOT RECOMMENDED
+S0249,J0148,59,"Django,Docker","Excel,HTML,Power BI",40,MEDIUM,"Matched Django, Docker. Excel, HTML, Power BI missing.",NOT RECOMMENDED
+S0249,J0113,55,"Django,Docker","HTML,Testing",50,MEDIUM,"Matched Django, Docker. HTML, Testing missing. Preferred domain differs from job domain (Testing).",NOT RECOMMENDED
+S0250,J0060,70,"Azure,REST API,Spring Boot",SQL,75,MEDIUM,"Matched Azure, REST API, Spring Boot. SQL missing. Preferred domain differs from job domain (DevOps).",RECOMMENDED
+S0250,J0002,65,"Azure,Tableau","Pandas,React",50,MEDIUM,"Matched Azure, Tableau. Pandas, React missing.",RECOMMENDED
+S0251,J0097,80,"CSS,Pandas,Tableau",HTML,75,HIGH,"Matched CSS, Pandas, Tableau. HTML missing.",RECOMMENDED
+S0251,J0033,71,"CSS,NumPy,Pandas","MySQL,Scikit-learn",60,MEDIUM,"Matched CSS, NumPy, Pandas. MySQL, Scikit-learn missing.",RECOMMENDED
+S0252,J0062,65,"Azure,Power BI","AWS,Java",50,MEDIUM,"Matched Azure, Power BI. AWS, Java missing.",RECOMMENDED
+S0252,J0009,55,"Azure,Tableau","Docker,Node.js",50,MEDIUM,"Matched Azure, Tableau. Docker, Node.js missing. Preferred domain differs from job domain (Frontend).",NOT RECOMMENDED
+S0253,J0064,65,"Docker,HTML","Java,Tableau",50,MEDIUM,"Matched Docker, HTML. Java, Tableau missing.",RECOMMENDED
+S0253,J0096,65,"Docker,HTML,NumPy","Django,Node.js,Pandas",50,MEDIUM,"Matched Docker, HTML, NumPy. Django, Node.js, Pandas missing.",RECOMMENDED
+S0254,J0123,65,"Django,Machine Learning","JavaScript,MySQL",50,MEDIUM,"Matched Django, Machine Learning. JavaScript, MySQL missing.",RECOMMENDED
+S0254,J0100,59,"Django,Machine Learning","Azure,Node.js,SQL",40,MEDIUM,"Matched Django, Machine Learning. Azure, Node.js, SQL missing.",NOT RECOMMENDED
+S0255,J0023,80,"JavaScript,React,Selenium",HTML,75,HIGH,"Matched JavaScript, React, Selenium. HTML missing.",RECOMMENDED
+S0255,J0162,70,"Node.js,Selenium,Tableau",AWS,75,MEDIUM,"Matched Node.js, Selenium, Tableau. AWS missing. Preferred domain differs from job domain (Frontend).",RECOMMENDED
+S0256,J0142,85,"Django,Java,Pandas,Power BI,Spring Boot",,100,HIGH,"Matched Django, Java, Pandas and 2 more. Preferred domain differs from job domain (AI/ML).",RECOMMENDED
+S0256,J0157,71,"Django,Java,Spring Boot","C++,TensorFlow",60,MEDIUM,"Matched Django, Java, Spring Boot. C++, TensorFlow missing.",RECOMMENDED
+S0257,J0009,65,"Docker,Node.js","Azure,Tableau",50,MEDIUM,"Matched Docker, Node.js. Azure, Tableau missing.",RECOMMENDED
+S0257,J0011,61,"JavaScript,Node.js,React","Java,TensorFlow",60,MEDIUM,"Matched JavaScript, Node.js, React. Java, TensorFlow missing. Preferred domain differs from job domain (Full Stack).",RECOMMENDED
+S0258,J0073,73,"CSS,Power BI,Python,SQL",C++,80,MEDIUM,"Matched CSS, Power BI, Python and 1 more. C++ missing. Preferred domain differs from job domain (Data Analytics).",RECOMMENDED
+S0258,J0173,70,"CSS,Power BI,Python",Selenium,75,MEDIUM,"Matched CSS, Power BI, Python. Selenium missing. Preferred domain differs from job domain (Frontend).",RECOMMENDED
+S0259,J0128,80,"Azure,CSS,JavaScript",Python,75,HIGH,"Matched Azure, CSS, JavaScript. Python missing.",RECOMMENDED
+S0259,J0061,65,"CSS,Power BI","Scikit-learn,Testing",50,MEDIUM,"Matched CSS, Power BI. Scikit-learn, Testing missing.",RECOMMENDED
+S0260,J0101,55,"Git,Python","Flask,Pandas,React,TensorFlow",33,MEDIUM,"Matched Git, Python. Flask, Pandas, React missing.",NOT RECOMMENDED
+S0260,J0009,40,Azure,"Docker,Node.js,Tableau",25,LOW,"Matched Azure. Docker, Node.js, Tableau missing. Preferred domain differs from job domain (Frontend).",NOT RECOMMENDED
+S0261,J0197,70,"Pandas,React,TensorFlow",Python,75,MEDIUM,"Matched Pandas, React, TensorFlow. Python missing. Preferred domain differs from job domain (AI/ML).",RECOMMENDED
+S0261,J0027,59,"React,TensorFlow","HTML,Selenium,Spring Boot",40,MEDIUM,"Matched React, TensorFlow. HTML, Selenium, Spring Boot missing.",NOT RECOMMENDED
+S0262,J0005,66,"Python,Spring Boot,Testing","JavaScript,MySQL",60,MEDIUM,"Matched Python, Spring Boot, Testing. JavaScript, MySQL missing. Needs 1 more year(s) experience.",RECOMMENDED
+S0262,J0009,65,"Docker,Tableau","Azure,Node.js",50,MEDIUM,"Matched Docker, Tableau. Azure, Node.js missing.",RECOMMENDED
+S0263,J0062,65,"AWS,Azure","Java,Power BI",50,MEDIUM,"Matched AWS, Azure. Java, Power BI missing.",RECOMMENDED
+S0263,J0166,55,"AWS,Machine Learning","CSS,SQL",50,MEDIUM,"Matched AWS, Machine Learning. CSS, SQL missing. Preferred domain differs from job domain (Data Analytics).",NOT RECOMMENDED
+S0264,J0126,70,"CSS,Flask,REST API",Selenium,75,MEDIUM,"Matched CSS, Flask, REST API. Selenium missing. Preferred domain differs from job domain (AI/ML).",RECOMMENDED
+S0264,J0120,65,"Machine Learning,SQL","AWS,MySQL",50,MEDIUM,"Matched Machine Learning, SQL. AWS, MySQL missing.",RECOMMENDED
+S0265,J0027,49,"HTML,Spring Boot","React,Selenium,TensorFlow",40,LOW,"Matched HTML, Spring Boot. React, Selenium, TensorFlow missing. Preferred domain differs from job domain (Data Analytics).",NOT RECOMMENDED
+S0265,J0192,49,"HTML,REST API","Java,Tableau,TensorFlow",40,LOW,"Matched HTML, REST API. Java, Tableau, TensorFlow missing. Preferred domain differs from job domain (Frontend).",NOT RECOMMENDED
+S0266,J0139,59,"Git,MySQL","AWS,REST API,Tableau",40,MEDIUM,"Matched Git, MySQL. AWS, REST API, Tableau missing.",NOT RECOMMENDED
+S0266,J0033,49,"MySQL,Pandas","CSS,NumPy,Scikit-learn",40,LOW,"Matched MySQL, Pandas. CSS, NumPy, Scikit-learn missing. Preferred domain differs from job domain (Testing).",NOT RECOMMENDED
+S0267,J0151,73,"Git,Pandas,React,Selenium",Spring Boot,80,MEDIUM,"Matched Git, Pandas, React and 1 more. Spring Boot missing. Preferred domain differs from job domain (Data Analytics).",RECOMMENDED
+S0267,J0055,65,"Django,Git","Deep Learning,NumPy",50,MEDIUM,"Matched Django, Git. Deep Learning, NumPy missing.",RECOMMENDED
+S0268,J0059,80,"Linux,MySQL,Python",Machine Learning,75,HIGH,"Matched Linux, MySQL, Python. Machine Learning missing.",RECOMMENDED
+S0268,J0045,65,"CSS,NumPy","Flask,Node.js",50,MEDIUM,"Matched CSS, NumPy. Flask, Node.js missing.",RECOMMENDED
+S0269,J0097,65,"CSS,HTML,Pandas",Tableau,75,MEDIUM,"Matched CSS, HTML, Pandas. Tableau missing. Preferred domain differs from job domain (Testing). Needs 1 more year(s) experience.",RECOMMENDED
+S0269,J0086,55,"HTML,Linux,Pandas","Power BI,Scikit-learn,Tableau",50,MEDIUM,"Matched HTML, Linux, Pandas. Power BI, Scikit-learn, Tableau missing. Preferred domain differs from job domain (Data Analytics).",NOT RECOMMENDED
+S0270,J0029,65,"Docker,Pandas","React,SQL",50,MEDIUM,"Matched Docker, Pandas. React, SQL missing.",RECOMMENDED
+S0270,J0009,55,"Docker,Node.js","Azure,Tableau",50,MEDIUM,"Matched Docker, Node.js. Azure, Tableau missing. Preferred domain differs from job domain (Frontend).",NOT RECOMMENDED
+S0271,J0189,70,"Docker,Java,Linux",C++,75,MEDIUM,"Matched Docker, Java, Linux. C++ missing. Preferred domain differs from job domain (Testing).",RECOMMENDED
+S0271,J0001,65,"AWS,Docker,React","Excel,SQL,Selenium",50,MEDIUM,"Matched AWS, Docker, React. Excel, SQL, Selenium missing.",RECOMMENDED
+S0272,J0192,61,"HTML,Java,REST API","Tableau,TensorFlow",60,MEDIUM,"Matched HTML, Java, REST API. Tableau, TensorFlow missing. Preferred domain differs from job domain (Frontend).",RECOMMENDED
+S0272,J0065,59,"HTML,Java","JavaScript,SQL,Testing",40,MEDIUM,"Matched HTML, Java. JavaScript, SQL, Testing missing.",NOT RECOMMENDED
+S0273,J0103,65,"Django,Git,Spring Boot,Testing","C++,SQL",67,MEDIUM,"Matched Django, Git, Spring Boot and 1 more. C++, SQL missing. Preferred domain differs from job domain (AI/ML).",RECOMMENDED
+S0273,J0132,65,"Git,Node.js","Java,Machine Learning",50,MEDIUM,"Matched Git, Node.js. Java, Machine Learning missing.",RECOMMENDED
+S0274,J0007,70,"Machine Learning,Power BI,Testing",MySQL,75,MEDIUM,"Matched Machine Learning, Power BI, Testing. MySQL missing. Preferred domain differs from job domain (AI/ML).",RECOMMENDED
+S0274,J0133,70,"Pandas,Spring Boot,Testing",Deep Learning,75,MEDIUM,"Matched Pandas, Spring Boot, Testing. Deep Learning missing. Preferred domain differs from job domain (Frontend).",RECOMMENDED
+S0275,J0161,60,"Excel,Linux,MySQL","Node.js,Spring Boot,Testing",50,MEDIUM,"Matched Excel, Linux, MySQL. Node.js, Spring Boot, Testing missing. Needs 1 more year(s) experience.",RECOMMENDED
+S0275,J0062,55,"AWS,Azure","Java,Power BI",50,MEDIUM,"Matched AWS, Azure. Java, Power BI missing. Preferred domain differs from job domain (DevOps).",NOT RECOMMENDED
+S0276,J0110,55,"AWS,Scikit-learn,Tableau","CSS,Git,Python",50,MEDIUM,"Matched AWS, Scikit-learn, Tableau. CSS, Git, Python missing. Preferred domain differs from job domain (Frontend).",NOT RECOMMENDED
+S0276,J0162,55,"AWS,Tableau","Node.js,Selenium",50,MEDIUM,"Matched AWS, Tableau. Node.js, Selenium missing. Preferred domain differs from job domain (Frontend).",NOT RECOMMENDED
+S0277,J0062,55,"AWS,Azure","Java,Power BI",50,MEDIUM,"Matched AWS, Azure. Java, Power BI missing. Preferred domain differs from job domain (DevOps).",NOT RECOMMENDED
+S0277,J0113,55,"Django,Testing","Docker,HTML",50,MEDIUM,"Matched Django, Testing. Docker, HTML missing. Preferred domain differs from job domain (Testing).",NOT RECOMMENDED
+S0278,J0097,60,"CSS,HTML","Pandas,Tableau",50,MEDIUM,"Matched CSS, HTML. Pandas, Tableau missing. Needs 1 more year(s) experience.",RECOMMENDED
+S0278,J0101,55,"Python,TensorFlow","Flask,Git,Pandas,React",33,MEDIUM,"Matched Python, TensorFlow. Flask, Git, Pandas missing.",NOT RECOMMENDED
+S0279,J0017,59,"Linux,NumPy","Java,Scikit-learn,Selenium",40,MEDIUM,"Matched Linux, NumPy. Java, Scikit-learn, Selenium missing.",NOT RECOMMENDED
+S0279,J0144,59,"Excel,Machine Learning","Flask,JavaScript,Testing",40,MEDIUM,"Matched Excel, Machine Learning. Flask, JavaScript, Testing missing.",NOT RECOMMENDED
+S0280,J0069,70,"Flask,Java,Testing",CSS,75,MEDIUM,"Matched Flask, Java, Testing. CSS missing. Preferred domain differs from job domain (Frontend).",RECOMMENDED
+S0280,J0176,65,"Java,SQL","Azure,NumPy",50,MEDIUM,"Matched Java, SQL. Azure, NumPy missing.",RECOMMENDED
+S0281,J0028,48,"Git,MySQL,Selenium,Testing",JavaScript,80,LOW,"Matched Git, MySQL, Selenium and 1 more. JavaScript missing. CGPA below required 7.36. Preferred domain differs from job domain (DevOps).",NOT RECOMMENDED
+S0281,J0175,36,"Git,MySQL,NumPy","C++,Excel",60,LOW,"Matched Git, MySQL, NumPy. C++, Excel missing. CGPA below required 8.03. Preferred domain differs from job domain (Full Stack).",NOT RECOMMENDED
+S0282,J0069,55,"Java,Testing","CSS,Flask",50,MEDIUM,"Matched Java, Testing. CSS, Flask missing. Preferred domain differs from job domain (Frontend).",NOT RECOMMENDED
+S0282,J0152,50,Java,"Node.js,SQL,TensorFlow",25,LOW,"Matched Java. Node.js, SQL, TensorFlow missing.",NOT RECOMMENDED
+S0283,J0200,59,"CSS,NumPy","Azure,Django,REST API",40,MEDIUM,"Matched CSS, NumPy. Azure, Django, REST API missing.",NOT RECOMMENDED
+S0283,J0128,55,"CSS,Python","Azure,JavaScript",50,MEDIUM,"Matched CSS, Python. Azure, JavaScript missing. Preferred domain differs from job domain (AI/ML).",NOT RECOMMENDED
+S0284,J0179,45,"Linux,SQL","AWS,C++,Node.js,Selenium",33,LOW,"Matched Linux, SQL. AWS, C++, Node.js missing. Preferred domain differs from job domain (Data Analytics).",NOT RECOMMENDED
+S0284,J0101,35,Git,"Flask,Pandas,Python,React,TensorFlow",17,LOW,"Matched Git. Flask, Pandas, Python missing. Preferred domain differs from job domain (Testing).",NOT RECOMMENDED
+S0285,J0153,65,"Power BI,TensorFlow,Testing","HTML,MySQL,React",50,MEDIUM,"Matched Power BI, TensorFlow, Testing. HTML, MySQL, React missing.",RECOMMENDED
+S0285,J0073,59,"Power BI,SQL","C++,CSS,Python",40,MEDIUM,"Matched Power BI, SQL. C++, CSS, Python missing.",NOT RECOMMENDED
+S0286,J0097,65,"HTML,Pandas","CSS,Tableau",50,MEDIUM,"Matched HTML, Pandas. CSS, Tableau missing.",RECOMMENDED
+S0286,J0113,65,"Django,HTML","Docker,Testing",50,MEDIUM,"Matched Django, HTML. Docker, Testing missing.",RECOMMENDED
+S0287,J0184,68,"C++,NumPy,REST API,Testing",Linux,80,MEDIUM,"Matched C++, NumPy, REST API and 1 more. Linux missing. Preferred domain differs from job domain (DevOps). Needs 1 more year(s) experience.",RECOMMENDED
+S0287,J0175,59,"C++,NumPy","Excel,Git,MySQL",40,MEDIUM,"Matched C++, NumPy. Excel, Git, MySQL missing.",NOT RECOMMENDED
+S0288,J0123,65,"Django,Machine Learning,MySQL",JavaScript,75,MEDIUM,"Matched Django, Machine Learning, MySQL. JavaScript missing. Preferred domain differs from job domain (Testing). Needs 1 more year(s) experience.",RECOMMENDED
+S0288,J0121,60,"Azure,Django,MySQL","Java,SQL,Spring Boot",50,MEDIUM,"Matched Azure, Django, MySQL. Java, SQL, Spring Boot missing. Needs 1 more year(s) experience.",RECOMMENDED
+S0289,J0033,47,NumPy,"CSS,MySQL,Pandas,Scikit-learn",20,LOW,"Matched NumPy. CSS, MySQL, Pandas missing.",NOT RECOMMENDED
+S0289,J0133,45,"Deep Learning,Spring Boot,Testing",Pandas,75,LOW,"Matched Deep Learning, Spring Boot, Testing. Pandas missing. CGPA below required 8.08. Preferred domain differs from job domain (Frontend).",NOT RECOMMENDED
+S0290,J0118,65,"CSS,Spring Boot","Azure,SQL",50,MEDIUM,"Matched CSS, Spring Boot. Azure, SQL missing.",RECOMMENDED
+S0290,J0124,65,"CSS,Django,Spring Boot","Azure,C++,Deep Learning",50,MEDIUM,"Matched CSS, Django, Spring Boot. Azure, C++, Deep Learning missing.",RECOMMENDED
+S0291,J0031,65,"AWS,Pandas","Python,Spring Boot",50,MEDIUM,"Matched AWS, Pandas. Python, Spring Boot missing.",RECOMMENDED
+S0291,J0112,65,"Flask,Pandas,React","Java,NumPy,Tableau",50,MEDIUM,"Matched Flask, Pandas, React. Java, NumPy, Tableau missing.",RECOMMENDED
+S0292,J0115,56,"Azure,Java,Tableau","Docker,SQL",60,MEDIUM,"Matched Azure, Java, Tableau. Docker, SQL missing. Preferred domain differs from job domain (AI/ML). Needs 1 more year(s) experience.",NOT RECOMMENDED
+S0292,J0009,55,"Azure,Tableau","Docker,Node.js",50,MEDIUM,"Matched Azure, Tableau. Docker, Node.js missing. Preferred domain differs from job domain (Frontend).",NOT RECOMMENDED
+S0293,J0142,59,"Django,Spring Boot","Java,Pandas,Power BI",40,MEDIUM,"Matched Django, Spring Boot. Java, Pandas, Power BI missing.",NOT RECOMMENDED
+S0293,J0046,55,"Django,React,Spring Boot","Java,Machine Learning,NumPy",50,MEDIUM,"Matched Django, React, Spring Boot. Java, Machine Learning, NumPy missing. Preferred domain differs from job domain (DevOps).",NOT RECOMMENDED
+S0294,J0047,80,"Flask,Linux,Node.js",Spring Boot,75,HIGH,"Matched Flask, Linux, Node.js. Spring Boot missing.",RECOMMENDED
+S0294,J0058,55,"Linux,Node.js","Deep Learning,Docker,Java,JavaScript",33,MEDIUM,"Matched Linux, Node.js. Deep Learning, Docker, Java missing.",NOT RECOMMENDED
+S0295,J0037,60,"Deep Learning,HTML,Java","AWS,Django,NumPy",50,MEDIUM,"Matched Deep Learning, HTML, Java. AWS, Django, NumPy missing. Needs 1 more year(s) experience.",RECOMMENDED
+S0295,J0018,55,"Deep Learning,Java,Spring Boot","MySQL,Python,Scikit-learn",50,MEDIUM,"Matched Deep Learning, Java, Spring Boot. MySQL, Python, Scikit-learn missing. Preferred domain differs from job domain (Full Stack).",NOT RECOMMENDED
+S0296,J0148,49,"Docker,Power BI","Django,Excel,HTML",40,LOW,"Matched Docker, Power BI. Django, Excel, HTML missing. Preferred domain differs from job domain (Frontend).",NOT RECOMMENDED
+S0296,J0179,45,Linux,"AWS,C++,Node.js,SQL,Selenium",17,LOW,"Matched Linux. AWS, C++, Node.js missing.",NOT RECOMMENDED
+S0297,J0191,61,"Azure,Machine Learning,TensorFlow","JavaScript,React",60,MEDIUM,"Matched Azure, Machine Learning, TensorFlow. JavaScript, React missing. Preferred domain differs from job domain (Data Analytics).",RECOMMENDED
+S0297,J0076,59,"Azure,TensorFlow","Git,Node.js,React",40,MEDIUM,"Matched Azure, TensorFlow. Git, Node.js, React missing.",NOT RECOMMENDED
+S0298,J0132,60,"Java,Node.js","Git,Machine Learning",50,MEDIUM,"Matched Java, Node.js. Git, Machine Learning missing. Needs 1 more year(s) experience.",RECOMMENDED
+S0298,J0134,56,"CSS,Node.js,REST API","JavaScript,NumPy",60,MEDIUM,"Matched CSS, Node.js, REST API. JavaScript, NumPy missing. Preferred domain differs from job domain (DevOps). Needs 1 more year(s) experience.",NOT RECOMMENDED
+S0299,J0195,59,"Java,Python","Linux,MySQL,Node.js",40,MEDIUM,"Matched Java, Python. Linux, MySQL, Node.js missing.",NOT RECOMMENDED
+S0299,J0010,55,"REST API,Scikit-learn","AWS,Docker",50,MEDIUM,"Matched REST API, Scikit-learn. AWS, Docker missing. Preferred domain differs from job domain (Backend).",NOT RECOMMENDED
+S0300,J0151,71,"Git,React,Selenium","Pandas,Spring Boot",60,MEDIUM,"Matched Git, React, Selenium. Pandas, Spring Boot missing.",RECOMMENDED
+S0300,J0076,61,"Azure,Git,React","Node.js,TensorFlow",60,MEDIUM,"Matched Azure, Git, React. Node.js, TensorFlow missing. Preferred domain differs from job domain (Backend).",RECOMMENDED
+S0301,J0125,60,"JavaScript,Power BI,SQL","AWS,React,Spring Boot",50,MEDIUM,"Matched JavaScript, Power BI, SQL. AWS, React, Spring Boot missing. Needs 1 more year(s) experience.",RECOMMENDED
+S0301,J0073,54,"Power BI,SQL","C++,CSS,Python",40,LOW,"Matched Power BI, SQL. C++, CSS, Python missing. Needs 1 more year(s) experience.",NOT RECOMMENDED
+S0302,J0177,65,"AWS,Deep Learning","Flask,Python",50,MEDIUM,"Matched AWS, Deep Learning. Flask, Python missing.",RECOMMENDED
+S0302,J0136,50,AWS,"CSS,Docker,JavaScript",25,LOW,"Matched AWS. CSS, Docker, JavaScript missing.",NOT RECOMMENDED
+S0303,J0061,65,"CSS,Power BI,Scikit-learn",Testing,75,MEDIUM,"Matched CSS, Power BI, Scikit-learn. Testing missing. Preferred domain differs from job domain (AI/ML). Needs 1 more year(s) experience.",RECOMMENDED
+S0303,J0097,65,"CSS,HTML","Pandas,Tableau",50,MEDIUM,"Matched CSS, HTML. Pandas, Tableau missing.",RECOMMENDED
+S0304,J0143,56,"Django,React,Scikit-learn","CSS,SQL",60,MEDIUM,"Matched Django, React, Scikit-learn. CSS, SQL missing. Preferred domain differs from job domain (Testing). Needs 1 more year(s) experience.",NOT RECOMMENDED
+S0304,J0010,50,Scikit-learn,"AWS,Docker,REST API",25,LOW,"Matched Scikit-learn. AWS, Docker, REST API missing.",NOT RECOMMENDED
+S0305,J0181,73,"Excel,JavaScript,NumPy,Scikit-learn",Tableau,80,MEDIUM,"Matched Excel, JavaScript, NumPy and 1 more. Tableau missing. Preferred domain differs from job domain (Testing).",RECOMMENDED
+S0305,J0172,70,"JavaScript,NumPy,Scikit-learn",MySQL,75,MEDIUM,"Matched JavaScript, NumPy, Scikit-learn. MySQL missing. Preferred domain differs from job domain (Frontend).",RECOMMENDED
+S0306,J0148,47,Excel,"Django,Docker,HTML,Power BI",20,LOW,"Matched Excel. Django, Docker, HTML missing.",NOT RECOMMENDED
+S0306,J0192,47,REST API,"HTML,Java,Tableau,TensorFlow",20,LOW,"Matched REST API. HTML, Java, Tableau missing.",NOT RECOMMENDED
+S0307,J0078,61,"C++,Flask,Java","CSS,Django",60,MEDIUM,"Matched C++, Flask, Java. CSS, Django missing. Preferred domain differs from job domain (DevOps).",RECOMMENDED
+S0307,J0069,55,"Flask,Java","CSS,Testing",50,MEDIUM,"Matched Flask, Java. CSS, Testing missing. Preferred domain differs from job domain (Frontend).",NOT RECOMMENDED
+S0308,J0027,71,"HTML,Selenium,TensorFlow","React,Spring Boot",60,MEDIUM,"Matched HTML, Selenium, TensorFlow. React, Spring Boot missing.",RECOMMENDED
+S0308,J0154,65,"HTML,Selenium,TensorFlow",MySQL,75,MEDIUM,"Matched HTML, Selenium, TensorFlow. MySQL missing. Preferred domain differs from job domain (AI/ML). Needs 1 more year(s) experience.",RECOMMENDED
+S0309,J0148,59,"Excel,Power BI","Django,Docker,HTML",40,MEDIUM,"Matched Excel, Power BI. Django, Docker, HTML missing.",NOT RECOMMENDED
+S0309,J0125,55,"Power BI,React,SQL","AWS,JavaScript,Spring Boot",50,MEDIUM,"Matched Power BI, React, SQL. AWS, JavaScript, Spring Boot missing. Preferred domain differs from job domain (Data Analytics).",NOT RECOMMENDED
+S0310,J0011,47,Java,"JavaScript,Node.js,React,TensorFlow",20,LOW,"Matched Java. JavaScript, Node.js, React missing.",NOT RECOMMENDED
+S0310,J0048,45,"Deep Learning,Git,Spring Boot",Flask,75,LOW,"Matched Deep Learning, Git, Spring Boot. Flask missing. CGPA below required 7.9. Preferred domain differs from job domain (AI/ML).",NOT RECOMMENDED
+S0311,J0020,61,"Flask,Java,JavaScript","Node.js,Testing",60,MEDIUM,"Matched Flask, Java, JavaScript. Node.js, Testing missing. Preferred domain differs from job domain (Testing).",RECOMMENDED
+S0311,J0112,60,"Flask,Java,Tableau","NumPy,Pandas,React",50,MEDIUM,"Matched Flask, Java, Tableau. NumPy, Pandas, React missing. Needs 1 more year(s) experience.",RECOMMENDED
+S0312,J0176,65,"Azure,SQL","Java,NumPy",50,MEDIUM,"Matched Azure, SQL. Java, NumPy missing.",RECOMMENDED
+S0312,J0007,60,"MySQL,Testing","Machine Learning,Power BI",50,MEDIUM,"Matched MySQL, Testing. Machine Learning, Power BI missing. Needs 1 more year(s) experience.",RECOMMENDED
+S0313,J0089,65,"Django,Flask","CSS,Docker",50,MEDIUM,"Matched Django, Flask. CSS, Docker missing.",RECOMMENDED
+S0313,J0078,56,"C++,Django,Flask","CSS,Java",60,MEDIUM,"Matched C++, Django, Flask. CSS, Java missing. Preferred domain differs from job domain (DevOps). Needs 1 more year(s) experience.",NOT RECOMMENDED
+S0314,J0152,55,"Java,SQL","Node.js,TensorFlow",50,MEDIUM,"Matched Java, SQL. Node.js, TensorFlow missing. Preferred domain differs from job domain (Testing).",NOT RECOMMENDED
+S0314,J0154,55,"HTML,Selenium","MySQL,TensorFlow",50,MEDIUM,"Matched HTML, Selenium. MySQL, TensorFlow missing. Preferred domain differs from job domain (AI/ML).",NOT RECOMMENDED
+S0315,J0173,65,"Power BI,Selenium","CSS,Python",50,MEDIUM,"Matched Power BI, Selenium. CSS, Python missing.",RECOMMENDED
+S0315,J0007,55,"Machine Learning,Power BI","MySQL,Testing",50,MEDIUM,"Matched Machine Learning, Power BI. MySQL, Testing missing. Preferred domain differs from job domain (AI/ML).",NOT RECOMMENDED
+S0316,J0069,80,"CSS,Java,Testing",Flask,75,HIGH,"Matched CSS, Java, Testing. Flask missing.",RECOMMENDED
+S0316,J0078,61,"C++,CSS,Java","Django,Flask",60,MEDIUM,"Matched C++, CSS, Java. Django, Flask missing. Preferred domain differs from job domain (DevOps).",RECOMMENDED
+S0317,J0137,71,"Python,React,Scikit-learn","AWS,C++",60,MEDIUM,"Matched Python, React, Scikit-learn. AWS, C++ missing.",RECOMMENDED
+S0317,J0085,70,"Azure,Django,REST API",Excel,75,MEDIUM,"Matched Azure, Django, REST API. Excel missing. Preferred domain differs from job domain (Frontend).",RECOMMENDED
+S0318,J0014,65,"Node.js,Selenium,Tableau","CSS,Django,NumPy",50,MEDIUM,"Matched Node.js, Selenium, Tableau. CSS, Django, NumPy missing.",RECOMMENDED
+S0318,J0162,65,"Node.js,Selenium,Tableau",AWS,75,MEDIUM,"Matched Node.js, Selenium, Tableau. AWS missing. Preferred domain differs from job domain (Frontend). Needs 1 more year(s) experience.",RECOMMENDED
+S0319,J0062,70,"Azure,Java,Power BI",AWS,75,MEDIUM,"Matched Azure, Java, Power BI. AWS missing. Preferred domain differs from job domain (DevOps).",RECOMMENDED
+S0319,J0128,70,"Azure,CSS,JavaScript",Python,75,MEDIUM,"Matched Azure, CSS, JavaScript. Python missing. Preferred domain differs from job domain (AI/ML).",RECOMMENDED
+S0320,J0009,70,"Azure,Node.js,Tableau",Docker,75,MEDIUM,"Matched Azure, Node.js, Tableau. Docker missing. Preferred domain differs from job domain (Frontend).",RECOMMENDED
+S0320,J0062,70,"AWS,Azure,Java",Power BI,75,MEDIUM,"Matched AWS, Azure, Java. Power BI missing. Preferred domain differs from job domain (DevOps).",RECOMMENDED
+S0321,J0173,70,"Power BI,Python,Selenium",CSS,75,MEDIUM,"Matched Power BI, Python, Selenium. CSS missing. Preferred domain differs from job domain (Frontend).",RECOMMENDED
+S0321,J0062,65,"Azure,Power BI","AWS,Java",50,MEDIUM,"Matched Azure, Power BI. AWS, Java missing.",RECOMMENDED
+S0322,J0078,61,"C++,CSS,Java","Django,Flask",60,MEDIUM,"Matched C++, CSS, Java. Django, Flask missing. Preferred domain differs from job domain (DevOps).",RECOMMENDED
+S0322,J0061,60,"CSS,Scikit-learn","Power BI,Testing",50,MEDIUM,"Matched CSS, Scikit-learn. Power BI, Testing missing. Needs 1 more year(s) experience.",RECOMMENDED
+S0323,J0076,61,"Azure,Git,TensorFlow","Node.js,React",60,MEDIUM,"Matched Azure, Git, TensorFlow. Node.js, React missing. Preferred domain differs from job domain (Backend).",RECOMMENDED
+S0323,J0175,59,"Git,MySQL","C++,Excel,NumPy",40,MEDIUM,"Matched Git, MySQL. C++, Excel, NumPy missing.",NOT RECOMMENDED
+S0324,J0022,60,"JavaScript,SQL","Git,Tableau",50,MEDIUM,"Matched JavaScript, SQL. Git, Tableau missing. Needs 1 more year(s) experience.",RECOMMENDED
+S0324,J0136,60,"AWS,JavaScript","CSS,Docker",50,MEDIUM,"Matched AWS, JavaScript. CSS, Docker missing. Needs 1 more year(s) experience.",RECOMMENDED
+S0325,J0033,59,"MySQL,Pandas","CSS,NumPy,Scikit-learn",40,MEDIUM,"Matched MySQL, Pandas. CSS, NumPy, Scikit-learn missing.",NOT RECOMMENDED
+S0325,J0101,55,"Pandas,TensorFlow","Flask,Git,Python,React",33,MEDIUM,"Matched Pandas, TensorFlow. Flask, Git, Python missing.",NOT RECOMMENDED
+S0326,J0193,75,"Deep Learning,Git,Tableau",CSS,75,MEDIUM,"Matched Deep Learning, Git, Tableau. CSS missing. Needs 1 more year(s) experience.",RECOMMENDED
+S0326,J0174,70,"Deep Learning,Docker,Git",Python,75,MEDIUM,"Matched Deep Learning, Docker, Git. Python missing. Preferred domain differs from job domain (Full Stack).",RECOMMENDED
+S0327,J0031,65,"AWS,Pandas","Python,Spring Boot",50,MEDIUM,"Matched AWS, Pandas. Python, Spring Boot missing.",RECOMMENDED
+S0327,J0043,65,"AWS,Java,REST API","Deep Learning,Docker,Excel",50,MEDIUM,"Matched AWS, Java, REST API. Deep Learning, Docker, Excel missing.",RECOMMENDED
+S0328,J0157,66,"C++,Django,TensorFlow","Java,Spring Boot",60,MEDIUM,"Matched C++, Django, TensorFlow. Java, Spring Boot missing. Needs 1 more year(s) experience.",RECOMMENDED
+S0328,J0033,49,"Pandas,Scikit-learn","CSS,MySQL,NumPy",40,LOW,"Matched Pandas, Scikit-learn. CSS, MySQL, NumPy missing. Preferred domain differs from job domain (Testing).",NOT RECOMMENDED
+S0329,J0148,37,Power BI,"Django,Docker,Excel,HTML",20,LOW,"Matched Power BI. Django, Docker, Excel missing. Preferred domain differs from job domain (Frontend).",NOT RECOMMENDED
+S0329,J0101,35,Git,"Flask,Pandas,Python,React,TensorFlow",17,LOW,"Matched Git. Flask, Pandas, Python missing. Preferred domain differs from job domain (Testing).",NOT RECOMMENDED
+S0330,J0097,70,"CSS,Pandas,Tableau",HTML,75,MEDIUM,"Matched CSS, Pandas, Tableau. HTML missing. Preferred domain differs from job domain (Testing).",RECOMMENDED
+S0330,J0173,70,"CSS,Power BI,Selenium",Python,75,MEDIUM,"Matched CSS, Power BI, Selenium. Python missing. Preferred domain differs from job domain (Frontend).",RECOMMENDED
+S0331,J0177,65,"Deep Learning,Python","AWS,Flask",50,MEDIUM,"Matched Deep Learning, Python. AWS, Flask missing.",RECOMMENDED
+S0331,J0108,55,"Machine Learning,Python","AWS,CSS,Docker,HTML",33,MEDIUM,"Matched Machine Learning, Python. AWS, CSS, Docker missing.",NOT RECOMMENDED
+S0332,J0069,65,"CSS,Testing","Flask,Java",50,MEDIUM,"Matched CSS, Testing. Flask, Java missing.",RECOMMENDED
+S0332,J0129,65,"TensorFlow,Testing","Docker,Flask",50,MEDIUM,"Matched TensorFlow, Testing. Docker, Flask missing.",RECOMMENDED
+S0333,J0101,55,"Git,React","Flask,Pandas,Python,TensorFlow",33,MEDIUM,"Matched Git, React. Flask, Pandas, Python missing.",NOT RECOMMENDED
+S0333,J0148,49,"Docker,Excel","Django,HTML,Power BI",40,LOW,"Matched Docker, Excel. Django, HTML, Power BI missing. Preferred domain differs from job domain (Frontend).",NOT RECOMMENDED
+S0334,J0033,49,"CSS,MySQL","NumPy,Pandas,Scikit-learn",40,LOW,"Matched CSS, MySQL. NumPy, Pandas, Scikit-learn missing. Preferred domain differs from job domain (Testing).",NOT RECOMMENDED
+S0334,J0195,46,"Java,Linux,MySQL","Node.js,Python",60,LOW,"Matched Java, Linux, MySQL. Node.js, Python missing. CGPA below required 7.23.",NOT RECOMMENDED
+S0335,J0103,45,"C++,Django","Git,SQL,Spring Boot,Testing",33,LOW,"Matched C++, Django. Git, SQL, Spring Boot missing. Preferred domain differs from job domain (AI/ML).",NOT RECOMMENDED
+S0335,J0177,40,Deep Learning,"AWS,Flask,Python",25,LOW,"Matched Deep Learning. AWS, Flask, Python missing. Preferred domain differs from job domain (AI/ML).",NOT RECOMMENDED
+S0336,J0002,80,"Pandas,React,Tableau",Azure,75,HIGH,"Matched Pandas, React, Tableau. Azure missing.",RECOMMENDED
+S0336,J0122,65,"C++,Pandas","Git,Selenium",50,MEDIUM,"Matched C++, Pandas. Git, Selenium missing.",RECOMMENDED
+S0337,J0195,61,"Java,Linux,Node.js","MySQL,Python",60,MEDIUM,"Matched Java, Linux, Node.js. MySQL, Python missing. Preferred domain differs from job domain (Frontend).",RECOMMENDED
+S0337,J0011,59,"Java,Node.js","JavaScript,React,TensorFlow",40,MEDIUM,"Matched Java, Node.js. JavaScript, React, TensorFlow missing.",NOT RECOMMENDED
+S0338,J0011,71,"Java,Node.js,React","JavaScript,TensorFlow",60,MEDIUM,"Matched Java, Node.js, React. JavaScript, TensorFlow missing.",RECOMMENDED
+S0338,J0137,71,"AWS,React,Scikit-learn","C++,Python",60,MEDIUM,"Matched AWS, React, Scikit-learn. C++, Python missing.",RECOMMENDED
+S0339,J0146,60,"C++,Tableau,Testing",HTML,75,MEDIUM,"Matched C++, Tableau, Testing. HTML missing. Needs 2 more year(s) experience.",RECOMMENDED
+S0339,J0026,56,"C++,Tableau,Testing","Flask,MySQL",60,MEDIUM,"Matched C++, Tableau, Testing. Flask, MySQL missing. Preferred domain differs from job domain (Backend). Needs 1 more year(s) experience.",NOT RECOMMENDED
+S0340,J0176,80,"Azure,Java,NumPy",SQL,75,HIGH,"Matched Azure, Java, NumPy. SQL missing.",RECOMMENDED
+S0340,J0033,61,"MySQL,NumPy,Pandas","CSS,Scikit-learn",60,MEDIUM,"Matched MySQL, NumPy, Pandas. CSS, Scikit-learn missing. Preferred domain differs from job domain (Testing).",RECOMMENDED
+S0341,J0009,55,"Azure,Docker","Node.js,Tableau",50,MEDIUM,"Matched Azure, Docker. Node.js, Tableau missing. Preferred domain differs from job domain (Frontend).",NOT RECOMMENDED
+S0341,J0129,55,"Docker,TensorFlow","Flask,Testing",50,MEDIUM,"Matched Docker, TensorFlow. Flask, Testing missing. Preferred domain differs from job domain (Frontend).",NOT RECOMMENDED
+S0342,J0048,65,"Git,Spring Boot","Deep Learning,Flask",50,MEDIUM,"Matched Git, Spring Boot. Deep Learning, Flask missing.",RECOMMENDED
+S0342,J0070,65,"Azure,Git,Node.js,Spring Boot","Django,Testing",67,MEDIUM,"Matched Azure, Git, Node.js and 1 more. Django, Testing missing. Preferred domain differs from job domain (Frontend).",RECOMMENDED
+S0343,J0179,60,"AWS,Node.js,SQL,Selenium","C++,Linux",67,MEDIUM,"Matched AWS, Node.js, SQL and 1 more. C++, Linux missing. Preferred domain differs from job domain (Data Analytics). Needs 1 more year(s) experience.",RECOMMENDED
+S0343,J0074,55,"SQL,Selenium","Azure,Git,Linux,Tableau",33,MEDIUM,"Matched SQL, Selenium. Azure, Git, Linux missing.",NOT RECOMMENDED
+S0344,J0069,65,"CSS,Java","Flask,Testing",50,MEDIUM,"Matched CSS, Java. Flask, Testing missing.",RECOMMENDED
+S0344,J0173,65,"CSS,Selenium","Power BI,Python",50,MEDIUM,"Matched CSS, Selenium. Power BI, Python missing.",RECOMMENDED
+S0345,J0010,65,"Docker,Scikit-learn","AWS,REST API",50,MEDIUM,"Matched Docker, Scikit-learn. AWS, REST API missing.",RECOMMENDED
+S0345,J0150,65,"CSS,Scikit-learn","Azure,Machine Learning",50,MEDIUM,"Matched CSS, Scikit-learn. Azure, Machine Learning missing.",RECOMMENDED
+S0346,J0147,55,"Git,REST API","CSS,MySQL",50,MEDIUM,"Matched Git, REST API. CSS, MySQL missing. Preferred domain differs from job domain (AI/ML).",NOT RECOMMENDED
+S0346,J0196,54,"Flask,Scikit-learn","Excel,Java,Power BI",40,LOW,"Matched Flask, Scikit-learn. Excel, Java, Power BI missing. Needs 1 more year(s) experience.",NOT RECOMMENDED
+S0347,J0175,71,"C++,Excel,NumPy","Git,MySQL",60,MEDIUM,"Matched C++, Excel, NumPy. Git, MySQL missing.",RECOMMENDED
+S0347,J0085,70,"Django,Excel,REST API",Azure,75,MEDIUM,"Matched Django, Excel, REST API. Azure missing. Preferred domain differs from job domain (Frontend).",RECOMMENDED
+S0348,J0174,65,"Deep Learning,Git","Docker,Python",50,MEDIUM,"Matched Deep Learning, Git. Docker, Python missing.",RECOMMENDED
+S0348,J0048,55,"Deep Learning,Git","Flask,Spring Boot",50,MEDIUM,"Matched Deep Learning, Git. Flask, Spring Boot missing. Preferred domain differs from job domain (AI/ML).",NOT RECOMMENDED
+S0349,J0047,50,Linux,"Flask,Node.js,Spring Boot",25,LOW,"Matched Linux. Flask, Node.js, Spring Boot missing.",NOT RECOMMENDED
+S0349,J0102,45,"HTML,Scikit-learn","Deep Learning,Docker,Machine Learning,Power BI",33,LOW,"Matched HTML, Scikit-learn. Deep Learning, Docker, Machine Learning missing. Preferred domain differs from job domain (Frontend).",NOT RECOMMENDED
+S0350,J0021,73,"Django,Flask,Python,Tableau",C++,80,MEDIUM,"Matched Django, Flask, Python and 1 more. C++ missing. Preferred domain differs from job domain (Data Analytics).",RECOMMENDED
+S0350,J0056,70,"Flask,SQL,Tableau",TensorFlow,75,MEDIUM,"Matched Flask, SQL, Tableau. TensorFlow missing. Preferred domain differs from job domain (Backend).",RECOMMENDED
+S0351,J0007,65,"Machine Learning,Power BI,Testing",MySQL,75,MEDIUM,"Matched Machine Learning, Power BI, Testing. MySQL missing. Preferred domain differs from job domain (AI/ML). Needs 1 more year(s) experience.",RECOMMENDED
+S0351,J0025,65,"Machine Learning,Testing","Django,Tableau",50,MEDIUM,"Matched Machine Learning, Testing. Django, Tableau missing.",RECOMMENDED
+S0352,J0010,65,"REST API,Scikit-learn","AWS,Docker",50,MEDIUM,"Matched REST API, Scikit-learn. AWS, Docker missing.",RECOMMENDED
+S0352,J0089,55,"Django,Flask","CSS,Docker",50,MEDIUM,"Matched Django, Flask. CSS, Docker missing. Preferred domain differs from job domain (AI/ML).",NOT RECOMMENDED
+S0353,J0142,36,"Django,Pandas,Spring Boot","Java,Power BI",60,LOW,"Matched Django, Pandas, Spring Boot. Java, Power BI missing. CGPA below required 7.62. Preferred domain differs from job domain (AI/ML).",NOT RECOMMENDED
+S0353,J0101,35,Pandas,"Flask,Git,Python,React,TensorFlow",17,LOW,"Matched Pandas. Flask, Git, Python missing. Preferred domain differs from job domain (Testing).",NOT RECOMMENDED
+S0354,J0148,71,"Excel,HTML,Power BI","Django,Docker",60,MEDIUM,"Matched Excel, HTML, Power BI. Django, Docker missing.",RECOMMENDED
+S0354,J0131,70,"HTML,Power BI,Selenium,Tableau","MySQL,Pandas",67,MEDIUM,"Matched HTML, Power BI, Selenium and 1 more. MySQL, Pandas missing. Needs 1 more year(s) experience.",RECOMMENDED
+S0355,J0069,55,"Flask,Testing","CSS,Java",50,MEDIUM,"Matched Flask, Testing. CSS, Java missing. Preferred domain differs from job domain (Frontend).",NOT RECOMMENDED
+S0355,J0161,55,"Linux,Testing","Excel,MySQL,Node.js,Spring Boot",33,MEDIUM,"Matched Linux, Testing. Excel, MySQL, Node.js missing.",NOT RECOMMENDED
+S0356,J0132,60,"Git,Machine Learning","Java,Node.js",50,MEDIUM,"Matched Git, Machine Learning. Java, Node.js missing. Needs 1 more year(s) experience.",RECOMMENDED
+S0356,J0052,55,"Machine Learning,REST API,TensorFlow","JavaScript,Node.js,Spring Boot",50,MEDIUM,"Matched Machine Learning, REST API, TensorFlow. JavaScript, Node.js, Spring Boot missing. Preferred domain differs from job domain (Testing).",NOT RECOMMENDED
+S0357,J0129,85,"Docker,Flask,TensorFlow,Testing",,100,HIGH,"Matched Docker, Flask, TensorFlow and 1 more. Preferred domain differs from job domain (Frontend).",RECOMMENDED
+S0357,J0056,70,"Flask,Tableau,TensorFlow",SQL,75,MEDIUM,"Matched Flask, Tableau, TensorFlow. SQL missing. Preferred domain differs from job domain (Backend).",RECOMMENDED
+S0358,J0152,75,"Java,Node.js,TensorFlow",SQL,75,MEDIUM,"Matched Java, Node.js, TensorFlow. SQL missing. Needs 1 more year(s) experience.",RECOMMENDED
+S0358,J0020,71,"Java,Node.js,Testing","Flask,JavaScript",60,MEDIUM,"Matched Java, Node.js, Testing. Flask, JavaScript missing.",RECOMMENDED
+S0359,J0047,65,"Flask,Linux","Node.js,Spring Boot",50,MEDIUM,"Matched Flask, Linux. Node.js, Spring Boot missing.",RECOMMENDED
+S0359,J0069,55,"Flask,Testing","CSS,Java",50,MEDIUM,"Matched Flask, Testing. CSS, Java missing. Preferred domain differs from job domain (Frontend).",NOT RECOMMENDED
+S0360,J0078,61,"C++,Django,Flask","CSS,Java",60,MEDIUM,"Matched C++, Django, Flask. CSS, Java missing. Preferred domain differs from job domain (DevOps).",RECOMMENDED
+S0360,J0157,61,"C++,Django,TensorFlow","Java,Spring Boot",60,MEDIUM,"Matched C++, Django, TensorFlow. Java, Spring Boot missing. Preferred domain differs from job domain (Full Stack).",RECOMMENDED
+S0361,J0102,75,"Deep Learning,HTML,Machine Learning,Power BI","Docker,Scikit-learn",67,MEDIUM,"Matched Deep Learning, HTML, Machine Learning and 1 more. Docker, Scikit-learn missing.",RECOMMENDED
+S0361,J0182,59,"Deep Learning,Power BI","AWS,Git,React",40,MEDIUM,"Matched Deep Learning, Power BI. AWS, Git, React missing.",NOT RECOMMENDED
+S0362,J0022,80,"JavaScript,SQL,Tableau",Git,75,HIGH,"Matched JavaScript, SQL, Tableau. Git missing.",RECOMMENDED
+S0362,J0185,71,"Flask,JavaScript,SQL","C++,HTML",60,MEDIUM,"Matched Flask, JavaScript, SQL. C++, HTML missing.",RECOMMENDED
+S0363,J0129,65,"TensorFlow,Testing","Docker,Flask",50,MEDIUM,"Matched TensorFlow, Testing. Docker, Flask missing.",RECOMMENDED
+S0363,J0028,56,"Git,MySQL,Testing","JavaScript,Selenium",60,MEDIUM,"Matched Git, MySQL, Testing. JavaScript, Selenium missing. Preferred domain differs from job domain (DevOps). Needs 1 more year(s) experience.",NOT RECOMMENDED
+S0364,J0120,60,"AWS,Machine Learning","MySQL,SQL",50,MEDIUM,"Matched AWS, Machine Learning. MySQL, SQL missing. Needs 1 more year(s) experience.",RECOMMENDED
+S0364,J0066,59,"Machine Learning,NumPy","Deep Learning,React,TensorFlow",40,MEDIUM,"Matched Machine Learning, NumPy. Deep Learning, React, TensorFlow missing.",NOT RECOMMENDED
+S0365,J0159,65,"Excel,Selenium,Tableau","Git,MySQL,Power BI",50,MEDIUM,"Matched Excel, Selenium, Tableau. Git, MySQL, Power BI missing.",RECOMMENDED
+S0365,J0025,55,"Tableau,Testing","Django,Machine Learning",50,MEDIUM,"Matched Tableau, Testing. Django, Machine Learning missing. Preferred domain differs from job domain (Backend).",NOT RECOMMENDED
+S0366,J0089,70,"Django,Docker,Flask",CSS,75,MEDIUM,"Matched Django, Docker, Flask. CSS missing. Preferred domain differs from job domain (AI/ML).",RECOMMENDED
+S0366,J0113,70,"Django,Docker,Testing",HTML,75,MEDIUM,"Matched Django, Docker, Testing. HTML missing. Preferred domain differs from job domain (Testing).",RECOMMENDED
+S0367,J0069,65,"Java,Testing","CSS,Flask",50,MEDIUM,"Matched Java, Testing. CSS, Flask missing.",RECOMMENDED
+S0367,J0133,55,"Deep Learning,Pandas,Testing",Spring Boot,75,MEDIUM,"Matched Deep Learning, Pandas, Testing. Spring Boot missing. CGPA below required 8.08.",NOT RECOMMENDED
+S0368,J0061,65,"CSS,Power BI,Testing",Scikit-learn,75,MEDIUM,"Matched CSS, Power BI, Testing. Scikit-learn missing. Preferred domain differs from job domain (AI/ML). Needs 1 more year(s) experience.",RECOMMENDED
+S0368,J0153,60,"Power BI,TensorFlow,Testing","HTML,MySQL,React",50,MEDIUM,"Matched Power BI, TensorFlow, Testing. HTML, MySQL, React missing. Needs 1 more year(s) experience.",RECOMMENDED
+S0369,J0009,55,"Docker,Node.js","Azure,Tableau",50,MEDIUM,"Matched Docker, Node.js. Azure, Tableau missing. Preferred domain differs from job domain (Frontend).",NOT RECOMMENDED
+S0369,J0108,55,"Docker,Python","AWS,CSS,HTML,Machine Learning",33,MEDIUM,"Matched Docker, Python. AWS, CSS, HTML missing.",NOT RECOMMENDED
+S0370,J0042,66,"AWS,Java,React","Pandas,Tableau",60,MEDIUM,"Matched AWS, Java, React. Pandas, Tableau missing. Needs 1 more year(s) experience.",RECOMMENDED
+S0370,J0020,59,"Flask,Java","JavaScript,Node.js,Testing",40,MEDIUM,"Matched Flask, Java. JavaScript, Node.js, Testing missing.",NOT RECOMMENDED
+S0371,J0151,59,"Git,React","Pandas,Selenium,Spring Boot",40,MEDIUM,"Matched Git, React. Pandas, Selenium, Spring Boot missing.",NOT RECOMMENDED
+S0371,J0147,55,"CSS,Git","MySQL,REST API",50,MEDIUM,"Matched CSS, Git. MySQL, REST API missing. Preferred domain differs from job domain (AI/ML).",NOT RECOMMENDED
+S0372,J0144,61,"Flask,JavaScript,Machine Learning","Excel,Testing",60,MEDIUM,"Matched Flask, JavaScript, Machine Learning. Excel, Testing missing. Preferred domain differs from job domain (Full Stack).",RECOMMENDED
+S0372,J0047,55,"Flask,Spring Boot","Linux,Node.js",50,MEDIUM,"Matched Flask, Spring Boot. Linux, Node.js missing. Preferred domain differs from job domain (Backend).",NOT RECOMMENDED
+S0373,J0044,50,"AWS,Spring Boot","Machine Learning,Python",50,LOW,"Matched AWS, Spring Boot. Machine Learning, Python missing. Preferred domain differs from job domain (Data Analytics). Needs 1 more year(s) experience.",NOT RECOMMENDED
+S0373,J0136,50,"AWS,CSS","Docker,JavaScript",50,LOW,"Matched AWS, CSS. Docker, JavaScript missing. Preferred domain differs from job domain (AI/ML). Needs 1 more year(s) experience.",NOT RECOMMENDED
+S0374,J0069,55,"CSS,Java","Flask,Testing",50,MEDIUM,"Matched CSS, Java. Flask, Testing missing. Preferred domain differs from job domain (Frontend).",NOT RECOMMENDED
+S0374,J0126,55,"CSS,Selenium","Flask,REST API",50,MEDIUM,"Matched CSS, Selenium. Flask, REST API missing. Preferred domain differs from job domain (AI/ML).",NOT RECOMMENDED
+S0375,J0179,75,"Linux,Node.js,SQL,Selenium","AWS,C++",67,MEDIUM,"Matched Linux, Node.js, SQL and 1 more. AWS, C++ missing.",RECOMMENDED
+S0375,J0107,40,"SQL,Selenium","Django,Spring Boot",50,LOW,"Matched SQL, Selenium. Django, Spring Boot missing. CGPA below required 7.38.",NOT RECOMMENDED
+S0376,J0037,65,"Deep Learning,Django,HTML","AWS,Java,NumPy",50,MEDIUM,"Matched Deep Learning, Django, HTML. AWS, Java, NumPy missing.",RECOMMENDED
+S0376,J0102,65,"Deep Learning,HTML,Machine Learning,Scikit-learn","Docker,Power BI",67,MEDIUM,"Matched Deep Learning, HTML, Machine Learning and 1 more. Docker, Power BI missing. Preferred domain differs from job domain (Frontend).",RECOMMENDED
+S0377,J0108,55,"AWS,Docker","CSS,HTML,Machine Learning,Python",33,MEDIUM,"Matched AWS, Docker. CSS, HTML, Machine Learning missing.",NOT RECOMMENDED
+S0377,J0129,55,"Docker,TensorFlow","Flask,Testing",50,MEDIUM,"Matched Docker, TensorFlow. Flask, Testing missing. Preferred domain differs from job domain (Frontend).",NOT RECOMMENDED
+S0378,J0144,59,"Machine Learning,Testing","Excel,Flask,JavaScript",40,MEDIUM,"Matched Machine Learning, Testing. Excel, Flask, JavaScript missing.",NOT RECOMMENDED
+S0378,J0157,59,"C++,Spring Boot","Django,Java,TensorFlow",40,MEDIUM,"Matched C++, Spring Boot. Django, Java, TensorFlow missing.",NOT RECOMMENDED
+S0379,J0074,65,"Git,Linux,Tableau","Azure,SQL,Selenium",50,MEDIUM,"Matched Git, Linux, Tableau. Azure, SQL, Selenium missing.",RECOMMENDED
+S0379,J0082,65,"Git,Tableau","Excel,Node.js",50,MEDIUM,"Matched Git, Tableau. Excel, Node.js missing.",RECOMMENDED
+S0380,J0152,70,"Java,Node.js,SQL",TensorFlow,75,MEDIUM,"Matched Java, Node.js, SQL. TensorFlow missing. Preferred domain differs from job domain (Testing).",RECOMMENDED
+S0380,J0011,59,"Java,Node.js","JavaScript,React,TensorFlow",40,MEDIUM,"Matched Java, Node.js. JavaScript, React, TensorFlow missing.",NOT RECOMMENDED
+S0381,J0005,66,"Python,Spring Boot,Testing","JavaScript,MySQL",60,MEDIUM,"Matched Python, Spring Boot, Testing. JavaScript, MySQL missing. Needs 1 more year(s) experience.",RECOMMENDED
+S0381,J0072,66,"REST API,Spring Boot,Testing","MySQL,Scikit-learn",60,MEDIUM,"Matched REST API, Spring Boot, Testing. MySQL, Scikit-learn missing. Needs 1 more year(s) experience.",RECOMMENDED
+S0382,J0101,65,"Git,Python,TensorFlow","Flask,Pandas,React",50,MEDIUM,"Matched Git, Python, TensorFlow. Flask, Pandas, React missing.",RECOMMENDED
+S0382,J0200,49,"Django,REST API","Azure,CSS,NumPy",40,LOW,"Matched Django, REST API. Azure, CSS, NumPy missing. Preferred domain differs from job domain (DevOps).",NOT RECOMMENDED
+S0383,J0089,70,"CSS,Django,Flask",Docker,75,MEDIUM,"Matched CSS, Django, Flask. Docker missing. Preferred domain differs from job domain (AI/ML).",RECOMMENDED
+S0383,J0138,65,"CSS,Django","C++,Python",50,MEDIUM,"Matched CSS, Django. C++, Python missing.",RECOMMENDED
+S0384,J0092,55,"CSS,Pandas","Flask,Java,Node.js,Testing",33,MEDIUM,"Matched CSS, Pandas. Flask, Java, Node.js missing.",NOT RECOMMENDED
+S0384,J0147,55,"CSS,REST API","Git,MySQL",50,MEDIUM,"Matched CSS, REST API. Git, MySQL missing. Preferred domain differs from job domain (AI/ML).",NOT RECOMMENDED
+S0385,J0172,65,"JavaScript,Scikit-learn","MySQL,NumPy",50,MEDIUM,"Matched JavaScript, Scikit-learn. MySQL, NumPy missing.",RECOMMENDED
+S0385,J0143,61,"Django,React,Scikit-learn","CSS,SQL",60,MEDIUM,"Matched Django, React, Scikit-learn. CSS, SQL missing. Preferred domain differs from job domain (Testing).",RECOMMENDED
+S0386,J0147,55,"CSS,REST API","Git,MySQL",50,MEDIUM,"Matched CSS, REST API. Git, MySQL missing. Preferred domain differs from job domain (AI/ML).",NOT RECOMMENDED
+S0386,J0192,51,"HTML,REST API,TensorFlow","Java,Tableau",60,LOW,"Matched HTML, REST API, TensorFlow. Java, Tableau missing. Needs 2 more year(s) experience.",NOT RECOMMENDED
+S0387,J0059,60,"Linux,Python","Machine Learning,MySQL",50,MEDIUM,"Matched Linux, Python. Machine Learning, MySQL missing. Needs 1 more year(s) experience.",RECOMMENDED
+S0387,J0067,55,"Python,React","JavaScript,Spring Boot",50,MEDIUM,"Matched Python, React. JavaScript, Spring Boot missing. Preferred domain differs from job domain (Data Analytics).",NOT RECOMMENDED
+S0388,J0036,60,"HTML,Linux,Scikit-learn","Java,SQL,Testing",50,MEDIUM,"Matched HTML, Linux, Scikit-learn. Java, SQL, Testing missing. Needs 1 more year(s) experience.",RECOMMENDED
+S0388,J0086,55,"HTML,Linux,Scikit-learn","Pandas,Power BI,Tableau",50,MEDIUM,"Matched HTML, Linux, Scikit-learn. Pandas, Power BI, Tableau missing. Preferred domain differs from job domain (Data Analytics).",NOT RECOMMENDED
+S0389,J0010,65,"AWS,Scikit-learn","Docker,REST API",50,MEDIUM,"Matched AWS, Scikit-learn. Docker, REST API missing.",RECOMMENDED
+S0389,J0041,65,"HTML,SQL,Testing","C++,Docker,Git",50,MEDIUM,"Matched HTML, SQL, Testing. C++, Docker, Git missing.",RECOMMENDED
+S0390,J0147,80,"CSS,Git,MySQL",REST API,75,HIGH,"Matched CSS, Git, MySQL. REST API missing.",RECOMMENDED
+S0390,J0050,73,"CSS,Git,MySQL,SQL",REST API,80,MEDIUM,"Matched CSS, Git, MySQL and 1 more. REST API missing. Preferred domain differs from job domain (Full Stack).",RECOMMENDED
+S0391,J0128,50,Azure,"CSS,JavaScript,Python",25,LOW,"Matched Azure. CSS, JavaScript, Python missing.",NOT RECOMMENDED
+S0391,J0154,50,HTML,"MySQL,Selenium,TensorFlow",25,LOW,"Matched HTML. MySQL, Selenium, TensorFlow missing.",NOT RECOMMENDED
+S0392,J0028,66,"JavaScript,MySQL,Selenium","Git,Testing",60,MEDIUM,"Matched JavaScript, MySQL, Selenium. Git, Testing missing. Needs 1 more year(s) experience.",RECOMMENDED
+S0392,J0023,65,"JavaScript,Selenium","HTML,React",50,MEDIUM,"Matched JavaScript, Selenium. HTML, React missing.",RECOMMENDED
+S0393,J0009,55,"Docker,Node.js","Azure,Tableau",50,MEDIUM,"Matched Docker, Node.js. Azure, Tableau missing. Preferred domain differs from job domain (Frontend).",NOT RECOMMENDED
+S0393,J0029,55,"Docker,Pandas","React,SQL",50,MEDIUM,"Matched Docker, Pandas. React, SQL missing. Preferred domain differs from job domain (DevOps).",NOT RECOMMENDED
+S0394,J0038,66,"Git,Selenium,Spring Boot","Java,JavaScript",60,MEDIUM,"Matched Git, Selenium, Spring Boot. Java, JavaScript missing. Needs 1 more year(s) experience.",RECOMMENDED
+S0394,J0110,65,"AWS,Git,Scikit-learn","CSS,Python,Tableau",50,MEDIUM,"Matched AWS, Git, Scikit-learn. CSS, Python, Tableau missing.",RECOMMENDED
+S0395,J0113,65,"Docker,Testing","Django,HTML",50,MEDIUM,"Matched Docker, Testing. Django, HTML missing.",RECOMMENDED
+S0395,J0129,55,"Docker,Testing","Flask,TensorFlow",50,MEDIUM,"Matched Docker, Testing. Flask, TensorFlow missing. Preferred domain differs from job domain (Frontend).",NOT RECOMMENDED
+S0396,J0055,55,"Deep Learning,Git","Django,NumPy",50,MEDIUM,"Matched Deep Learning, Git. Django, NumPy missing. Preferred domain differs from job domain (Backend).",NOT RECOMMENDED
+S0396,J0069,55,"Flask,Testing","CSS,Java",50,MEDIUM,"Matched Flask, Testing. CSS, Java missing. Preferred domain differs from job domain (Frontend).",NOT RECOMMENDED
+S0397,J0101,65,"Flask,Git,React","Pandas,Python,TensorFlow",50,MEDIUM,"Matched Flask, Git, React. Pandas, Python, TensorFlow missing.",RECOMMENDED
+S0397,J0069,55,"CSS,Flask","Java,Testing",50,MEDIUM,"Matched CSS, Flask. Java, Testing missing. Preferred domain differs from job domain (Frontend).",NOT RECOMMENDED
+S0398,J0056,70,"Flask,SQL,Tableau",TensorFlow,75,MEDIUM,"Matched Flask, SQL, Tableau. TensorFlow missing. Preferred domain differs from job domain (Backend).",RECOMMENDED
+S0398,J0195,61,"Java,MySQL,Python","Linux,Node.js",60,MEDIUM,"Matched Java, MySQL, Python. Linux, Node.js missing. Preferred domain differs from job domain (Frontend).",RECOMMENDED
+S0399,J0055,80,"Deep Learning,Git,NumPy",Django,75,HIGH,"Matched Deep Learning, Git, NumPy. Django missing.",RECOMMENDED
+S0399,J0076,59,"Azure,Git","Node.js,React,TensorFlow",40,MEDIUM,"Matched Azure, Git. Node.js, React, TensorFlow missing.",NOT RECOMMENDED
+S0400,J0172,65,"JavaScript,Scikit-learn","MySQL,NumPy",50,MEDIUM,"Matched JavaScript, Scikit-learn. MySQL, NumPy missing.",RECOMMENDED
+S0400,J0182,59,"Deep Learning,Git","AWS,Power BI,React",40,MEDIUM,"Matched Deep Learning, Git. AWS, Power BI, React missing.",NOT RECOMMENDED
+S0401,J0044,65,"AWS,Machine Learning,Spring Boot",Python,75,MEDIUM,"Matched AWS, Machine Learning, Spring Boot. Python missing. Preferred domain differs from job domain (Data Analytics). Needs 1 more year(s) experience.",RECOMMENDED
+S0401,J0033,49,"NumPy,Scikit-learn","CSS,MySQL,Pandas",40,LOW,"Matched NumPy, Scikit-learn. CSS, MySQL, Pandas missing. Preferred domain differs from job domain (Testing).",NOT RECOMMENDED
+S0402,J0129,65,"Docker,Flask","TensorFlow,Testing",50,MEDIUM,"Matched Docker, Flask. TensorFlow, Testing missing.",RECOMMENDED
+S0402,J0034,60,"C++,HTML,Pandas",Selenium,75,MEDIUM,"Matched C++, HTML, Pandas. Selenium missing. Needs 3 more year(s) experience.",RECOMMENDED
+S0403,J0195,59,"Node.js,Python","Java,Linux,MySQL",40,MEDIUM,"Matched Node.js, Python. Java, Linux, MySQL missing.",NOT RECOMMENDED
+S0403,J0052,55,"Machine Learning,Node.js,REST API","JavaScript,Spring Boot,TensorFlow",50,MEDIUM,"Matched Machine Learning, Node.js, REST API. JavaScript, Spring Boot, TensorFlow missing. Preferred domain differs from job domain (Testing).",NOT RECOMMENDED
+S0404,J0016,73,"AWS,Deep Learning,Django,Spring Boot",Python,80,MEDIUM,"Matched AWS, Deep Learning, Django and 1 more. Python missing. Preferred domain differs from job domain (Backend).",RECOMMENDED
+S0404,J0157,71,"Django,Java,Spring Boot","C++,TensorFlow",60,MEDIUM,"Matched Django, Java, Spring Boot. C++, TensorFlow missing.",RECOMMENDED
+S0405,J0002,65,"Azure,Pandas","React,Tableau",50,MEDIUM,"Matched Azure, Pandas. React, Tableau missing.",RECOMMENDED
+S0405,J0172,65,"JavaScript,Scikit-learn","MySQL,NumPy",50,MEDIUM,"Matched JavaScript, Scikit-learn. MySQL, NumPy missing.",RECOMMENDED
+S0406,J0129,55,"Flask,TensorFlow","Docker,Testing",50,MEDIUM,"Matched Flask, TensorFlow. Docker, Testing missing. Preferred domain differs from job domain (Frontend).",NOT RECOMMENDED
+S0406,J0177,55,"Deep Learning,Flask","AWS,Python",50,MEDIUM,"Matched Deep Learning, Flask. AWS, Python missing. Preferred domain differs from job domain (AI/ML).",NOT RECOMMENDED
+S0407,J0094,65,"Flask,HTML,Power BI","Docker,MySQL,Pandas",50,MEDIUM,"Matched Flask, HTML, Power BI. Docker, MySQL, Pandas missing.",RECOMMENDED
+S0407,J0177,65,"Flask,Python","AWS,Deep Learning",50,MEDIUM,"Matched Flask, Python. AWS, Deep Learning missing.",RECOMMENDED
+S0408,J0019,71,"AWS,Docker,JavaScript","NumPy,React",60,MEDIUM,"Matched AWS, Docker, JavaScript. NumPy, React missing.",RECOMMENDED
+S0408,J0136,70,"AWS,Docker,JavaScript",CSS,75,MEDIUM,"Matched AWS, Docker, JavaScript. CSS missing. Preferred domain differs from job domain (AI/ML).",RECOMMENDED
+S0409,J0031,65,"AWS,Pandas,Python",Spring Boot,75,MEDIUM,"Matched AWS, Pandas, Python. Spring Boot missing. Preferred domain differs from job domain (Full Stack). Needs 1 more year(s) experience.",RECOMMENDED
+S0409,J0101,55,"Pandas,Python,React","Flask,Git,TensorFlow",50,MEDIUM,"Matched Pandas, Python, React. Flask, Git, TensorFlow missing. Preferred domain differs from job domain (Testing).",NOT RECOMMENDED
+S0410,J0055,55,"Git,NumPy","Deep Learning,Django",50,MEDIUM,"Matched Git, NumPy. Deep Learning, Django missing. Preferred domain differs from job domain (Backend).",NOT RECOMMENDED
+S0410,J0101,55,"Git,React","Flask,Pandas,Python,TensorFlow",33,MEDIUM,"Matched Git, React. Flask, Pandas, Python missing.",NOT RECOMMENDED
+S0411,J0062,65,"Azure,Java","AWS,Power BI",50,MEDIUM,"Matched Azure, Java. AWS, Power BI missing.",RECOMMENDED
+S0411,J0046,55,"Java,Machine Learning","Django,NumPy,React,Spring Boot",33,MEDIUM,"Matched Java, Machine Learning. Django, NumPy, React missing.",NOT RECOMMENDED
+S0412,J0056,70,"Flask,Tableau,TensorFlow",SQL,75,MEDIUM,"Matched Flask, Tableau, TensorFlow. SQL missing. Preferred domain differs from job domain (Backend).",RECOMMENDED
+S0412,J0101,55,"Flask,Python,TensorFlow","Git,Pandas,React",50,MEDIUM,"Matched Flask, Python, TensorFlow. Git, Pandas, React missing. Preferred domain differs from job domain (Testing).",NOT RECOMMENDED
+S0413,J0060,65,"REST API,SQL","Azure,Spring Boot",50,MEDIUM,"Matched REST API, SQL. Azure, Spring Boot missing.",RECOMMENDED
+S0413,J0073,61,"C++,Power BI,SQL","CSS,Python",60,MEDIUM,"Matched C++, Power BI, SQL. CSS, Python missing. Preferred domain differs from job domain (Data Analytics).",RECOMMENDED
+S0414,J0033,73,"CSS,MySQL,Pandas,Scikit-learn",NumPy,80,MEDIUM,"Matched CSS, MySQL, Pandas and 1 more. NumPy missing. Preferred domain differs from job domain (Testing).",RECOMMENDED
+S0414,J0197,70,"Pandas,Python,React",TensorFlow,75,MEDIUM,"Matched Pandas, Python, React. TensorFlow missing. Preferred domain differs from job domain (AI/ML).",RECOMMENDED
+S0415,J0195,61,"Linux,MySQL,Python","Java,Node.js",60,MEDIUM,"Matched Linux, MySQL, Python. Java, Node.js missing. Preferred domain differs from job domain (Frontend).",RECOMMENDED
+S0415,J0007,60,"MySQL,Power BI","Machine Learning,Testing",50,MEDIUM,"Matched MySQL, Power BI. Machine Learning, Testing missing. Needs 1 more year(s) experience.",RECOMMENDED
+S0416,J0055,55,"Deep Learning,NumPy","Django,Git",50,MEDIUM,"Matched Deep Learning, NumPy. Django, Git missing. Preferred domain differs from job domain (Backend).",NOT RECOMMENDED
+S0416,J0113,55,"Docker,Testing","Django,HTML",50,MEDIUM,"Matched Docker, Testing. Django, HTML missing. Preferred domain differs from job domain (Testing).",NOT RECOMMENDED
+S0417,J0144,59,"Flask,Machine Learning","Excel,JavaScript,Testing",40,MEDIUM,"Matched Flask, Machine Learning. Excel, JavaScript, Testing missing.",NOT RECOMMENDED
+S0417,J0047,55,"Flask,Linux","Node.js,Spring Boot",50,MEDIUM,"Matched Flask, Linux. Node.js, Spring Boot missing. Preferred domain differs from job domain (Backend).",NOT RECOMMENDED
+S0418,J0045,65,"CSS,Node.js,NumPy",Flask,75,MEDIUM,"Matched CSS, Node.js, NumPy. Flask missing. Preferred domain differs from job domain (DevOps). Needs 1 more year(s) experience.",RECOMMENDED
+S0418,J0134,56,"CSS,Node.js,NumPy","JavaScript,REST API",60,MEDIUM,"Matched CSS, Node.js, NumPy. JavaScript, REST API missing. Preferred domain differs from job domain (DevOps). Needs 1 more year(s) experience.",NOT RECOMMENDED
+S0419,J0106,59,"CSS,NumPy","C++,Selenium,Spring Boot",40,MEDIUM,"Matched CSS, NumPy. C++, Selenium, Spring Boot missing.",NOT RECOMMENDED
+S0419,J0045,55,"CSS,NumPy","Flask,Node.js",50,MEDIUM,"Matched CSS, NumPy. Flask, Node.js missing. Preferred domain differs from job domain (DevOps).",NOT RECOMMENDED
+S0420,J0076,71,"Azure,Node.js,TensorFlow","Git,React",60,MEDIUM,"Matched Azure, Node.js, TensorFlow. Git, React missing.",RECOMMENDED
+S0420,J0135,65,"Excel,Node.js,TensorFlow",Scikit-learn,75,MEDIUM,"Matched Excel, Node.js, TensorFlow. Scikit-learn missing. Preferred domain differs from job domain (AI/ML). Needs 1 more year(s) experience.",RECOMMENDED
+S0421,J0129,95,"Docker,Flask,TensorFlow,Testing",,100,HIGH,"Matched Docker, Flask, TensorFlow and 1 more.",RECOMMENDED
+S0421,J0069,65,"Flask,Testing","CSS,Java",50,MEDIUM,"Matched Flask, Testing. CSS, Java missing.",RECOMMENDED
+S0422,J0157,71,"C++,Django,Spring Boot","Java,TensorFlow",60,MEDIUM,"Matched C++, Django, Spring Boot. Java, TensorFlow missing.",RECOMMENDED
+S0422,J0165,59,"Django,Linux","CSS,Deep Learning,SQL",40,MEDIUM,"Matched Django, Linux. CSS, Deep Learning, SQL missing.",NOT RECOMMENDED
+S0423,J0138,65,"C++,Django,Python",CSS,75,MEDIUM,"Matched C++, Django, Python. CSS missing. Preferred domain differs from job domain (Data Analytics). Needs 1 more year(s) experience.",RECOMMENDED
+S0423,J0174,60,"Docker,Python","Deep Learning,Git",50,MEDIUM,"Matched Docker, Python. Deep Learning, Git missing. Needs 1 more year(s) experience.",RECOMMENDED
+S0424,J0069,55,"CSS,Testing","Flask,Java",50,MEDIUM,"Matched CSS, Testing. Flask, Java missing. Preferred domain differs from job domain (Frontend).",NOT RECOMMENDED
+S0424,J0144,49,"Machine Learning,Testing","Excel,Flask,JavaScript",40,LOW,"Matched Machine Learning, Testing. Excel, Flask, JavaScript missing. Preferred domain differs from job domain (Full Stack).",NOT RECOMMENDED
+S0425,J0021,68,"C++,Flask,Python,Tableau",Django,80,MEDIUM,"Matched C++, Flask, Python and 1 more. Django missing. Preferred domain differs from job domain (Data Analytics). Needs 1 more year(s) experience.",RECOMMENDED
+S0425,J0026,61,"C++,Flask,Tableau","MySQL,Testing",60,MEDIUM,"Matched C++, Flask, Tableau. MySQL, Testing missing. Preferred domain differs from job domain (Backend).",RECOMMENDED
+S0426,J0101,55,"Flask,Pandas","Git,Python,React,TensorFlow",33,MEDIUM,"Matched Flask, Pandas. Git, Python, React missing.",NOT RECOMMENDED
+S0426,J0033,47,Pandas,"CSS,MySQL,NumPy,Scikit-learn",20,LOW,"Matched Pandas. CSS, MySQL, NumPy missing.",NOT RECOMMENDED
+S0427,J0062,65,"Java,Power BI","AWS,Azure",50,MEDIUM,"Matched Java, Power BI. AWS, Azure missing.",RECOMMENDED
+S0427,J0078,59,"C++,Java","CSS,Django,Flask",40,MEDIUM,"Matched C++, Java. CSS, Django, Flask missing.",NOT RECOMMENDED
+S0428,J0157,59,"Django,TensorFlow","C++,Java,Spring Boot",40,MEDIUM,"Matched Django, TensorFlow. C++, Java, Spring Boot missing.",NOT RECOMMENDED
+S0428,J0165,59,"Django,SQL","CSS,Deep Learning,Linux",40,MEDIUM,"Matched Django, SQL. CSS, Deep Learning, Linux missing.",NOT RECOMMENDED
+S0429,J0070,65,"Django,Node.js,Testing","Azure,Git,Spring Boot",50,MEDIUM,"Matched Django, Node.js, Testing. Azure, Git, Spring Boot missing.",RECOMMENDED
+S0429,J0184,61,"C++,Linux,Testing","NumPy,REST API",60,MEDIUM,"Matched C++, Linux, Testing. NumPy, REST API missing. Preferred domain differs from job domain (DevOps).",RECOMMENDED
+S0430,J0118,70,"Azure,CSS,Spring Boot",SQL,75,MEDIUM,"Matched Azure, CSS, Spring Boot. SQL missing. Preferred domain differs from job domain (DevOps).",RECOMMENDED
+S0430,J0128,70,"Azure,CSS,Python",JavaScript,75,MEDIUM,"Matched Azure, CSS, Python. JavaScript missing. Preferred domain differs from job domain (AI/ML).",RECOMMENDED
+S0431,J0142,61,"Pandas,Power BI,Spring Boot","Django,Java",60,MEDIUM,"Matched Pandas, Power BI, Spring Boot. Django, Java missing. Preferred domain differs from job domain (AI/ML).",RECOMMENDED
+S0431,J0033,59,"MySQL,Pandas","CSS,NumPy,Scikit-learn",40,MEDIUM,"Matched MySQL, Pandas. CSS, NumPy, Scikit-learn missing.",NOT RECOMMENDED
+S0432,J0033,61,"CSS,NumPy,Pandas","MySQL,Scikit-learn",60,MEDIUM,"Matched CSS, NumPy, Pandas. MySQL, Scikit-learn missing. Preferred domain differs from job domain (Testing).",RECOMMENDED
+S0432,J0200,61,"CSS,Django,NumPy","Azure,REST API",60,MEDIUM,"Matched CSS, Django, NumPy. Azure, REST API missing. Preferred domain differs from job domain (DevOps).",RECOMMENDED
+S0433,J0020,61,"Java,JavaScript,Testing","Flask,Node.js",60,MEDIUM,"Matched Java, JavaScript, Testing. Flask, Node.js missing. Preferred domain differs from job domain (Testing).",RECOMMENDED
+S0433,J0142,59,"Django,Java","Pandas,Power BI,Spring Boot",40,MEDIUM,"Matched Django, Java. Pandas, Power BI, Spring Boot missing.",NOT RECOMMENDED
+S0434,J0089,80,"Django,Docker,Flask",CSS,75,HIGH,"Matched Django, Docker, Flask. CSS missing.",RECOMMENDED
+S0434,J0047,70,"Flask,Linux,Node.js",Spring Boot,75,MEDIUM,"Matched Flask, Linux, Node.js. Spring Boot missing. Preferred domain differs from job domain (Backend).",RECOMMENDED
+S0435,J0161,65,"Linux,MySQL,Node.js,Spring Boot","Excel,Testing",67,MEDIUM,"Matched Linux, MySQL, Node.js and 1 more. Excel, Testing missing. Preferred domain differs from job domain (Backend).",RECOMMENDED
+S0435,J0009,55,"Azure,Node.js","Docker,Tableau",50,MEDIUM,"Matched Azure, Node.js. Docker, Tableau missing. Preferred domain differs from job domain (Frontend).",NOT RECOMMENDED
+S0436,J0027,61,"HTML,Selenium,Spring Boot","React,TensorFlow",60,MEDIUM,"Matched HTML, Selenium, Spring Boot. React, TensorFlow missing. Preferred domain differs from job domain (Data Analytics).",RECOMMENDED
+S0436,J0034,60,"C++,HTML,Selenium",Pandas,75,MEDIUM,"Matched C++, HTML, Selenium. Pandas missing. Needs 2 more year(s) experience.",RECOMMENDED
+S0437,J0119,71,"Flask,MySQL,SQL","Node.js,React",60,MEDIUM,"Matched Flask, MySQL, SQL. Node.js, React missing.",RECOMMENDED
+S0437,J0047,70,"Flask,Linux,Spring Boot",Node.js,75,MEDIUM,"Matched Flask, Linux, Spring Boot. Node.js missing. Preferred domain differs from job domain (Backend).",RECOMMENDED
+S0438,J0175,59,"C++,MySQL","Excel,Git,NumPy",40,MEDIUM,"Matched C++, MySQL. Excel, Git, NumPy missing.",NOT RECOMMENDED
+S0438,J0026,56,"C++,Flask,MySQL","Tableau,Testing",60,MEDIUM,"Matched C++, Flask, MySQL. Tableau, Testing missing. Preferred domain differs from job domain (Backend). Needs 1 more year(s) experience.",NOT RECOMMENDED
+S0439,J0082,65,"Excel,Git","Node.js,Tableau",50,MEDIUM,"Matched Excel, Git. Node.js, Tableau missing.",RECOMMENDED
+S0439,J0181,61,"Excel,JavaScript,Scikit-learn","NumPy,Tableau",60,MEDIUM,"Matched Excel, JavaScript, Scikit-learn. NumPy, Tableau missing. Preferred domain differs from job domain (Testing).",RECOMMENDED
+S0440,J0179,55,"AWS,C++,Selenium","Linux,Node.js,SQL",50,MEDIUM,"Matched AWS, C++, Selenium. Linux, Node.js, SQL missing. Preferred domain differs from job domain (Data Analytics).",NOT RECOMMENDED
+S0440,J0062,50,AWS,"Azure,Java,Power BI",25,LOW,"Matched AWS. Azure, Java, Power BI missing.",NOT RECOMMENDED
+S0441,J0195,46,"Linux,Node.js,Python","Java,MySQL",60,LOW,"Matched Linux, Node.js, Python. Java, MySQL missing. CGPA below required 7.23.",NOT RECOMMENDED
+S0441,J0009,40,"Azure,Node.js","Docker,Tableau",50,LOW,"Matched Azure, Node.js. Docker, Tableau missing. CGPA below required 6.66.",NOT RECOMMENDED
+S0442,J0100,61,"Django,Machine Learning,Node.js","Azure,SQL",60,MEDIUM,"Matched Django, Machine Learning, Node.js. Azure, SQL missing. Preferred domain differs from job domain (Testing).",RECOMMENDED
+S0442,J0144,59,"Excel,Machine Learning","Flask,JavaScript,Testing",40,MEDIUM,"Matched Excel, Machine Learning. Flask, JavaScript, Testing missing.",NOT RECOMMENDED
+S0443,J0019,61,"AWS,NumPy,React","Docker,JavaScript",60,MEDIUM,"Matched AWS, NumPy, React. Docker, JavaScript missing. Preferred domain differs from job domain (Frontend).",RECOMMENDED
+S0443,J0181,61,"Excel,NumPy,Tableau","JavaScript,Scikit-learn",60,MEDIUM,"Matched Excel, NumPy, Tableau. JavaScript, Scikit-learn missing. Preferred domain differs from job domain (Testing).",RECOMMENDED
+S0444,J0049,65,"AWS,Power BI","Deep Learning,TensorFlow",50,MEDIUM,"Matched AWS, Power BI. Deep Learning, TensorFlow missing.",RECOMMENDED
+S0444,J0159,65,"Git,MySQL,Power BI,Tableau","Excel,Selenium",67,MEDIUM,"Matched Git, MySQL, Power BI and 1 more. Excel, Selenium missing. Preferred domain differs from job domain (DevOps).",RECOMMENDED
+S0445,J0076,73,"Azure,Git,React,TensorFlow",Node.js,80,MEDIUM,"Matched Azure, Git, React and 1 more. Node.js missing. Preferred domain differs from job domain (Backend).",RECOMMENDED
+S0445,J0027,66,"React,Spring Boot,TensorFlow","HTML,Selenium",60,MEDIUM,"Matched React, Spring Boot, TensorFlow. HTML, Selenium missing. Needs 1 more year(s) experience.",RECOMMENDED
+S0446,J0161,55,"Excel,Spring Boot","Linux,MySQL,Node.js,Testing",33,MEDIUM,"Matched Excel, Spring Boot. Linux, MySQL, Node.js missing.",NOT RECOMMENDED
+S0446,J0106,51,"C++,Selenium,Spring Boot","CSS,NumPy",60,LOW,"Matched C++, Selenium, Spring Boot. CSS, NumPy missing. Needs 2 more year(s) experience.",NOT RECOMMENDED
+S0447,J0055,70,"Deep Learning,Django,Git",NumPy,75,MEDIUM,"Matched Deep Learning, Django, Git. NumPy missing. Preferred domain differs from job domain (Backend).",RECOMMENDED
+S0447,J0018,55,"Deep Learning,Spring Boot","Java,MySQL,Python,Scikit-learn",33,MEDIUM,"Matched Deep Learning, Spring Boot. Java, MySQL, Python missing.",NOT RECOMMENDED
+S0448,J0176,45,"Azure,Java,NumPy",SQL,75,LOW,"Matched Azure, Java, NumPy. SQL missing. CGPA below required 7.82. Preferred domain differs from job domain (AI/ML).",NOT RECOMMENDED
+S0448,J0023,40,"JavaScript,Selenium","HTML,React",50,LOW,"Matched JavaScript, Selenium. HTML, React missing. CGPA below required 7.92.",NOT RECOMMENDED
+S0449,J0105,70,"AWS,C++,Machine Learning",Java,75,MEDIUM,"Matched AWS, C++, Machine Learning. Java missing. Preferred domain differs from job domain (Testing).",RECOMMENDED
+S0449,J0004,59,"AWS,Machine Learning","Docker,React,Selenium",40,MEDIUM,"Matched AWS, Machine Learning. Docker, React, Selenium missing.",NOT RECOMMENDED
+S0450,J0029,45,Docker,"Pandas,React,SQL",25,LOW,"Matched Docker. Pandas, React, SQL missing. Needs 1 more year(s) experience.",NOT RECOMMENDED
+S0450,J0074,45,"Git,Selenium","Azure,Linux,SQL,Tableau",33,LOW,"Matched Git, Selenium. Azure, Linux, SQL missing. Preferred domain differs from job domain (Full Stack).",NOT RECOMMENDED
+S0451,J0023,65,"HTML,Selenium","JavaScript,React",50,MEDIUM,"Matched HTML, Selenium. JavaScript, React missing.",RECOMMENDED
+S0451,J0186,65,"NumPy,Spring Boot","Power BI,TensorFlow",50,MEDIUM,"Matched NumPy, Spring Boot. Power BI, TensorFlow missing.",RECOMMENDED
+S0452,J0065,61,"JavaScript,SQL,Testing","HTML,Java",60,MEDIUM,"Matched JavaScript, SQL, Testing. HTML, Java missing. Preferred domain differs from job domain (Backend).",RECOMMENDED
+S0452,J0140,61,"JavaScript,TensorFlow,Testing","Git,Java",60,MEDIUM,"Matched JavaScript, TensorFlow, Testing. Git, Java missing. Preferred domain differs from job domain (Frontend).",RECOMMENDED
+S0453,J0199,65,"Flask,TensorFlow","Git,NumPy",50,MEDIUM,"Matched Flask, TensorFlow. Git, NumPy missing.",RECOMMENDED
+S0453,J0049,55,"AWS,TensorFlow","Deep Learning,Power BI",50,MEDIUM,"Matched AWS, TensorFlow. Deep Learning, Power BI missing. Preferred domain differs from job domain (Testing).",NOT RECOMMENDED
+S0454,J0069,55,"Flask,Testing","CSS,Java",50,MEDIUM,"Matched Flask, Testing. CSS, Java missing. Preferred domain differs from job domain (Frontend).",NOT RECOMMENDED
+S0454,J0101,55,"Flask,Git,TensorFlow","Pandas,Python,React",50,MEDIUM,"Matched Flask, Git, TensorFlow. Pandas, Python, React missing. Preferred domain differs from job domain (Testing).",NOT RECOMMENDED
+S0455,J0048,65,"Deep Learning,Flask","Git,Spring Boot",50,MEDIUM,"Matched Deep Learning, Flask. Git, Spring Boot missing.",RECOMMENDED
+S0455,J0177,65,"Deep Learning,Flask","AWS,Python",50,MEDIUM,"Matched Deep Learning, Flask. AWS, Python missing.",RECOMMENDED
+S0456,J0033,61,"CSS,NumPy,Pandas","MySQL,Scikit-learn",60,MEDIUM,"Matched CSS, NumPy, Pandas. MySQL, Scikit-learn missing. Preferred domain differs from job domain (Testing).",RECOMMENDED
+S0456,J0014,55,"CSS,NumPy","Django,Node.js,Selenium,Tableau",33,MEDIUM,"Matched CSS, NumPy. Django, Node.js, Selenium missing.",NOT RECOMMENDED
+S0457,J0047,55,"Linux,Spring Boot","Flask,Node.js",50,MEDIUM,"Matched Linux, Spring Boot. Flask, Node.js missing. Preferred domain differs from job domain (Backend).",NOT RECOMMENDED
+S0457,J0094,50,"MySQL,Power BI","Docker,Flask,HTML,Pandas",33,LOW,"Matched MySQL, Power BI. Docker, Flask, HTML missing. Needs 1 more year(s) experience.",NOT RECOMMENDED
+S0458,J0186,55,"Power BI,Spring Boot,TensorFlow",NumPy,75,MEDIUM,"Matched Power BI, Spring Boot, TensorFlow. NumPy missing. CGPA below required 8.19.",NOT RECOMMENDED
+S0458,J0003,46,"Power BI,REST API,TensorFlow","Excel,React",60,LOW,"Matched Power BI, REST API, TensorFlow. Excel, React missing. CGPA below required 8.03.",NOT RECOMMENDED
+S0459,J0195,71,"Java,MySQL,Node.js","Linux,Python",60,MEDIUM,"Matched Java, MySQL, Node.js. Linux, Python missing.",RECOMMENDED
+S0459,J0168,70,"Java,MySQL,Node.js",TensorFlow,75,MEDIUM,"Matched Java, MySQL, Node.js. TensorFlow missing. Preferred domain differs from job domain (DevOps).",RECOMMENDED
+S0460,J0065,71,"HTML,JavaScript,SQL","Java,Testing",60,MEDIUM,"Matched HTML, JavaScript, SQL. Java, Testing missing.",RECOMMENDED
+S0460,J0022,70,"Git,JavaScript,SQL",Tableau,75,MEDIUM,"Matched Git, JavaScript, SQL. Tableau missing. Preferred domain differs from job domain (AI/ML).",RECOMMENDED
+S0461,J0125,65,"Power BI,SQL,Spring Boot","AWS,JavaScript,React",50,MEDIUM,"Matched Power BI, SQL, Spring Boot. AWS, JavaScript, React missing.",RECOMMENDED
+S0461,J0044,60,"Machine Learning,Spring Boot","AWS,Python",50,MEDIUM,"Matched Machine Learning, Spring Boot. AWS, Python missing. Needs 1 more year(s) experience.",RECOMMENDED
+S0462,J0055,55,"Git,NumPy","Deep Learning,Django",50,MEDIUM,"Matched Git, NumPy. Deep Learning, Django missing. Preferred domain differs from job domain (Backend).",NOT RECOMMENDED
+S0462,J0062,55,"AWS,Power BI","Azure,Java",50,MEDIUM,"Matched AWS, Power BI. Azure, Java missing. Preferred domain differs from job domain (DevOps).",NOT RECOMMENDED
+S0463,J0029,65,"Docker,SQL","Pandas,React",50,MEDIUM,"Matched Docker, SQL. Pandas, React missing.",RECOMMENDED
+S0463,J0120,60,"Machine Learning,SQL","AWS,MySQL",50,MEDIUM,"Matched Machine Learning, SQL. AWS, MySQL missing. Needs 1 more year(s) experience.",RECOMMENDED
+S0464,J0128,70,"Azure,CSS,Python",JavaScript,75,MEDIUM,"Matched Azure, CSS, Python. JavaScript missing. Preferred domain differs from job domain (AI/ML).",RECOMMENDED
+S0464,J0057,65,"Azure,CSS,MySQL","Django,Java,Selenium",50,MEDIUM,"Matched Azure, CSS, MySQL. Django, Java, Selenium missing.",RECOMMENDED
+S0465,J0147,65,"Git,REST API","CSS,MySQL",50,MEDIUM,"Matched Git, REST API. CSS, MySQL missing.",RECOMMENDED
+S0465,J0152,65,"Java,Node.js,SQL",TensorFlow,75,MEDIUM,"Matched Java, Node.js, SQL. TensorFlow missing. Preferred domain differs from job domain (Testing). Needs 1 more year(s) experience.",RECOMMENDED
+S0466,J0011,49,"React,TensorFlow","Java,JavaScript,Node.js",40,LOW,"Matched React, TensorFlow. Java, JavaScript, Node.js missing. Preferred domain differs from job domain (Full Stack).",NOT RECOMMENDED
+S0466,J0027,49,"React,TensorFlow","HTML,Selenium,Spring Boot",40,LOW,"Matched React, TensorFlow. HTML, Selenium, Spring Boot missing. Preferred domain differs from job domain (Data Analytics).",NOT RECOMMENDED
+S0467,J0164,61,"Linux,Node.js,React","CSS,Deep Learning",60,MEDIUM,"Matched Linux, Node.js, React. CSS, Deep Learning missing. Preferred domain differs from job domain (DevOps).",RECOMMENDED
+S0467,J0096,60,"Django,Node.js,NumPy","Docker,HTML,Pandas",50,MEDIUM,"Matched Django, Node.js, NumPy. Docker, HTML, Pandas missing. Needs 1 more year(s) experience.",RECOMMENDED
+S0468,J0133,70,"Deep Learning,Spring Boot,Testing",Pandas,75,MEDIUM,"Matched Deep Learning, Spring Boot, Testing. Pandas missing. Preferred domain differs from job domain (Frontend).",RECOMMENDED
+S0468,J0077,65,"HTML,Spring Boot,Testing","React,SQL,TensorFlow",50,MEDIUM,"Matched HTML, Spring Boot, Testing. React, SQL, TensorFlow missing.",RECOMMENDED
+S0469,J0026,71,"C++,Tableau,Testing","Flask,MySQL",60,MEDIUM,"Matched C++, Tableau, Testing. Flask, MySQL missing.",RECOMMENDED
+S0469,J0025,65,"Tableau,Testing","Django,Machine Learning",50,MEDIUM,"Matched Tableau, Testing. Django, Machine Learning missing.",RECOMMENDED
+S0470,J0102,75,"Docker,HTML,Machine Learning,Power BI","Deep Learning,Scikit-learn",67,MEDIUM,"Matched Docker, HTML, Machine Learning and 1 more. Deep Learning, Scikit-learn missing.",RECOMMENDED
+S0470,J0148,71,"Docker,HTML,Power BI","Django,Excel",60,MEDIUM,"Matched Docker, HTML, Power BI. Django, Excel missing.",RECOMMENDED
+S0471,J0041,65,"C++,Docker,Git,Testing","HTML,SQL",67,MEDIUM,"Matched C++, Docker, Git and 1 more. HTML, SQL missing. Preferred domain differs from job domain (Backend).",RECOMMENDED
+S0471,J0129,65,"Docker,Testing","Flask,TensorFlow",50,MEDIUM,"Matched Docker, Testing. Flask, TensorFlow missing.",RECOMMENDED
+S0472,J0026,54,"C++,Tableau","Flask,MySQL,Testing",40,LOW,"Matched C++, Tableau. Flask, MySQL, Testing missing. Needs 1 more year(s) experience.",NOT RECOMMENDED
+S0472,J0010,50,AWS,"Docker,REST API,Scikit-learn",25,LOW,"Matched AWS. Docker, REST API, Scikit-learn missing.",NOT RECOMMENDED
+S0473,J0113,70,"Django,Docker,HTML",Testing,75,MEDIUM,"Matched Django, Docker, HTML. Testing missing. Preferred domain differs from job domain (Testing).",RECOMMENDED
+S0473,J0102,65,"Deep Learning,Docker,HTML,Scikit-learn","Machine Learning,Power BI",67,MEDIUM,"Matched Deep Learning, Docker, HTML and 1 more. Machine Learning, Power BI missing. Preferred domain differs from job domain (Frontend).",RECOMMENDED
+S0474,J0023,80,"HTML,React,Selenium",JavaScript,75,HIGH,"Matched HTML, React, Selenium. JavaScript missing.",RECOMMENDED
+S0474,J0126,70,"CSS,REST API,Selenium",Flask,75,MEDIUM,"Matched CSS, REST API, Selenium. Flask missing. Preferred domain differs from job domain (AI/ML).",RECOMMENDED
+S0475,J0051,80,"Django,Docker,JavaScript,Node.js",,100,HIGH,"Matched Django, Docker, JavaScript and 1 more. Preferred domain differs from job domain (Data Analytics). Needs 1 more year(s) experience.",RECOMMENDED
+S0475,J0113,70,"Django,Docker,Testing",HTML,75,MEDIUM,"Matched Django, Docker, Testing. HTML missing. Preferred domain differs from job domain (Testing).",RECOMMENDED
+S0476,J0059,60,"Machine Learning,MySQL,Python",Linux,75,MEDIUM,"Matched Machine Learning, MySQL, Python. Linux missing. Needs 3 more year(s) experience.",RECOMMENDED
+S0476,J0018,55,"Deep Learning,MySQL,Python","Java,Scikit-learn,Spring Boot",50,MEDIUM,"Matched Deep Learning, MySQL, Python. Java, Scikit-learn, Spring Boot missing. Preferred domain differs from job domain (Full Stack).",NOT RECOMMENDED
+S0477,J0173,70,"CSS,Python,Selenium",Power BI,75,MEDIUM,"Matched CSS, Python, Selenium. Power BI missing. Preferred domain differs from job domain (Frontend).",RECOMMENDED
+S0477,J0177,70,"AWS,Deep Learning,Python",Flask,75,MEDIUM,"Matched AWS, Deep Learning, Python. Flask missing. Preferred domain differs from job domain (AI/ML).",RECOMMENDED
+S0478,J0002,55,"React,Tableau","Azure,Pandas",50,MEDIUM,"Matched React, Tableau. Azure, Pandas missing. Preferred domain differs from job domain (Frontend).",NOT RECOMMENDED
+S0478,J0025,55,"Tableau,Testing","Django,Machine Learning",50,MEDIUM,"Matched Tableau, Testing. Django, Machine Learning missing. Preferred domain differs from job domain (Backend).",NOT RECOMMENDED
+S0479,J0196,59,"Excel,Scikit-learn","Flask,Java,Power BI",40,MEDIUM,"Matched Excel, Scikit-learn. Flask, Java, Power BI missing.",NOT RECOMMENDED
+S0479,J0055,50,Django,"Deep Learning,Git,NumPy",25,LOW,"Matched Django. Deep Learning, Git, NumPy missing.",NOT RECOMMENDED
+S0480,J0156,55,"MySQL,SQL","Flask,React",50,MEDIUM,"Matched MySQL, SQL. Flask, React missing. Preferred domain differs from job domain (Testing).",NOT RECOMMENDED
+S0480,J0033,49,"MySQL,Pandas","CSS,NumPy,Scikit-learn",40,LOW,"Matched MySQL, Pandas. CSS, NumPy, Scikit-learn missing. Preferred domain differs from job domain (Testing).",NOT RECOMMENDED
+S0481,J0101,55,"Pandas,Python,React","Flask,Git,TensorFlow",50,MEDIUM,"Matched Pandas, Python, React. Flask, Git, TensorFlow missing. Preferred domain differs from job domain (Testing).",NOT RECOMMENDED
+S0481,J0002,50,"Pandas,React","Azure,Tableau",50,LOW,"Matched Pandas, React. Azure, Tableau missing. Preferred domain differs from job domain (Frontend). Needs 1 more year(s) experience.",NOT RECOMMENDED
+S0482,J0083,40,"CSS,MySQL,NumPy","Pandas,React,Tableau",50,LOW,"Matched CSS, MySQL, NumPy. Pandas, React, Tableau missing. CGPA below required 8.19.",NOT RECOMMENDED
+S0482,J0154,40,MySQL,"HTML,Selenium,TensorFlow",25,LOW,"Matched MySQL. HTML, Selenium, TensorFlow missing. Preferred domain differs from job domain (AI/ML).",NOT RECOMMENDED
+S0483,J0049,55,"AWS,TensorFlow","Deep Learning,Power BI",50,MEDIUM,"Matched AWS, TensorFlow. Deep Learning, Power BI missing. Preferred domain differs from job domain (Testing).",NOT RECOMMENDED
+S0483,J0179,55,"AWS,C++,Linux","Node.js,SQL,Selenium",50,MEDIUM,"Matched AWS, C++, Linux. Node.js, SQL, Selenium missing. Preferred domain differs from job domain (Data Analytics).",NOT RECOMMENDED
+S0484,J0007,60,"Machine Learning,Testing","MySQL,Power BI",50,MEDIUM,"Matched Machine Learning, Testing. MySQL, Power BI missing. Needs 1 more year(s) experience.",RECOMMENDED
+S0484,J0144,49,"Machine Learning,Testing","Excel,Flask,JavaScript",40,LOW,"Matched Machine Learning, Testing. Excel, Flask, JavaScript missing. Preferred domain differs from job domain (Full Stack).",NOT RECOMMENDED
+S0485,J0108,55,"AWS,Docker,HTML","CSS,Machine Learning,Python",50,MEDIUM,"Matched AWS, Docker, HTML. CSS, Machine Learning, Python missing. Preferred domain differs from job domain (AI/ML).",NOT RECOMMENDED
+S0485,J0113,55,"Docker,HTML","Django,Testing",50,MEDIUM,"Matched Docker, HTML. Django, Testing missing. Preferred domain differs from job domain (Testing).",NOT RECOMMENDED
+S0486,J0113,65,"Django,Docker","HTML,Testing",50,MEDIUM,"Matched Django, Docker. HTML, Testing missing.",RECOMMENDED
+S0486,J0089,55,"Django,Docker","CSS,Flask",50,MEDIUM,"Matched Django, Docker. CSS, Flask missing. Preferred domain differs from job domain (AI/ML).",NOT RECOMMENDED
+S0487,J0007,65,"Power BI,Testing","Machine Learning,MySQL",50,MEDIUM,"Matched Power BI, Testing. Machine Learning, MySQL missing.",RECOMMENDED
+S0487,J0176,65,"Java,NumPy","Azure,SQL",50,MEDIUM,"Matched Java, NumPy. Azure, SQL missing.",RECOMMENDED
+S0488,J0009,45,"Azure,Node.js,Tableau",Docker,75,LOW,"Matched Azure, Node.js, Tableau. Docker missing. CGPA below required 6.66. Preferred domain differs from job domain (Frontend).",NOT RECOMMENDED
+S0488,J0176,40,"Azure,SQL","Java,NumPy",50,LOW,"Matched Azure, SQL. Java, NumPy missing. CGPA below required 7.82.",NOT RECOMMENDED
+S0489,J0033,71,"CSS,Pandas,Scikit-learn","MySQL,NumPy",60,MEDIUM,"Matched CSS, Pandas, Scikit-learn. MySQL, NumPy missing.",RECOMMENDED
+S0489,J0097,60,"CSS,Pandas","HTML,Tableau",50,MEDIUM,"Matched CSS, Pandas. HTML, Tableau missing. Needs 1 more year(s) experience.",RECOMMENDED
+S0490,J0002,65,"Azure,React","Pandas,Tableau",50,MEDIUM,"Matched Azure, React. Pandas, Tableau missing.",RECOMMENDED
+S0490,J0076,61,"Azure,Git,React","Node.js,TensorFlow",60,MEDIUM,"Matched Azure, Git, React. Node.js, TensorFlow missing. Preferred domain differs from job domain (Backend).",RECOMMENDED
+S0491,J0024,56,"Docker,Power BI,Tableau","Pandas,Python",60,MEDIUM,"Matched Docker, Power BI, Tableau. Pandas, Python missing. Preferred domain differs from job domain (DevOps). Needs 1 more year(s) experience.",NOT RECOMMENDED
+S0491,J0009,55,"Docker,Tableau","Azure,Node.js",50,MEDIUM,"Matched Docker, Tableau. Azure, Node.js missing. Preferred domain differs from job domain (Frontend).",NOT RECOMMENDED
+S0492,J0033,71,"CSS,NumPy,Pandas","MySQL,Scikit-learn",60,MEDIUM,"Matched CSS, NumPy, Pandas. MySQL, Scikit-learn missing.",RECOMMENDED
+S0492,J0045,65,"CSS,Node.js,NumPy",Flask,75,MEDIUM,"Matched CSS, Node.js, NumPy. Flask missing. Preferred domain differs from job domain (DevOps). Needs 1 more year(s) experience.",RECOMMENDED
+S0493,J0007,65,"Machine Learning,Power BI","MySQL,Testing",50,MEDIUM,"Matched Machine Learning, Power BI. MySQL, Testing missing.",RECOMMENDED
+S0493,J0066,61,"Deep Learning,Machine Learning,React","NumPy,TensorFlow",60,MEDIUM,"Matched Deep Learning, Machine Learning, React. NumPy, TensorFlow missing. Preferred domain differs from job domain (DevOps).",RECOMMENDED
+S0494,J0062,55,"AWS,Power BI","Azure,Java",50,MEDIUM,"Matched AWS, Power BI. Azure, Java missing. Preferred domain differs from job domain (DevOps).",NOT RECOMMENDED
+S0494,J0125,55,"AWS,Power BI,Spring Boot","JavaScript,React,SQL",50,MEDIUM,"Matched AWS, Power BI, Spring Boot. JavaScript, React, SQL missing. Preferred domain differs from job domain (Data Analytics).",NOT RECOMMENDED
+S0495,J0182,71,"AWS,Deep Learning,React","Git,Power BI",60,MEDIUM,"Matched AWS, Deep Learning, React. Git, Power BI missing.",RECOMMENDED
+S0495,J0079,65,"Deep Learning,MySQL,React,Spring Boot","HTML,Tableau",67,MEDIUM,"Matched Deep Learning, MySQL, React and 1 more. HTML, Tableau missing. Preferred domain differs from job domain (Full Stack).",RECOMMENDED
+S0496,J0195,61,"Java,Linux,MySQL","Node.js,Python",60,MEDIUM,"Matched Java, Linux, MySQL. Node.js, Python missing. Preferred domain differs from job domain (Frontend).",RECOMMENDED
+S0496,J0086,55,"Linux,Pandas","HTML,Power BI,Scikit-learn,Tableau",33,MEDIUM,"Matched Linux, Pandas. HTML, Power BI, Scikit-learn missing.",NOT RECOMMENDED
+S0497,J0136,60,"CSS,JavaScript","AWS,Docker",50,MEDIUM,"Matched CSS, JavaScript. AWS, Docker missing. Needs 1 more year(s) experience.",RECOMMENDED
+S0497,J0047,45,"Flask,Linux,Spring Boot",Node.js,75,LOW,"Matched Flask, Linux, Spring Boot. Node.js missing. CGPA below required 7.1. Preferred domain differs from job domain (Backend).",NOT RECOMMENDED
+S0498,J0069,65,"CSS,Testing","Flask,Java",50,MEDIUM,"Matched CSS, Testing. Flask, Java missing.",RECOMMENDED
+S0498,J0025,55,"Django,Testing","Machine Learning,Tableau",50,MEDIUM,"Matched Django, Testing. Machine Learning, Tableau missing. Preferred domain differs from job domain (Backend).",NOT RECOMMENDED
+S0499,J0062,80,"Azure,Java,Power BI",AWS,75,HIGH,"Matched Azure, Java, Power BI. AWS missing.",RECOMMENDED
+S0499,J0091,61,"Azure,Git,Java","Deep Learning,Pandas",60,MEDIUM,"Matched Azure, Git, Java. Deep Learning, Pandas missing. Preferred domain differs from job domain (Testing).",RECOMMENDED
+S0500,J0136,55,"Docker,JavaScript","AWS,CSS",50,MEDIUM,"Matched Docker, JavaScript. AWS, CSS missing. Preferred domain differs from job domain (AI/ML).",NOT RECOMMENDED
+S0500,J0067,50,JavaScript,"Python,React,Spring Boot",25,LOW,"Matched JavaScript. Python, React, Spring Boot missing.",NOT RECOMMENDED
